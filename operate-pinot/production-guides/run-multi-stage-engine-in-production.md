@@ -154,6 +154,12 @@ curl -X POST "http://<controller>:9000/cluster/configs" \
 
 The change takes effect on the next query. To roll back, set the same key to `"false"`; clearing the cluster key also disables protobuf encoding. Cluster config takes precedence over the static broker setting. There is no per-query override.
 
+### Optional segments for replicated scans
+
+Keep `pinot.broker.mse.enable.replicated.leaf.optional.segments` at its default of `false` until every server the broker can dispatch to, including servers in remote clusters, runs Pinot 1.7.0 or later. Older servers ignore the optional segment list and skip those segments even if they have loaded them. Set the flag back to `false` before downgrading any of those servers below 1.7.0.
+
+When the setting is `true`, a multi-stage scan hinted with `tableOptions(is_replicated='true')` can treat new segments that are not online on all assigned servers as optional. Each worker scans the optional segments it has loaded and skips the rest; a missing required segment still fails the query. When the setting is `false`, the broker sends those new segments as required for replicated scans.
+
 ### Explain plan and stage stats for debugging
 
 Use these tools to understand and optimize MSE query behavior in production:
