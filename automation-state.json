@@ -2412,21 +2412,21 @@
   "last_run_result": "complete",
   "last_run_id": "codex-hourly-20261129T060814Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-11-29T06:09:36.295Z",
-    "released_at": "2026-11-29T06:11:40.558Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261129T070615Z",
+    "status": "held",
+    "acquired_at": "2026-11-29T07:06:54.233Z",
+    "released_at": null,
+    "lease_expires_at": "2026-11-29T07:26:54.233Z",
     "prev_holder": "codex-hourly-20261129T060814Z"
   },
   "last_run_summary": "Skipped the internal segment reload change and merged the replicated MSE scan docs.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-11-29T06:09:36.295Z",
-    "released_at": "2026-11-29T06:11:40.558Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261129T070615Z",
+    "status": "held",
+    "acquired_at": "2026-11-29T07:06:54.233Z",
+    "released_at": null,
+    "lease_expires_at": "2026-11-29T07:26:54.233Z",
     "prev_holder": "codex-hourly-20261129T060814Z"
   },
   "recent_runs": [
