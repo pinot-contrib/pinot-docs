@@ -1989,6 +1989,17 @@
       "upstream_url": "https://github.com/apache/pinot/pull/20312",
       "note": "Document the prefixed minion dataDir setting (apache/pinot#20312)"
     },
+    "20313": {
+      "merged_at": "2026-11-29T05:25:27Z",
+      "upstream_merge_sha": "233910cac51593c56fa2c2c4a5c67b3cd42e2246",
+      "upstream_url": "https://github.com/apache/pinot/pull/20313",
+      "decision": "pending",
+      "docs_pr": 1231,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1231",
+      "docs_head_sha": "82295d4f89d860a7b6cb6add6ed89c5d7ad8f1b1",
+      "note": "Document the default-off replicated-scan option, required versus optional segment behavior, and the Pinot 1.7.0 server requirement.",
+      "creation_run_id": "codex-hourly-20261129T060814Z"
+    },
     "20314": {
       "decision": "docs_created",
       "merged_at": "2026-11-24T09:35:46Z",
@@ -2211,6 +2222,13 @@
       "upstream_merge_sha": "23311e4d658984910442866a7a688e1423ccfeaa",
       "upstream_url": "https://github.com/apache/pinot/pull/20364",
       "note": "Minion test race fixes only; no production behavior or configuration changed."
+    },
+    "20367": {
+      "merged_at": "2026-11-29T05:17:57Z",
+      "upstream_merge_sha": "0864e80b14cb02bb1b1dc92902df6115c9e22180",
+      "upstream_url": "https://github.com/apache/pinot/pull/20367",
+      "decision": "not_relevant",
+      "note": "Internal server segment-directory reuse during reload and fallback handling; no new Pinot configuration or operator procedure."
     },
     "20368": {
       "decision": "docs_created",
