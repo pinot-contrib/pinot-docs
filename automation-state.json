@@ -2447,21 +2447,21 @@
   "last_run_result": "complete",
   "last_run_id": "codex-hourly-20261130T203449Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-11-30T20:35:58.151Z",
-    "released_at": "2026-11-30T20:36:25.587Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261130T213218Z",
+    "status": "held",
+    "acquired_at": "2026-11-30T21:33:14Z",
+    "released_at": null,
+    "lease_expires_at": "2026-11-30T21:48:14Z",
     "prev_holder": "codex-hourly-20261130T203449Z"
   },
   "last_run_summary": "Skipped four dependency bumps and one test-only PR.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-11-30T20:35:58.151Z",
-    "released_at": "2026-11-30T20:36:25.587Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261130T213218Z",
+    "status": "held",
+    "acquired_at": "2026-11-30T21:33:14Z",
+    "released_at": null,
+    "lease_expires_at": "2026-11-30T21:48:14Z",
     "prev_holder": "codex-hourly-20261130T203449Z"
   },
   "recent_runs": [
