@@ -497,3 +497,4 @@
 - 2026-11-29T12:08:49.885Z — No post-checkpoint master merges or pending docs follow-ups. Checkpoint `2026-11-29T05:25:27Z`; no Slack summary.
 - 2026-11-29T13:13:50.821Z — No post-checkpoint master merges or pending docs follow-ups. Checkpoint `2026-11-29T05:25:27Z`; no Slack summary.
 - 2026-11-29T14:13:21.867Z — No post-checkpoint master merges or pending docs follow-ups. Checkpoint `2026-11-29T05:25:27Z`; no Slack summary.
+- 2026-11-30T20:34:49.270Z — Skipped four dependency bumps (#20417–#20420) and a test-only change (#20311). Checkpoint `2026-11-30T19:27:41Z`; no pending follow-ups, docs PRs, or Slack summary.
