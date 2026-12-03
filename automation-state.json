@@ -1,19 +1,127 @@
 {
   "schema_version": 1,
   "description": "Durable state for the pinot-docs automation (routine rt_r0leJefO3D). Contains NO secrets (no tokens, no webhook). Checkpoint + processed-PR ledger only.",
-  "last_processed_merged_at": "2026-11-30T19:27:41Z",
-  "last_successful_run": "2026-12-01T04:13:24Z",
+  "last_processed_merged_at": "2026-12-03T02:17:55Z",
+  "last_successful_run": "2026-12-03T02:21:20Z",
   "bootstrapped_from_migrated_checkpoint": true,
   "bootstrap_run_utc": "2026-10-27T00:20:00Z",
   "most_recent_completed_pair": {
-    "upstream_pr": 20313,
-    "upstream_url": "https://github.com/apache/pinot/pull/20313",
-    "docs_pr": 1231,
-    "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1231",
+    "upstream_pr": 20430,
+    "upstream_url": "https://github.com/apache/pinot/pull/20430",
+    "docs_pr": 1234,
+    "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1234",
     "decision": "docs_created",
-    "note": "Document the default-off replicated-scan option, required versus optional segment behavior, and the Pinot 1.7.0 server requirement."
+    "note": "Documented that the existing broker query log length now applies to received and completion records, after redaction, with no default change."
   },
   "processed_prs": {
+    "19448": {
+      "decision": "docs_created",
+      "merged_at": "2026-12-01T11:07:15Z",
+      "upstream_merge_sha": "0a0c2107e6546e5b669b6efab8ca9a193dd22829",
+      "upstream_url": "https://github.com/apache/pinot/pull/19448",
+      "note": "Documented how to build the thin plugin distribution, its shared dependency layout, and its Spark/Hadoop and plugin-selection limitations.",
+      "docs_pr": 1235,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1235",
+      "docs_head_sha": "0bd0110eaa701db6cb80c8323b517d07235c8526",
+      "creation_run_id": "codex-hourly-20261201T051241Z",
+      "docs_merged_at": "2026-12-03T02:18:20Z",
+      "docs_merge_sha": "c369db26ebf90c35a5b2a0a990d8749226a9943a",
+      "upstream_comment": "https://github.com/apache/pinot/pull/19448#issuecomment-7365334703",
+      "creation_slack_status": "delivered"
+    },
+    "20415": {
+      "decision": "not_relevant",
+      "merged_at": "2026-12-01T06:08:02Z",
+      "upstream_merge_sha": "989924f0eb17411ac4bcd63864917b2915d017d6",
+      "upstream_url": "https://github.com/apache/pinot/pull/20415",
+      "note": "Mockito test dependency version bump only."
+    },
+    "20416": {
+      "decision": "not_relevant",
+      "merged_at": "2026-12-01T06:07:32Z",
+      "upstream_merge_sha": "5f4745eff8b270ff810d6b8de32a15fb34ffa756",
+      "upstream_url": "https://github.com/apache/pinot/pull/20416",
+      "note": "AWS SDK BOM version bump only; no Pinot API, configuration, or workflow change."
+    },
+    "20423": {
+      "decision": "not_relevant",
+      "merged_at": "2026-12-02T08:17:38Z",
+      "upstream_merge_sha": "fbe170c3da0bb98ce9ced81bbae0b17d9bb03d4e",
+      "upstream_url": "https://github.com/apache/pinot/pull/20423",
+      "note": "File-backed cursor-store input hardening; clients already pass the broker-issued request ID, and valid cursor requests are unchanged."
+    },
+    "20430": {
+      "decision": "docs_created",
+      "merged_at": "2026-12-01T21:16:56Z",
+      "upstream_merge_sha": "2f8fd729c3030f90220e6b3f3ba061c07541a183",
+      "upstream_url": "https://github.com/apache/pinot/pull/20430",
+      "note": "Documented that the existing broker query log length now applies to received and completion records, after redaction, with no default change.",
+      "docs_pr": 1234,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1234",
+      "docs_head_sha": "0884c01c55fcce061821c1c4c128f7f9ba18938d",
+      "creation_run_id": "codex-hourly-20261201T051241Z",
+      "docs_merged_at": "2026-12-03T02:19:07Z",
+      "docs_merge_sha": "d99ea2cbe6bf4cd2ae26d3c080a53ebe13156c15",
+      "upstream_comment": "https://github.com/apache/pinot/pull/20430#issuecomment-7365334738",
+      "creation_slack_status": "delivered"
+    },
+    "20435": {
+      "decision": "not_relevant",
+      "merged_at": "2026-12-03T02:16:51Z",
+      "upstream_merge_sha": "c3a13ec7375b1973817a19566c5aa0595df30a8f",
+      "upstream_url": "https://github.com/apache/pinot/pull/20435",
+      "note": "AWS SDK BOM version bump only; no Pinot API, configuration, or workflow change."
+    },
+    "20437": {
+      "decision": "not_relevant",
+      "merged_at": "2026-12-03T02:17:06Z",
+      "upstream_merge_sha": "4c72b4d05fcd64b2a272feb89ae3a88325a76299",
+      "upstream_url": "https://github.com/apache/pinot/pull/20437",
+      "note": "LZ4 library version bump only; no Pinot codec setting or workflow change."
+    },
+    "20438": {
+      "decision": "not_relevant",
+      "merged_at": "2026-12-03T02:17:22Z",
+      "upstream_merge_sha": "b3152c8120007297a5abd1112fc5d763b33af58a",
+      "upstream_url": "https://github.com/apache/pinot/pull/20438",
+      "note": "Nimbus JOSE/JWT dependency version bump only; no Pinot authentication settings changed."
+    },
+    "20439": {
+      "decision": "not_relevant",
+      "merged_at": "2026-12-01T21:13:55Z",
+      "upstream_merge_sha": "70e476d576b28a58d661a70e0c5dcc0b46236b2b",
+      "upstream_url": "https://github.com/apache/pinot/pull/20439",
+      "note": "Reuses a searcher for unfiltered HNSW queries on consuming segments. The configured commit-based visibility and query interface remain unchanged."
+    },
+    "20440": {
+      "decision": "docs_created",
+      "merged_at": "2026-12-01T20:54:17Z",
+      "upstream_merge_sha": "43f1d962fc169fb818a63295c37d6811138e05ab",
+      "upstream_url": "https://github.com/apache/pinot/pull/20440",
+      "note": "Documented when the broker reports the originating worker failure and when cancellation remains visible, including the mixed-version fallback.",
+      "docs_pr": 1233,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1233",
+      "docs_head_sha": "ba288ef58e9cdd73fc6201ff731c917a52f7ea4b",
+      "creation_run_id": "codex-hourly-20261201T051241Z",
+      "docs_merged_at": "2026-12-03T02:18:49Z",
+      "docs_merge_sha": "46e75c2f55b5c1100579836b1095532ffd829aa6",
+      "upstream_comment": "https://github.com/apache/pinot/pull/20440#issuecomment-7365334701",
+      "creation_slack_status": "delivered"
+    },
+    "20443": {
+      "decision": "not_relevant",
+      "merged_at": "2026-12-03T02:17:39Z",
+      "upstream_merge_sha": "367767a301b2044a26934a971fe977cbfb21a0ba",
+      "upstream_url": "https://github.com/apache/pinot/pull/20443",
+      "note": "Flink dependency patch bump only; no connector configuration or compatibility guidance changed."
+    },
+    "20444": {
+      "decision": "not_relevant",
+      "merged_at": "2026-12-03T02:17:55Z",
+      "upstream_merge_sha": "7bee27b33c9e7c5dc03ba5629cfada1ea1079dfe",
+      "upstream_url": "https://github.com/apache/pinot/pull/20444",
+      "note": "Scala Maven plugin version bump only; no source-build workflow change."
+    },
     "18486": {
       "decision": "docs_created",
       "docs_pr": 1178,
@@ -2445,24 +2553,24 @@
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
   "last_run_result": "complete",
-  "last_run_id": "codex-hourly-20261201T041210Z",
+  "last_run_id": "codex-hourly-20261201T051241Z",
   "lock": {
-    "holder": "codex-hourly-20261201T051241Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-03T02:15:18Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-03T02:30:18Z",
-    "prev_holder": "codex-hourly-20261201T041210Z"
+    "released_at": "2026-12-03T02:21:20Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261201T051241Z"
   },
-  "last_run_summary": "No new master PRs or pending docs follow-ups.",
+  "last_run_summary": "Reviewed 12 upstream merges, merged three docs follow-ups, and recorded nine skips.",
   "run_history_note": "",
   "lease": {
-    "holder": "codex-hourly-20261201T051241Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-03T02:15:18Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-03T02:30:18Z",
-    "prev_holder": "codex-hourly-20261201T041210Z"
+    "released_at": "2026-12-03T02:21:20Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261201T051241Z"
   },
   "recent_runs": [
     {
@@ -4324,9 +4432,44 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-11-30T19:27:41Z",
       "slack_status": "not_applicable"
+    },
+    {
+      "run_id": "codex-hourly-20261201T051241Z",
+      "started_utc": "2026-12-03T02:15:18Z",
+      "finished_utc": "2026-12-03T02:21:20Z",
+      "result": "complete",
+      "new_prs": [
+        20416,
+        20415,
+        19448,
+        20440,
+        20439,
+        20430,
+        20423,
+        20435,
+        20437,
+        20438,
+        20443,
+        20444
+      ],
+      "docs_prs_created": [
+        1235,
+        1233,
+        1234
+      ],
+      "docs_prs_merged": [
+        1235,
+        1233,
+        1234
+      ],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-03T02:17:55Z",
+      "slack_status": "delivered",
+      "slack_http_status": 200,
+      "triggered_utc": "2026-12-01T05:12:41.254Z"
     }
   ],
-  "last_run_note": "Verified no new master merges or pending follow-ups; checkpoint unchanged and no Slack summary.",
+  "last_run_note": "Verified all three upstream links; no pending follow-ups. Slack summary delivered.",
   "run_log": [
     {
       "run_id": "run-20261107T100112Z-opus48-875",
@@ -6381,6 +6524,41 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-11-30T19:27:41Z",
       "slack_status": "not_applicable"
+    },
+    {
+      "run_id": "codex-hourly-20261201T051241Z",
+      "started_utc": "2026-12-03T02:15:18Z",
+      "finished_utc": "2026-12-03T02:21:20Z",
+      "result": "complete",
+      "new_prs": [
+        20416,
+        20415,
+        19448,
+        20440,
+        20439,
+        20430,
+        20423,
+        20435,
+        20437,
+        20438,
+        20443,
+        20444
+      ],
+      "docs_prs_created": [
+        1235,
+        1233,
+        1234
+      ],
+      "docs_prs_merged": [
+        1235,
+        1233,
+        1234
+      ],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-03T02:17:55Z",
+      "slack_status": "delivered",
+      "slack_http_status": 200,
+      "triggered_utc": "2026-12-01T05:12:41.254Z"
     }
   ],
   "run_history": [
@@ -8472,18 +8650,76 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-11-30T19:27:41Z",
       "slack_status": "not_applicable"
+    },
+    {
+      "run_id": "codex-hourly-20261201T051241Z",
+      "started_utc": "2026-12-03T02:15:18Z",
+      "finished_utc": "2026-12-03T02:21:20Z",
+      "result": "complete",
+      "new_prs": [
+        20416,
+        20415,
+        19448,
+        20440,
+        20439,
+        20430,
+        20423,
+        20435,
+        20437,
+        20438,
+        20443,
+        20444
+      ],
+      "docs_prs_created": [
+        1235,
+        1233,
+        1234
+      ],
+      "docs_prs_merged": [
+        1235,
+        1233,
+        1234
+      ],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-03T02:17:55Z",
+      "slack_status": "delivered",
+      "slack_http_status": 200,
+      "triggered_utc": "2026-12-01T05:12:41.254Z"
     }
   ],
   "last_run": {
-    "run_id": "codex-hourly-20261201T041210Z",
-    "started_utc": "2026-12-01T04:12:10.499Z",
-    "finished_utc": "2026-12-01T04:13:24Z",
+    "run_id": "codex-hourly-20261201T051241Z",
+    "started_utc": "2026-12-03T02:15:18Z",
+    "finished_utc": "2026-12-03T02:21:20Z",
     "result": "complete",
-    "new_prs": [],
-    "docs_prs_created": [],
-    "docs_prs_merged": [],
+    "new_prs": [
+      20416,
+      20415,
+      19448,
+      20440,
+      20439,
+      20430,
+      20423,
+      20435,
+      20437,
+      20438,
+      20443,
+      20444
+    ],
+    "docs_prs_created": [
+      1235,
+      1233,
+      1234
+    ],
+    "docs_prs_merged": [
+      1235,
+      1233,
+      1234
+    ],
     "pending_docs_prs": [],
-    "checkpoint": "2026-11-30T19:27:41Z",
-    "slack_status": "not_applicable"
+    "checkpoint": "2026-12-03T02:17:55Z",
+    "slack_status": "delivered",
+    "slack_http_status": 200,
+    "triggered_utc": "2026-12-01T05:12:41.254Z"
   }
 }

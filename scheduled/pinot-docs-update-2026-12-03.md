@@ -1,0 +1,20 @@
+# Pinot docs update — 2026-12-03 UTC
+
+## Catch-up check — 2026-12-03T02:15:18Z
+
+This run processed the delayed 2026-12-01T05:12:41.254Z heartbeat against the live shared checkpoint. The complete GitHub inventory matched all 12 first-parent commits after `2026-11-30T19:27:41Z` on `master`. Five additional dependency updates merged during the run and were included.
+
+- [Pinot #20416](https://github.com/apache/pinot/pull/20416): AWS SDK BOM version bump only; no Pinot API, configuration, or workflow change.
+- [Pinot #20415](https://github.com/apache/pinot/pull/20415): Mockito test dependency version bump only.
+- [Pinot #19448](https://github.com/apache/pinot/pull/19448) → [docs #1235](https://github.com/pinot-contrib/pinot-docs/pull/1235) merged; [upstream link verified](https://github.com/apache/pinot/pull/19448#issuecomment-7365334703): Documented how to build the thin plugin distribution, its shared dependency layout, and its Spark/Hadoop and plugin-selection limitations.
+- [Pinot #20440](https://github.com/apache/pinot/pull/20440) → [docs #1233](https://github.com/pinot-contrib/pinot-docs/pull/1233) merged; [upstream link verified](https://github.com/apache/pinot/pull/20440#issuecomment-7365334701): Documented when the broker reports the originating worker failure and when cancellation remains visible, including the mixed-version fallback.
+- [Pinot #20439](https://github.com/apache/pinot/pull/20439): Reuses a searcher for unfiltered HNSW queries on consuming segments. The configured commit-based visibility and query interface remain unchanged.
+- [Pinot #20430](https://github.com/apache/pinot/pull/20430) → [docs #1234](https://github.com/pinot-contrib/pinot-docs/pull/1234) merged; [upstream link verified](https://github.com/apache/pinot/pull/20430#issuecomment-7365334738): Documented that the existing broker query log length now applies to received and completion records, after redaction, with no default change.
+- [Pinot #20423](https://github.com/apache/pinot/pull/20423): File-backed cursor-store input hardening; clients already pass the broker-issued request ID, and valid cursor requests are unchanged.
+- [Pinot #20435](https://github.com/apache/pinot/pull/20435): AWS SDK BOM version bump only; no Pinot API, configuration, or workflow change.
+- [Pinot #20437](https://github.com/apache/pinot/pull/20437): LZ4 library version bump only; no Pinot codec setting or workflow change.
+- [Pinot #20438](https://github.com/apache/pinot/pull/20438): Nimbus JOSE/JWT dependency version bump only; no Pinot authentication settings changed.
+- [Pinot #20443](https://github.com/apache/pinot/pull/20443): Flink dependency patch bump only; no connector configuration or compatibility guidance changed.
+- [Pinot #20444](https://github.com/apache/pinot/pull/20444): Scala Maven plugin version bump only; no source-build workflow change.
+
+Local changed-file validation and hosted docs and GitBook checks passed on all three follow-ups. No pending follow-ups. Shared checkpoint advanced to `2026-12-03T02:17:55Z`. Slack summary delivered.
