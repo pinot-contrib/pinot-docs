@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "Durable state for the pinot-docs automation (routine rt_r0leJefO3D). Contains NO secrets (no tokens, no webhook). Checkpoint + processed-PR ledger only.",
   "last_processed_merged_at": "2026-12-03T02:17:55Z",
-  "last_successful_run": "2026-12-03T05:39:55Z",
+  "last_successful_run": "2026-12-03T06:35:59Z",
   "bootstrapped_from_migrated_checkpoint": true,
   "bootstrap_run_utc": "2026-10-27T00:20:00Z",
   "most_recent_completed_pair": {
@@ -2553,24 +2553,24 @@
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
   "last_run_result": "complete",
-  "last_run_id": "codex-hourly-20261203T053847Z",
+  "last_run_id": "codex-hourly-20261203T063448Z",
   "lock": {
-    "holder": "codex-hourly-20261203T063448Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-03T06:35:24Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-03T06:50:24Z",
-    "prev_holder": "codex-hourly-20261203T053847Z"
+    "released_at": "2026-12-03T06:35:59Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261203T063448Z"
   },
   "last_run_summary": "No new master PRs or pending docs follow-ups.",
   "run_history_note": "",
   "lease": {
-    "holder": "codex-hourly-20261203T063448Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-03T06:35:24Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-03T06:50:24Z",
-    "prev_holder": "codex-hourly-20261203T053847Z"
+    "released_at": "2026-12-03T06:35:59Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261203T063448Z"
   },
   "recent_runs": [
     {
@@ -4508,6 +4508,18 @@
       "run_id": "codex-hourly-20261203T053847Z",
       "started_utc": "2026-12-03T05:38:47.904Z",
       "finished_utc": "2026-12-03T05:39:55Z",
+      "result": "complete",
+      "new_prs": [],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-03T02:17:55Z",
+      "slack_status": "not_applicable"
+    },
+    {
+      "run_id": "codex-hourly-20261203T063448Z",
+      "started_utc": "2026-12-03T06:34:48.794Z",
+      "finished_utc": "2026-12-03T06:35:59Z",
       "result": "complete",
       "new_prs": [],
       "docs_prs_created": [],
@@ -6648,6 +6660,18 @@
       "run_id": "codex-hourly-20261203T053847Z",
       "started_utc": "2026-12-03T05:38:47.904Z",
       "finished_utc": "2026-12-03T05:39:55Z",
+      "result": "complete",
+      "new_prs": [],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-03T02:17:55Z",
+      "slack_status": "not_applicable"
+    },
+    {
+      "run_id": "codex-hourly-20261203T063448Z",
+      "started_utc": "2026-12-03T06:34:48.794Z",
+      "finished_utc": "2026-12-03T06:35:59Z",
       "result": "complete",
       "new_prs": [],
       "docs_prs_created": [],
@@ -8829,12 +8853,24 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-03T02:17:55Z",
       "slack_status": "not_applicable"
+    },
+    {
+      "run_id": "codex-hourly-20261203T063448Z",
+      "started_utc": "2026-12-03T06:34:48.794Z",
+      "finished_utc": "2026-12-03T06:35:59Z",
+      "result": "complete",
+      "new_prs": [],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-03T02:17:55Z",
+      "slack_status": "not_applicable"
     }
   ],
   "last_run": {
-    "run_id": "codex-hourly-20261203T053847Z",
-    "started_utc": "2026-12-03T05:38:47.904Z",
-    "finished_utc": "2026-12-03T05:39:55Z",
+    "run_id": "codex-hourly-20261203T063448Z",
+    "started_utc": "2026-12-03T06:34:48.794Z",
+    "finished_utc": "2026-12-03T06:35:59Z",
     "result": "complete",
     "new_prs": [],
     "docs_prs_created": [],
