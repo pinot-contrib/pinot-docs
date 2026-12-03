@@ -2555,21 +2555,21 @@
   "last_run_result": "complete",
   "last_run_id": "codex-hourly-20261203T124128Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-03T12:42:12Z",
-    "released_at": "2026-12-03T12:42:52Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261203T133859Z",
+    "status": "held",
+    "acquired_at": "2026-12-03T13:40:06Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-03T13:55:06Z",
     "prev_holder": "codex-hourly-20261203T124128Z"
   },
   "last_run_summary": "No new master PRs or pending docs follow-ups.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-03T12:42:12Z",
-    "released_at": "2026-12-03T12:42:52Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261203T133859Z",
+    "status": "held",
+    "acquired_at": "2026-12-03T13:40:06Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-03T13:55:06Z",
     "prev_holder": "codex-hourly-20261203T124128Z"
   },
   "recent_runs": [
