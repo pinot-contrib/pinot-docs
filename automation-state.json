@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "Durable state for the pinot-docs automation (routine rt_r0leJefO3D). Contains NO secrets (no tokens, no webhook). Checkpoint + processed-PR ledger only.",
   "last_processed_merged_at": "2026-12-03T13:22:26Z",
-  "last_successful_run": "2026-12-03T13:40:33Z",
+  "last_successful_run": "2026-12-03T14:48:42Z",
   "bootstrapped_from_migrated_checkpoint": true,
   "bootstrap_run_utc": "2026-10-27T00:20:00Z",
   "most_recent_completed_pair": {
@@ -2581,24 +2581,24 @@
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
   "last_run_result": "complete",
-  "last_run_id": "codex-hourly-20261203T133859Z",
+  "last_run_id": "codex-hourly-20261203T144200Z",
   "lock": {
-    "holder": "codex-hourly-20261203T144200Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-03T14:47:58Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-03T15:02:58Z",
-    "prev_holder": "codex-hourly-20261203T133859Z"
+    "released_at": "2026-12-03T14:48:42Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261203T144200Z"
   },
-  "last_run_summary": "Reviewed four version-only upstream changes; no docs follow-ups.",
+  "last_run_summary": "No new master PRs or pending docs follow-ups.",
   "run_history_note": "",
   "lease": {
-    "holder": "codex-hourly-20261203T144200Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-03T14:47:58Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-03T15:02:58Z",
-    "prev_holder": "codex-hourly-20261203T133859Z"
+    "released_at": "2026-12-03T14:48:42Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261203T144200Z"
   },
   "recent_runs": [
     {
@@ -4644,9 +4644,21 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-03T13:22:26Z",
       "slack_status": "not_applicable"
+    },
+    {
+      "run_id": "codex-hourly-20261203T144200Z",
+      "started_utc": "2026-12-03T14:42:00.539Z",
+      "finished_utc": "2026-12-03T14:48:42Z",
+      "result": "complete",
+      "new_prs": [],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-03T13:22:26Z",
+      "slack_status": "not_applicable"
     }
   ],
-  "last_run_note": "Recorded four explicit skips and advanced the shared checkpoint; no docs PR or Slack summary.",
+  "last_run_note": "Verified no new master merges or pending follow-ups; checkpoint unchanged and no Slack summary.",
   "run_log": [
     {
       "run_id": "run-20261107T100112Z-opus48-875",
@@ -6880,6 +6892,18 @@
         20452,
         20453
       ],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-03T13:22:26Z",
+      "slack_status": "not_applicable"
+    },
+    {
+      "run_id": "codex-hourly-20261203T144200Z",
+      "started_utc": "2026-12-03T14:42:00.539Z",
+      "finished_utc": "2026-12-03T14:48:42Z",
+      "result": "complete",
+      "new_prs": [],
       "docs_prs_created": [],
       "docs_prs_merged": [],
       "pending_docs_prs": [],
@@ -9160,19 +9184,26 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-03T13:22:26Z",
       "slack_status": "not_applicable"
+    },
+    {
+      "run_id": "codex-hourly-20261203T144200Z",
+      "started_utc": "2026-12-03T14:42:00.539Z",
+      "finished_utc": "2026-12-03T14:48:42Z",
+      "result": "complete",
+      "new_prs": [],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-03T13:22:26Z",
+      "slack_status": "not_applicable"
     }
   ],
   "last_run": {
-    "run_id": "codex-hourly-20261203T133859Z",
-    "started_utc": "2026-12-03T13:38:59.994Z",
-    "finished_utc": "2026-12-03T13:40:33Z",
+    "run_id": "codex-hourly-20261203T144200Z",
+    "started_utc": "2026-12-03T14:42:00.539Z",
+    "finished_utc": "2026-12-03T14:48:42Z",
     "result": "complete",
-    "new_prs": [
-      20449,
-      20450,
-      20452,
-      20453
-    ],
+    "new_prs": [],
     "docs_prs_created": [],
     "docs_prs_merged": [],
     "pending_docs_prs": [],
