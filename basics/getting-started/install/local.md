@@ -50,6 +50,12 @@ cd pinot
 mvn install package -DskipTests -Pbin-dist
 cd build
 ```
+
+To build the opt-in thin plugin distribution, run `mvn install package -DskipTests -Pbin-dist,thin-plugins` from the repository root on a source revision that includes the profile (Pinot 1.7.0 development or later). The default `bin-dist` build still uses shaded plugin jars.
+
+The thin distribution keeps each plugin JAR and its `pinot-plugin.classpath` index under `plugins/`, with shared dependencies under `plugin-libs/`. Keep both directories when deploying the build. If you set `PLUGINS_INCLUDE`, list every plugin your deployment needs, including its input format and ingestion runner plugins.
+
+Use the default distribution for Spark or Hadoop ingestion. The thin distribution does not include those external ingestion plugins.
 {% endtab %}
 
 {% tab title="Homebrew" %}
