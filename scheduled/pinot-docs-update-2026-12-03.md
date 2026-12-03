@@ -81,3 +81,11 @@ The paginated GitHub inventory matched the first-parent history on `master`: no 
 ## Hourly check — 2026-12-03T15:46:30.759Z
 
 The paginated GitHub inventory matched the first-parent history on `master`: no new merges after `2026-12-03T13:22:26Z`. No pending follow-ups, new docs PRs, or Slack summary. The checkpoint is unchanged.
+
+## Hourly check — 2026-12-03T18:49:34.026Z
+
+The paginated GitHub inventory matched one first-parent merge after `2026-12-03T13:22:26Z`.
+
+- [Pinot #20411](https://github.com/apache/pinot/pull/20411): The Confluent JSON plugin security fix updates a transitive dependency and its license entry only; no documented setup, configuration, or operator action changed.
+
+No pending follow-ups or new docs PRs. The checkpoint advanced to `2026-12-03T18:48:24Z`. No Slack summary was sent.
