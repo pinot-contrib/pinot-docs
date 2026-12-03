@@ -91,6 +91,8 @@ For a step-by-step walkthrough, see [Reload a Table Segment](segment-reload.md).
 Reload applies config changes to the segment's existing data. If you need the segment rebuilt with new columns or compatible data-type changes applied to every record, use [RefreshSegmentTask](#refresh-segments-with-a-minion-task) instead.
 {% endhint %}
 
+Starting with Pinot 1.7.0, sealing a realtime segment counts all values in each raw (no-dictionary) multi-value column, rather than counting one entry per row. Pinot uses this count when building range and Bloom indexes and when deciding whether it can reuse vector distances. Upgrading or reloading does not correct the stored count in segments that were already sealed. If you need to correct an affected segment, rebuild it; a reload, even with `forceDownload=true`, is not enough.
+
 ## Refresh segments with a Minion task
 **What it does.** The RefreshSegmentTask is a Minion task that detects segments whose last-refresh timestamp is older than the table config or schema modification time. For each stale segment it downloads the data, regenerates the segment from scratch using the current config and schema, and uploads the result.
 
