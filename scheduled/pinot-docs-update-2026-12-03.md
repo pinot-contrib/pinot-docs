@@ -97,3 +97,7 @@ The paginated GitHub inventory matched one first-parent merge after `2026-12-03T
 - [Pinot #20448](https://github.com/apache/pinot/pull/20448) → [docs #1236](https://github.com/pinot-contrib/pinot-docs/pull/1236): Documented the corrected raw multi-value entry count for newly sealed realtime segments and when older segments need a rebuild rather than a reload. The local docs validator, hosted docs checks, and both GitBook checks passed. The docs PR was squash-merged and its [upstream comment](https://github.com/apache/pinot/pull/20448#issuecomment-7390262925) verified.
 
 No pending follow-ups. The checkpoint advanced to `2026-12-03T18:53:33Z`. Slack summary delivered.
+
+## 20:45 UTC — hourly check
+
+The paginated GitHub inventory matched the first-parent history on `master`: no new merges after `2026-12-03T18:53:33Z`. No pending follow-ups, new docs PRs, or Slack summary. The checkpoint is unchanged.
