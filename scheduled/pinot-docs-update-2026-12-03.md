@@ -89,3 +89,11 @@ The paginated GitHub inventory matched one first-parent merge after `2026-12-03T
 - [Pinot #20411](https://github.com/apache/pinot/pull/20411): The Confluent JSON plugin security fix updates a transitive dependency and its license entry only; no documented setup, configuration, or operator action changed.
 
 No pending follow-ups or new docs PRs. The checkpoint advanced to `2026-12-03T18:48:24Z`. No Slack summary was sent.
+
+## Hourly check — 2026-12-03T19:45:34.193Z
+
+The paginated GitHub inventory matched one first-parent merge after `2026-12-03T18:48:24Z`.
+
+- [Pinot #20448](https://github.com/apache/pinot/pull/20448) → [docs #1236](https://github.com/pinot-contrib/pinot-docs/pull/1236): Documented the corrected raw multi-value entry count for newly sealed realtime segments and when older segments need a rebuild rather than a reload. The local docs validator, hosted docs checks, and both GitBook checks passed. The docs PR was squash-merged and its [upstream comment](https://github.com/apache/pinot/pull/20448#issuecomment-7390262925) verified.
+
+No pending follow-ups. The checkpoint advanced to `2026-12-03T18:53:33Z`. Slack summary delivered.
