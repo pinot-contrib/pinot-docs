@@ -182,6 +182,8 @@ If you want more reliable stage stats on query error paths, brokers can also swi
 
 Keep `pinot.broker.mse.stream.stats` disabled during rolling upgrades until every server supports the streaming `SubmitWithStream` RPC. Pinot does not fall back automatically on mixed-version clusters. If you enable the feature, `pinot.broker.mse.stream.stats.drain.ms` (default `50`) controls how long the broker waits for late-arriving stage stats after results are otherwise ready.
 
+When a worker failure causes the broker to cancel the rest of a streaming query, the broker can return the original worker error code and message instead of the resulting cancellation. This requires the failing server to send its error code; older servers that support streaming stats but omit that code may still return a cancellation to the client. An explicit user cancellation is not replaced by a subsequent worker failure.
+
 Starting in Pinot 1.6.0, stage stats also include pipeline-breaker child operators by default. That richer tree is usually preferable for debugging joins and semi-joins, but if an existing downstream parser expects the 1.5-era shape you can temporarily restore it with `pinot.query.mse.skip.pipeline.breaker.stats=true`.
 
 ## Choosing between standard MSE and Lite Mode
