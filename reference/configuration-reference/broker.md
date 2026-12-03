@@ -154,6 +154,8 @@ ConfigurationException: Duplicate key found in /path/to/broker.conf at line 10 a
 
 The `org.apache.pinot.broker.querylog.QueryLogger` logger emits both the pre-processing `SQL query for request ...` record and the query-completion record with statistics. Only the pre-processing record carries the SLF4J marker `QUERY_RECEIVED`, so you can filter or route it independently without matching message text.
 
+`pinot.broker.query.log.length` limits the SQL text in query-completion records and, starting with Pinot 1.7.0, query-received records. The limit applies after any configured SQL redaction and does not truncate the rest of the log record. The default, `Integer.MAX_VALUE`, effectively disables truncation.
+
 For example, add this Log4j2 filter to an appender that ships logs to exclude query-received records from that destination while leaving completion records unaffected by this filter:
 
 ```xml
