@@ -94,3 +94,11 @@ The paginated GitHub inventory matched the first-parent history on `master`: no 
 ## 20:06 UTC — hourly check
 
 The paginated GitHub inventory matched the first-parent history on `master`: no merges after `2026-12-04T13:20:56Z`. No pending docs follow-ups. The checkpoint is unchanged; no Slack summary was sent.
+
+## 21:09 UTC — hourly check
+
+The paginated GitHub inventory matched one first-parent merge after `2026-12-04T13:20:56Z`.
+
+- [Pinot #20428](https://github.com/apache/pinot/pull/20428) → [docs #1238](https://github.com/pinot-contrib/pinot-docs/pull/1238): Documented the controller staging allowlist and upgrade steps for metadata copy and realtime segment reingestion. Local validation, the hosted docs validator, and both GitBook checks passed. The PR was squash-merged and the [upstream comment](https://github.com/apache/pinot/pull/20428#issuecomment-7424369729) verified.
+
+The checkpoint advanced to `2026-12-04T20:08:20Z`. No pending follow-ups. Slack summary delivered.
