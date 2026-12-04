@@ -8,3 +8,9 @@ The paginated GitHub inventory matched two first-parent merges after `2026-12-03
 - [Pinot #20410](https://github.com/apache/pinot/pull/20410) → [docs #1237](https://github.com/pinot-contrib/pinot-docs/pull/1237): Documented the shared Netty direct-memory limit and gauges, and migration from shaded TLS types in custom Java code. The local docs validator and both GitBook checks passed. The hosted docs validator has not reported on the PR head, so the PR remains open and no upstream comment was posted.
 
 The docs follow-up remains pending. The checkpoint advanced to `2026-12-04T00:30:05Z`. Slack summary delivered.
+
+## 01:45 UTC — hourly check
+
+The paginated GitHub inventory matched the one pending first-parent merge on `master`. The hosted docs validator and both GitBook checks passed on the exact head of [docs #1237](https://github.com/pinot-contrib/pinot-docs/pull/1237). The PR was squash-merged, and its [upstream comment](https://github.com/apache/pinot/pull/20410#issuecomment-7398223585) was verified on [Pinot #20410](https://github.com/apache/pinot/pull/20410).
+
+The checkpoint advanced to `2026-12-04T00:30:51Z`. No pending follow-ups remain. No new docs PR was created this run, so no Slack summary was sent.
