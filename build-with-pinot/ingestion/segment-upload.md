@@ -179,12 +179,14 @@ The metadata tarball contains the segment metadata files, typically `creation.me
 
 If you set `COPY_SEGMENT_TO_DEEP_STORE: true`, the controller copies the segment from `DOWNLOAD_URI` into Pinot deep store and stores the final deep-store URI in segment metadata. This is useful when the ingestion job writes to a staging location instead of the final deep-store path.
 
+On Pinot versions that support `controller.segment.upload.allowedSources`, add external staging directories to that [controller setting](../../reference/configuration-reference/controller.md) before enabling metadata copy. For the example below, add `controller.segment.upload.allowedSources=myTable=s3://staging-bucket/segments/myTable/` to the controller properties. Use the exact stored raw table name, preserving case and omitting the `_OFFLINE` or `_REALTIME` suffix.
+
 Example:
 
 ```bash
 curl -X POST "http://localhost:9000/v2/segments?tableName=myTable&tableType=OFFLINE" \\
   -H "UPLOAD_TYPE: METADATA" \\
-  -H "DOWNLOAD_URI: s3://staging-bucket/segments/myTable_2024-01-01_2024-01-02_0.tar.gz" \\
+  -H "DOWNLOAD_URI: s3://staging-bucket/segments/myTable/myTable_2024-01-01_2024-01-02_0.tar.gz" \\
   -H "COPY_SEGMENT_TO_DEEP_STORE: true" \\
   -F "file=@/path/to/myTable_2024-01-01_2024-01-02_0.metadata.tar.gz"
 ```
@@ -207,6 +209,8 @@ If you need to metadata-push many segments in one call, use `POST /segments/batc
   * an `all_segments_metadata` file mapping segment names to `DOWNLOAD_URI` values
 
 This endpoint is only for metadata push.
+
+If you enable `COPY_SEGMENT_TO_DEEP_STORE` for a batch, the same staging restrictions apply to every segment source.
 
 ## Job types and Pinot Admin mapping
 

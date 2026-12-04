@@ -228,6 +228,12 @@ Intentional promotion or reuse of an existing segment artifact whose embedded so
 
 *Source: [PR #19231](https://github.com/apache/pinot/pull/19231)*
 
+### Metadata copy requires trusted staging directories
+
+Before upgrading controllers, configure `controller.segment.upload.allowedSources` for jobs that copy segment files from external staging during single or batch metadata push, or reingest realtime segments from staging. Unlisted sources outside the destination table's deep-store directory return HTTP 400. No setting is needed for in-place uploads from that directory. See [metadata push](../build-with-pinot/ingestion/segment-upload.md#metadata-push) for a table-scoped configuration example.
+
+*Source: [PR #20428](https://github.com/apache/pinot/pull/20428)*
+
 ### EXPR_MIN, EXPR_MAX, and time-series aggregation now honor null handling
 
 With query option `enableNullHandling=true`, `EXPR_MIN` and `EXPR_MAX` now skip a row when any measuring column is `NULL`. A null projection column remains valid payload and does not disqualify the row. Previously, a null measuring value was read as the column's default value and could incorrectly win the minimum or maximum comparison.
