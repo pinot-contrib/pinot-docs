@@ -2634,21 +2634,21 @@
   "last_run_result": "complete",
   "last_run_id": "codex-hourly-20261204T014548Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-04T01:46:18Z",
-    "released_at": "2026-12-04T01:47:10Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261204T024648Z",
+    "status": "held",
+    "acquired_at": "2026-12-04T02:47:12Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-04T03:02:12Z",
     "prev_holder": "codex-hourly-20261204T014548Z"
   },
   "last_run_summary": "Merged the pending gRPC direct-memory docs follow-up and linked it upstream.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-04T01:46:18Z",
-    "released_at": "2026-12-04T01:47:10Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261204T024648Z",
+    "status": "held",
+    "acquired_at": "2026-12-04T02:47:12Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-04T03:02:12Z",
     "prev_holder": "codex-hourly-20261204T014548Z"
   },
   "recent_runs": [
