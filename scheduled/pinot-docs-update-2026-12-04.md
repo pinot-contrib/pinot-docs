@@ -14,3 +14,7 @@ The docs follow-up remains pending. The checkpoint advanced to `2026-12-04T00:30
 The paginated GitHub inventory matched the one pending first-parent merge on `master`. The hosted docs validator and both GitBook checks passed on the exact head of [docs #1237](https://github.com/pinot-contrib/pinot-docs/pull/1237). The PR was squash-merged, and its [upstream comment](https://github.com/apache/pinot/pull/20410#issuecomment-7398223585) was verified on [Pinot #20410](https://github.com/apache/pinot/pull/20410).
 
 The checkpoint advanced to `2026-12-04T00:30:51Z`. No pending follow-ups remain. No new docs PR was created this run, so no Slack summary was sent.
+
+## 02:46 UTC — hourly check
+
+The paginated GitHub inventory matched the first-parent history on `master`: no new merges after `2026-12-04T00:30:51Z`. No pending follow-ups or new docs PRs. The checkpoint is unchanged; no Slack summary was sent.
