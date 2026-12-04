@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "description": "Durable state for the pinot-docs automation (routine rt_r0leJefO3D). Contains NO secrets (no tokens, no webhook). Checkpoint + processed-PR ledger only.",
-  "last_processed_merged_at": "2026-12-03T22:21:17Z",
+  "last_processed_merged_at": "2026-12-04T00:30:05Z",
   "last_successful_run": "2026-12-03T23:47:00Z",
   "bootstrapped_from_migrated_checkpoint": true,
   "bootstrap_run_utc": "2026-10-27T00:20:00Z",
@@ -14,6 +14,26 @@
     "note": "Documented the corrected raw multi-value entry count for newly sealed realtime segments and when older segments need a rebuild rather than a reload."
   },
   "processed_prs": {
+    "20409": {
+      "decision": "not_relevant",
+      "merged_at": "2026-12-04T00:30:05Z",
+      "upstream_merge_sha": "6521584d003fc26e1125b6d464c0dfa72da74ac1",
+      "upstream_url": "https://github.com/apache/pinot/pull/20409",
+      "note": "Root POM only: managed Netty maintenance/security upgrade to 4.2.21.Final. No new compatibility action or configuration contract in Pinot."
+    },
+    "20410": {
+      "decision": "pending",
+      "merged_at": "2026-12-04T00:30:51Z",
+      "upstream_merge_sha": "86091a1fe5f131c6780437973dd852327a93d980",
+      "upstream_url": "https://github.com/apache/pinot/pull/20410",
+      "docs_pr": 1237,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1237",
+      "docs_head_sha": "26af0272d9748bef85d5256867001a65f2d88c08",
+      "note": "Documented the shared Netty direct-memory limit and gauges, and migration from shaded TLS types in custom Java code.",
+      "creation_run_id": "codex-hourly-20261204T004347Z",
+      "pending_step": "Wait for the hosted Validate changed docs check on the exact head; then merge, verify the merge, and post one upstream link.",
+      "creation_slack_status": "delivered"
+    },
     "20451": {
       "decision": "not_relevant",
       "merged_at": "2026-12-03T22:21:17Z",
@@ -2609,25 +2629,25 @@
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
-  "last_run_result": "complete",
-  "last_run_id": "codex-hourly-20261203T234616Z",
+  "last_run_result": "pending",
+  "last_run_id": "codex-hourly-20261204T004347Z",
   "lock": {
-    "holder": "codex-hourly-20261204T004347Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-04T00:44:13Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-04T00:59:13Z",
-    "prev_holder": "codex-hourly-20261203T234616Z"
+    "released_at": "2026-12-04T00:49:17Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261204T004347Z"
   },
-  "last_run_summary": "No new upstream merges or pending docs follow-ups.",
+  "last_run_summary": "Opened the shared Netty gRPC docs follow-up; hosted validation is pending.",
   "run_history_note": "",
   "lease": {
-    "holder": "codex-hourly-20261204T004347Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-04T00:44:13Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-04T00:59:13Z",
-    "prev_holder": "codex-hourly-20261203T234616Z"
+    "released_at": "2026-12-04T00:49:17Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261204T004347Z"
   },
   "recent_runs": [
     {
@@ -4780,9 +4800,29 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-03T22:21:17Z",
       "slack_status": "not_applicable"
+    },
+    {
+      "run_id": "codex-hourly-20261204T004347Z",
+      "started_utc": "2026-12-04T00:43:47.469Z",
+      "finished_utc": "2026-12-04T00:49:17Z",
+      "result": "pending",
+      "new_prs": [
+        20409,
+        20410
+      ],
+      "docs_prs_created": [
+        1237
+      ],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [
+        1237
+      ],
+      "checkpoint": "2026-12-04T00:30:05Z",
+      "slack_status": "delivered",
+      "slack_http_status": 200
     }
   ],
-  "last_run_note": "Paginated GitHub inventory and first-parent history agree; checkpoint unchanged. No Slack summary.",
+  "last_run_note": "Advanced through #20409; #20410 remains pending behind hosted validation.",
   "run_log": [
     {
       "run_id": "run-20261107T100112Z-opus48-875",
@@ -7128,6 +7168,26 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-03T22:21:17Z",
       "slack_status": "not_applicable"
+    },
+    {
+      "run_id": "codex-hourly-20261204T004347Z",
+      "started_utc": "2026-12-04T00:43:47.469Z",
+      "finished_utc": "2026-12-04T00:49:17Z",
+      "result": "pending",
+      "new_prs": [
+        20409,
+        20410
+      ],
+      "docs_prs_created": [
+        1237
+      ],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [
+        1237
+      ],
+      "checkpoint": "2026-12-04T00:30:05Z",
+      "slack_status": "delivered",
+      "slack_http_status": 200
     }
   ],
   "run_history": [
@@ -9510,18 +9570,46 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-03T22:21:17Z",
       "slack_status": "not_applicable"
+    },
+    {
+      "run_id": "codex-hourly-20261204T004347Z",
+      "started_utc": "2026-12-04T00:43:47.469Z",
+      "finished_utc": "2026-12-04T00:49:17Z",
+      "result": "pending",
+      "new_prs": [
+        20409,
+        20410
+      ],
+      "docs_prs_created": [
+        1237
+      ],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [
+        1237
+      ],
+      "checkpoint": "2026-12-04T00:30:05Z",
+      "slack_status": "delivered",
+      "slack_http_status": 200
     }
   ],
   "last_run": {
-    "run_id": "codex-hourly-20261203T234616Z",
-    "started_utc": "2026-12-03T23:46:16.306Z",
-    "finished_utc": "2026-12-03T23:47:00Z",
-    "result": "complete",
-    "new_prs": [],
-    "docs_prs_created": [],
+    "run_id": "codex-hourly-20261204T004347Z",
+    "started_utc": "2026-12-04T00:43:47.469Z",
+    "finished_utc": "2026-12-04T00:49:17Z",
+    "result": "pending",
+    "new_prs": [
+      20409,
+      20410
+    ],
+    "docs_prs_created": [
+      1237
+    ],
     "docs_prs_merged": [],
-    "pending_docs_prs": [],
-    "checkpoint": "2026-12-03T22:21:17Z",
-    "slack_status": "not_applicable"
+    "pending_docs_prs": [
+      1237
+    ],
+    "checkpoint": "2026-12-04T00:30:05Z",
+    "slack_status": "delivered",
+    "slack_http_status": 200
   }
 }

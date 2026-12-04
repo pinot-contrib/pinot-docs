@@ -524,3 +524,4 @@
 - 2026-12-03T21:46:05.087Z — No post-checkpoint master merges or pending docs follow-ups. Checkpoint `2026-12-03T18:53:33Z`; no Slack summary.
 - 2026-12-03T22:50:45.603Z — Triaged #20451 (Maven exec plugin version bump only); no docs PRs or pending follow-ups. Checkpoint `2026-12-03T22:21:17Z`; no Slack summary.
 - 2026-12-03T23:46:16.306Z — No post-checkpoint master merges or pending docs follow-ups. Checkpoint `2026-12-03T22:21:17Z`; no Slack summary.
+- 2026-12-04T00:43:47.469Z — Opened docs #1237 for #20410; hosted docs validation remains pending. #20409 was maintenance only. Checkpoint `2026-12-04T00:30:05Z`; Slack summary delivered.
