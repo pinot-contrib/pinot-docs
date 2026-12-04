@@ -2663,21 +2663,21 @@
   "last_run_result": "complete",
   "last_run_id": "codex-hourly-20261204T210932Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-04T21:09:43Z",
-    "released_at": "2026-12-04T21:12:25Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261204T221233Z",
+    "status": "held",
+    "acquired_at": "2026-12-04T22:12:45Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-04T22:27:45Z",
     "prev_holder": "codex-hourly-20261204T210932Z"
   },
   "last_run_summary": "Merged staging allowlist documentation and linked it upstream.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-04T21:09:43Z",
-    "released_at": "2026-12-04T21:12:25Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261204T221233Z",
+    "status": "held",
+    "acquired_at": "2026-12-04T22:12:45Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-04T22:27:45Z",
     "prev_holder": "codex-hourly-20261204T210932Z"
   },
   "recent_runs": [
