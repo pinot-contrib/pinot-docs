@@ -42,7 +42,7 @@ The broker receives queries, compiles them, routes them to servers, and merges r
 | `SEGMENTS_AT_MIN_PERCENT_OF_REPLICAS` | Gauge | Number of measured segments at the percentage reported by `PERCENT_OF_REPLICAS`. | Use with `PERCENT_OF_REPLICAS` to assess the blast radius |
 | `UNAVAILABLE_SEGMENTS` | Gauge | Number of table segments for which the broker has no serving route. | > 0 sustained beyond the new-segment grace period |
 
-For broker transport memory pressure, also monitor `GRPC_TOTAL_USED_DIRECT_MEMORY` and compare it with `GRPC_TOTAL_MAX_DIRECT_MEMORY`. These gauges cover the shaded Netty runtime used by the broker gRPC listener and MSE mailbox traffic.
+For broker transport memory pressure, also monitor `GRPC_TOTAL_USED_DIRECT_MEMORY` and compare it with `GRPC_TOTAL_MAX_DIRECT_MEMORY`. On versions where [gRPC uses managed Netty](upgrade-notes.md#grpc-shares-the-process-wide-netty-direct-memory-limit), these gauges report process-wide Netty usage and limits, including the broker gRPC listener and MSE mailbox traffic. On earlier versions, they report only the shaded gRPC Netty runtime.
 
 The replica-health gauges are table-level snapshots emitted independently by each assigned broker. When aggregating across brokers, use the minimum `PERCENT_OF_REPLICAS` and the maximum segment counts to preserve the worst observed state. `PERCENT_OF_REPLICAS` and `SEGMENTS_AT_MIN_PERCENT_OF_REPLICAS` exclude segments assigned only one replica; `UNAVAILABLE_SEGMENTS` includes them. All three exclude new segments during the grace period configured by [`pinot.broker.new.segment.expiration.seconds`](../reference/configuration-reference/broker.md).
 
@@ -113,7 +113,7 @@ Servers store segments and execute queries. Monitoring servers helps detect inge
 | `HEAP_CRITICAL_LEVEL_EXCEEDED` | Meter | Times heap usage exceeded the critical threshold, triggering query killing. | > 0 |
 | `REALTIME_OFFHEAP_MEMORY_USED` | Gauge | Off-heap memory used by real-time segments. | Approaching configured `MaxDirectMemorySize` |
 
-For server transport memory pressure, also monitor `NETTY_TOTAL_USED_DIRECT_MEMORY` and `GRPC_TOTAL_USED_DIRECT_MEMORY`, and compare them with the corresponding `*_MAX_DIRECT_MEMORY` gauges. `NETTY_*` covers the server Netty query service, while `GRPC_*` covers the server gRPC query service and MSE mailbox traffic.
+For server transport memory pressure, monitor `NETTY_TOTAL_USED_DIRECT_MEMORY` against `NETTY_TOTAL_MAX_DIRECT_MEMORY`. On versions where [gRPC uses managed Netty](upgrade-notes.md#grpc-shares-the-process-wide-netty-direct-memory-limit), the corresponding `GRPC_TOTAL_*` gauges report the same shared usage and limit; don't add the two series together. On earlier versions, the `GRPC_TOTAL_*` gauges separately track the shaded runtime used by the server gRPC query service and MSE mailbox traffic.
 
 ### Server Query Latency Breakdown
 
