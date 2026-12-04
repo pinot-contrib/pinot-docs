@@ -2632,21 +2632,21 @@
   "last_run_result": "pending",
   "last_run_id": "codex-hourly-20261204T004347Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-04T00:44:13Z",
-    "released_at": "2026-12-04T00:49:17Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261204T014548Z",
+    "status": "held",
+    "acquired_at": "2026-12-04T01:46:18Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-04T02:01:18Z",
     "prev_holder": "codex-hourly-20261204T004347Z"
   },
   "last_run_summary": "Opened the shared Netty gRPC docs follow-up; hosted validation is pending.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-04T00:44:13Z",
-    "released_at": "2026-12-04T00:49:17Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261204T014548Z",
+    "status": "held",
+    "acquired_at": "2026-12-04T01:46:18Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-04T02:01:18Z",
     "prev_holder": "codex-hourly-20261204T004347Z"
   },
   "recent_runs": [
