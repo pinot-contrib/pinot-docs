@@ -234,6 +234,14 @@ Before upgrading controllers, configure `controller.segment.upload.allowedSource
 
 *Source: [PR #20428](https://github.com/apache/pinot/pull/20428)*
 
+### Segment upload archives have path limits
+
+Controllers enforce limits on archive entry path depth, entry name length, and total path processing per upload request. An upload that exceeds a limit returns HTTP 413; a batch metadata upload shares one budget across its archive extractions.
+
+If a previously working upload returns this error after upgrade, shorten or flatten the archive paths, or split a batch into smaller requests if it exceeds the shared budget. Review the `controller.segment.upload.archive.*` [controller settings](../reference/configuration-reference/controller.md) before adjusting the defaults.
+
+*Source: [PR #20424](https://github.com/apache/pinot/pull/20424)*
+
 ### EXPR_MIN, EXPR_MAX, and time-series aggregation now honor null handling
 
 With query option `enableNullHandling=true`, `EXPR_MIN` and `EXPR_MAX` now skip a row when any measuring column is `NULL`. A null projection column remains valid payload and does not disqualify the row. Previously, a null measuring value was read as the column's default value and could incorrectly win the minimum or maximum comparison.
