@@ -546,3 +546,4 @@
 - 2026-12-04T20:06:38.300Z — No post-checkpoint master merges or pending docs follow-ups. Checkpoint `2026-12-04T13:20:56Z`; no Slack summary.
 - 2026-12-04T21:09:32.956Z — Merged docs #1238 for #20428 and verified the upstream link. Checkpoint `2026-12-04T20:08:20Z`; Slack summary delivered.
 - 2026-12-04T22:12:33.466Z — No post-checkpoint master merges or pending docs follow-ups. Checkpoint `2026-12-04T20:08:20Z`; no Slack summary.
+- 2026-12-04T23:12:03.833Z — Merged docs #1239 for #20424 and verified the upstream link; skipped test-only #20454. Checkpoint `2026-12-04T22:51:56Z`; Slack summary delivered.

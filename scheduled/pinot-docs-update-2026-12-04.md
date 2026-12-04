@@ -106,3 +106,13 @@ The checkpoint advanced to `2026-12-04T20:08:20Z`. No pending follow-ups. Slack 
 ## 22:12 UTC — hourly check
 
 The paginated GitHub inventory matched the first-parent history on `master`: no merges after `2026-12-04T20:08:20Z`. No pending docs follow-ups. The checkpoint is unchanged; no Slack summary was sent.
+
+## 23:12 UTC — hourly check
+
+The paginated GitHub inventory matched two first-parent merges after `2026-12-04T20:08:20Z`.
+
+- [Pinot #20424](https://github.com/apache/pinot/pull/20424) → [docs #1239](https://github.com/pinot-contrib/pinot-docs/pull/1239): Documented the new archive path limits, HTTP 413, and how to adjust legitimate upload workflows. Local validation, the hosted docs validator, and both GitBook checks passed. The PR was squash-merged and the [upstream comment](https://github.com/apache/pinot/pull/20424#issuecomment-7426851234) verified.
+
+- [Pinot #20454](https://github.com/apache/pinot/pull/20454): Test-only broker failure-detector readiness change; no production behavior or configuration changed.
+
+The checkpoint advanced to `2026-12-04T22:51:56Z`. No pending follow-ups. Slack summary delivered.
