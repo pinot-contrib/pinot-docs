@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "Durable state for the pinot-docs automation (routine rt_r0leJefO3D). Contains NO secrets (no tokens, no webhook). Checkpoint + processed-PR ledger only.",
   "last_processed_merged_at": "2026-12-04T00:30:51Z",
-  "last_successful_run": "2026-12-04T10:58:14Z",
+  "last_successful_run": "2026-12-04T11:55:43Z",
   "bootstrapped_from_migrated_checkpoint": true,
   "bootstrap_run_utc": "2026-10-27T00:20:00Z",
   "most_recent_completed_pair": {
@@ -2632,24 +2632,24 @@
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
   "last_run_result": "complete",
-  "last_run_id": "codex-hourly-20261204T105755Z",
+  "last_run_id": "codex-hourly-20261204T115525Z",
   "lock": {
-    "holder": "codex-hourly-20261204T115525Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-04T11:55:35Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-04T12:10:35Z",
-    "prev_holder": "codex-hourly-20261204T105755Z"
+    "released_at": "2026-12-04T11:55:43Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261204T115525Z"
   },
   "last_run_summary": "No new upstream merges or pending docs follow-ups.",
   "run_history_note": "",
   "lease": {
-    "holder": "codex-hourly-20261204T115525Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-04T11:55:35Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-04T12:10:35Z",
-    "prev_holder": "codex-hourly-20261204T105755Z"
+    "released_at": "2026-12-04T11:55:43Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261204T115525Z"
   },
   "recent_runs": [
     {
@@ -4937,6 +4937,18 @@
       "run_id": "codex-hourly-20261204T105755Z",
       "started_utc": "2026-12-04T10:57:55.345Z",
       "finished_utc": "2026-12-04T10:58:14Z",
+      "result": "complete",
+      "new_prs": [],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-04T00:30:51Z",
+      "slack_status": "not_applicable"
+    },
+    {
+      "run_id": "codex-hourly-20261204T115525Z",
+      "started_utc": "2026-12-04T11:55:25.962Z",
+      "finished_utc": "2026-12-04T11:55:43Z",
       "result": "complete",
       "new_prs": [],
       "docs_prs_created": [],
@@ -7427,6 +7439,18 @@
       "run_id": "codex-hourly-20261204T105755Z",
       "started_utc": "2026-12-04T10:57:55.345Z",
       "finished_utc": "2026-12-04T10:58:14Z",
+      "result": "complete",
+      "new_prs": [],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-04T00:30:51Z",
+      "slack_status": "not_applicable"
+    },
+    {
+      "run_id": "codex-hourly-20261204T115525Z",
+      "started_utc": "2026-12-04T11:55:25.962Z",
+      "finished_utc": "2026-12-04T11:55:43Z",
       "result": "complete",
       "new_prs": [],
       "docs_prs_created": [],
@@ -9958,12 +9982,24 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-04T00:30:51Z",
       "slack_status": "not_applicable"
+    },
+    {
+      "run_id": "codex-hourly-20261204T115525Z",
+      "started_utc": "2026-12-04T11:55:25.962Z",
+      "finished_utc": "2026-12-04T11:55:43Z",
+      "result": "complete",
+      "new_prs": [],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-04T00:30:51Z",
+      "slack_status": "not_applicable"
     }
   ],
   "last_run": {
-    "run_id": "codex-hourly-20261204T105755Z",
-    "started_utc": "2026-12-04T10:57:55.345Z",
-    "finished_utc": "2026-12-04T10:58:14Z",
+    "run_id": "codex-hourly-20261204T115525Z",
+    "started_utc": "2026-12-04T11:55:25.962Z",
+    "finished_utc": "2026-12-04T11:55:43Z",
     "result": "complete",
     "new_prs": [],
     "docs_prs_created": [],
