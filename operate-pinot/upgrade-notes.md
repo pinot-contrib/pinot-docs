@@ -88,6 +88,14 @@ Pinot's Arrow allocator integration is also updated for Netty 4.2 while preservi
 
 *Source: [PR #19828](https://github.com/apache/pinot/pull/19828)*
 
+### gRPC shares the process-wide Netty direct-memory limit
+
+Pinot's gRPC transport now uses the same managed Netty runtime as its other Netty services. If your JVM options set `-Dio.grpc.netty.shaded.io.netty.maxDirectMemory`, remove that setting and review the process-wide `-Dio.netty.maxDirectMemory` limit for the combined workload. The existing gRPC direct-memory gauges now report shared Netty usage and limits. Don't add them to the Netty totals in [monitoring dashboards](metrics-and-monitoring.md).
+
+If custom Java code calls Pinot APIs that exposed shaded TLS types, update those imports (for example, use `io.netty.handler.ssl.SslContext`) and recompile against the upgraded Pinot dependencies.
+
+*Source: [PR #20410](https://github.com/apache/pinot/pull/20410)*
+
 ### Netty direct memory on JDK 24 and later
 
 The Pinot launcher passes `--sun-misc-unsafe-memory-access=allow` and `--enable-native-access=ALL-UNNAMED` on JDK 24 and later. On JDK 25 and later, Netty may otherwise fall back to slower allocation and be unable to allocate buffers larger than 2 GB through its direct-memory path. If a custom launcher or `JAVA_OPTS` changes these flags, check the Netty startup diagnostic for disabled Unsafe access.
