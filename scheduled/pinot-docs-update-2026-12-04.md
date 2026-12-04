@@ -62,3 +62,11 @@ The paginated GitHub inventory matched the first-parent history on `master`: no 
 ## 11:55 UTC — hourly check
 
 The paginated GitHub inventory matched the first-parent history on `master`: no merges after `2026-12-04T00:30:51Z`. No pending docs follow-ups. The checkpoint is unchanged; no Slack summary was sent.
+
+## 14:00 UTC — hourly check
+
+The paginated GitHub inventory matched one first-parent merge after `2026-12-04T12:51:12Z`.
+
+- [Pinot #20463](https://github.com/apache/pinot/pull/20463): The root POM bumps org.json:json from 20260719 to 20260814. No Pinot API, configuration, or operator workflow changed; no docs follow-up needed.
+
+No pending follow-ups or new docs PRs. The checkpoint advanced to `2026-12-04T13:20:56Z`; no Slack summary was sent.
