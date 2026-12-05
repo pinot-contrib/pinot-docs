@@ -2685,21 +2685,21 @@
   "last_run_result": "complete",
   "last_run_id": "codex-hourly-20261204T231203Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-04T23:12:13Z",
-    "released_at": "2026-12-04T23:14:16Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261205T001008Z",
+    "status": "held",
+    "acquired_at": "2026-12-05T00:10:34Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-05T00:25:34Z",
     "prev_holder": "codex-hourly-20261204T231203Z"
   },
   "last_run_summary": "Merged segment archive limits documentation and linked it upstream; one test-only change needed no docs.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-04T23:12:13Z",
-    "released_at": "2026-12-04T23:14:16Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261205T001008Z",
+    "status": "held",
+    "acquired_at": "2026-12-05T00:10:34Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-05T00:25:34Z",
     "prev_holder": "codex-hourly-20261204T231203Z"
   },
   "recent_runs": [
