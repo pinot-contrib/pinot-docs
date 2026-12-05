@@ -250,6 +250,14 @@ If a previously working upload returns this error after upgrade, shorten or flat
 
 *Source: [PR #20424](https://github.com/apache/pinot/pull/20424)*
 
+### Segment upload archives also have size and entry limits
+
+Controllers reject uploads with HTTP 413 if an archive exceeds its expanded-byte or entry limit, even when the compressed upload is much smaller. The limits apply separately to full segment archives, individual metadata archives (including realtime reingestion), and the outer archive in a batch metadata upload.
+
+Before upgrading, check representative large segments and batch uploads against the [controller defaults](../reference/configuration-reference/controller.md). If a valid upload exceeds a limit, split the batch or generate smaller segments where possible. If you need an override, use a positive integer sized for the workload; the controller validates limits at startup.
+
+*Source: [PR #20458](https://github.com/apache/pinot/pull/20458)*
+
 ### EXPR_MIN, EXPR_MAX, and time-series aggregation now honor null handling
 
 With query option `enableNullHandling=true`, `EXPR_MIN` and `EXPR_MAX` now skip a row when any measuring column is `NULL`. A null projection column remains valid payload and does not disqualify the row. Previously, a null measuring value was read as the column's default value and could incorrectly win the minimum or maximum comparison.
