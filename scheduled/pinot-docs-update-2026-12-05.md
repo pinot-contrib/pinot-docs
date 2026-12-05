@@ -23,3 +23,12 @@ The paginated GitHub inventory matched the first-parent history on `master`: no 
 ## 04:11 UTC — hourly check
 
 The paginated GitHub inventory matched the first-parent history on `master`: no merges after `2026-12-05T00:25:16Z`. No pending docs follow-ups. The checkpoint is unchanged; no Slack summary was sent.
+
+## 05:12 UTC — hourly check
+
+The paginated GitHub inventory matched two first-parent merges after `2026-12-05T00:25:16Z`.
+
+- [Pinot #20455](https://github.com/apache/pinot/pull/20455) → [docs #1241](https://github.com/pinot-contrib/pinot-docs/pull/1241): Documented the supported argument types for custom Lucene analyzer constructors and what to review before upgrading. [Upstream comment](https://github.com/apache/pinot/pull/20455#issuecomment-7432479138).
+- [Pinot #20458](https://github.com/apache/pinot/pull/20458) → [docs #1242](https://github.com/pinot-contrib/pinot-docs/pull/1242): Documented the expanded-byte and entry limits for full segment, individual metadata, and batch metadata archives. [Upstream comment](https://github.com/apache/pinot/pull/20458#issuecomment-7432488673).
+
+Both PRs passed local, hosted docs, and GitBook checks and were squash-merged. The checkpoint advanced to `2026-12-05T05:04:33Z`; no follow-ups remain. One Slack summary was delivered.
