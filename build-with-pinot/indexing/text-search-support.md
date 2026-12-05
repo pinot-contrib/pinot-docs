@@ -844,6 +844,10 @@ The text index supports the following configuration parameters in the `indexes.t
 | `caseSensitive` | false | Whether the text index should be case-sensitive |
 | `storeInSegmentFile` | false | Store the text index inside the segment file |
 
+### Custom analyzer constructor arguments
+
+Set `luceneAnalyzerClass` to a class that extends Lucene's `Analyzer`. On Pinot releases with extension type validation, `luceneAnalyzerClassArgTypes` accepts `java.lang.String`, the boxed primitive types (`java.lang.Boolean`, `Byte`, `Short`, `Integer`, `Long`, `Float`, `Double`, and `Character`, each fully qualified), and their `.TYPE` forms for primitive parameters. For example, use `java.lang.Integer.TYPE` for an `int` parameter or `java.lang.Integer` for an `Integer` parameter. Match the analyzer's public constructor exactly. Before upgrading, replace any unsupported argument types with a constructor that takes supported types.
+
 ### Split log text on non-alphanumeric characters
 
 Choose Pinot's `AlphanumericAnalyzer` when you want punctuation to split terms without losing digits. It keeps consecutive Unicode letters and digits together and lowercases them by default. For example, `send_Email status=200 HTTP2` produces `send`, `email`, `status`, `200`, and `http2`.
