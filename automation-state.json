@@ -2730,21 +2730,21 @@
   "last_run_result": "complete",
   "last_run_id": "codex-hourly-20261205T051238Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-05T05:12:48Z",
-    "released_at": "2026-12-05T05:16:01Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261205T061039Z",
+    "status": "held",
+    "acquired_at": "2026-12-05T06:10:51Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-05T06:25:51Z",
     "prev_holder": "codex-hourly-20261205T051238Z"
   },
   "last_run_summary": "Merged documentation for custom analyzer arguments and segment upload archive limits.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-05T05:12:48Z",
-    "released_at": "2026-12-05T05:16:01Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261205T061039Z",
+    "status": "held",
+    "acquired_at": "2026-12-05T06:10:51Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-05T06:25:51Z",
     "prev_holder": "codex-hourly-20261205T051238Z"
   },
   "recent_runs": [
