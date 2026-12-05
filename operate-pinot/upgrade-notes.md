@@ -234,6 +234,14 @@ Before upgrading controllers, configure `controller.segment.upload.allowedSource
 
 *Source: [PR #20428](https://github.com/apache/pinot/pull/20428)*
 
+### Segment upload source URIs must be trusted
+
+The controller now checks sources for URI uploads and stored segment references, in addition to metadata copy and realtime reingestion. Before upgrading, add trusted sources outside each destination table's deep-store directory to `controller.segment.upload.allowedSources`. The controller rejects invalid allowlist prefixes at startup and disallowed upload sources with HTTP 400.
+
+Use a direct, allowlisted HTTP(S) URL only for URI uploads that copy to deep store through `/v2/segments`. For jobs that store an external segment reference, use an approved PinotFS storage URI instead. See [segment upload](../build-with-pinot/ingestion/segment-upload.md#uri-push) for an example.
+
+*Source: [PR #20427](https://github.com/apache/pinot/pull/20427)*
+
 ### Segment upload archives have path limits
 
 Controllers enforce limits on archive entry path depth, entry name length, and total path processing per upload request. An upload that exceeds a limit returns HTTP 413; a batch metadata upload shares one budget across its archive extractions.
