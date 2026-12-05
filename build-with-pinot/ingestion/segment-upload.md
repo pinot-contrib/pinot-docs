@@ -25,7 +25,7 @@ pinot-admin.sh AddTable \\
 4. Make sure the controller can read the segment source:
 
    * For tar push, the client must be able to stream the segment tar file to the controller.
-   * For URI push and metadata push, the controller must be able to access the URI scheme you use. For PinotFS-backed schemes such as HDFS, S3, GCS, and ADLS, configure the matching [Pinot file system](../../build-with-pinot/ingestion/file-systems). For custom schemes, implement a [segment fetcher](../../developers/developers-and-contributors/extending-pinot/segment-fetchers.md).
+   * For URI push and metadata push, the controller must be able to access the URI scheme you use. For PinotFS-backed schemes such as HDFS, S3, GCS, and ADLS, configure the matching [Pinot file system](../../build-with-pinot/ingestion/file-systems). On releases with [upload source validation](../../operate-pinot/upgrade-notes.md#segment-upload-source-uris-must-be-trusted), also allowlist the external source directory. A custom segment fetcher alone is not enough to enable a storage scheme for upload.
 
 ## Realtime segment metadata in deep storage
 
@@ -147,11 +147,11 @@ Example:
 curl -X POST "http://localhost:9000/v2/segments?tableName=myTable&tableType=OFFLINE" \\
   -H "Content-Type: application/json" \\
   -H "UPLOAD_TYPE: URI" \\
-  -H "DOWNLOAD_URI: s3://bucket/pinot-segments/myTable_2024-01-01_2024-01-02_0.tar.gz" \\
+  -H "DOWNLOAD_URI: s3://bucket/pinot-segments/myTable/myTable_2024-01-01_2024-01-02_0.tar.gz" \\
   -d '{}'
 ```
 
-Use URI push only when the controller can resolve the URI scheme. If the source is on HDFS, S3, GCS, ADLS, or a custom system, configure Pinot with the appropriate [Pinot file system](../../build-with-pinot/ingestion/file-systems) or [segment fetcher](../../developers/developers-and-contributors/extending-pinot/segment-fetchers.md).
+If the example URI is outside the destination table's deep-store directory, add `myTable=s3://bucket/pinot-segments/myTable/` to `controller.segment.upload.allowedSources` on releases with upload source validation. For HTTP(S) sources, use a direct, allowlisted URL with `/v2/segments` URI push; the controller does not follow redirects. HTTP(S) is not supported for new stored segment references.
 
 ### Metadata push
 
@@ -191,7 +191,7 @@ curl -X POST "http://localhost:9000/v2/segments?tableName=myTable&tableType=OFFL
   -F "file=@/path/to/myTable_2024-01-01_2024-01-02_0.metadata.tar.gz"
 ```
 
-`COPY_SEGMENT_TO_DEEP_STORE` is only useful for metadata push. The staging URI and Pinot deep store should use the same storage scheme because the copy happens through PinotFS.
+`COPY_SEGMENT_TO_DEEP_STORE` is only useful for metadata push. With upload source validation, the staging URI must use the same storage scheme as Pinot deep store because the copy happens through PinotFS.
 
 ### Batch metadata push
 
