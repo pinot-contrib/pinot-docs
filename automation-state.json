@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "Durable state for the pinot-docs automation (routine rt_r0leJefO3D). Contains NO secrets (no tokens, no webhook). Checkpoint + processed-PR ledger only.",
   "last_processed_merged_at": "2026-12-05T05:04:33Z",
-  "last_successful_run": "2026-12-06T11:34:48Z",
+  "last_successful_run": "2026-12-06T12:38:53Z",
   "bootstrapped_from_migrated_checkpoint": true,
   "bootstrap_run_utc": "2026-10-27T00:20:00Z",
   "most_recent_completed_pair": {
@@ -2728,24 +2728,24 @@
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
   "last_run_result": "complete",
-  "last_run_id": "codex-hourly-20261206T113431Z",
+  "last_run_id": "codex-hourly-20261206T123832Z",
   "lock": {
-    "holder": "codex-hourly-20261206T123832Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-06T12:38:45Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-06T12:53:45Z",
-    "prev_holder": "codex-hourly-20261206T113431Z"
+    "released_at": "2026-12-06T12:38:53Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261206T123832Z"
   },
   "last_run_summary": "No new upstream merges or pending docs follow-ups.",
   "run_history_note": "",
   "lease": {
-    "holder": "codex-hourly-20261206T123832Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-06T12:38:45Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-06T12:53:45Z",
-    "prev_holder": "codex-hourly-20261206T113431Z"
+    "released_at": "2026-12-06T12:38:53Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261206T123832Z"
   },
   "recent_runs": [
     {
@@ -5657,6 +5657,18 @@
       "run_id": "codex-hourly-20261206T113431Z",
       "started_utc": "2026-12-06T11:34:31.815Z",
       "finished_utc": "2026-12-06T11:34:48Z",
+      "result": "complete",
+      "new_prs": [],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-05T05:04:33Z",
+      "slack_status": "not_applicable"
+    },
+    {
+      "run_id": "codex-hourly-20261206T123832Z",
+      "started_utc": "2026-12-06T12:38:32.211Z",
+      "finished_utc": "2026-12-06T12:38:53Z",
       "result": "complete",
       "new_prs": [],
       "docs_prs_created": [],
@@ -8771,6 +8783,18 @@
       "run_id": "codex-hourly-20261206T113431Z",
       "started_utc": "2026-12-06T11:34:31.815Z",
       "finished_utc": "2026-12-06T11:34:48Z",
+      "result": "complete",
+      "new_prs": [],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-05T05:04:33Z",
+      "slack_status": "not_applicable"
+    },
+    {
+      "run_id": "codex-hourly-20261206T123832Z",
+      "started_utc": "2026-12-06T12:38:32.211Z",
+      "finished_utc": "2026-12-06T12:38:53Z",
       "result": "complete",
       "new_prs": [],
       "docs_prs_created": [],
@@ -11926,12 +11950,24 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-05T05:04:33Z",
       "slack_status": "not_applicable"
+    },
+    {
+      "run_id": "codex-hourly-20261206T123832Z",
+      "started_utc": "2026-12-06T12:38:32.211Z",
+      "finished_utc": "2026-12-06T12:38:53Z",
+      "result": "complete",
+      "new_prs": [],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-05T05:04:33Z",
+      "slack_status": "not_applicable"
     }
   ],
   "last_run": {
-    "run_id": "codex-hourly-20261206T113431Z",
-    "started_utc": "2026-12-06T11:34:31.815Z",
-    "finished_utc": "2026-12-06T11:34:48Z",
+    "run_id": "codex-hourly-20261206T123832Z",
+    "started_utc": "2026-12-06T12:38:32.211Z",
+    "finished_utc": "2026-12-06T12:38:53Z",
     "result": "complete",
     "new_prs": [],
     "docs_prs_created": [],
