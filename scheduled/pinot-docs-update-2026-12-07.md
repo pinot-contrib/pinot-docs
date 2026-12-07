@@ -51,3 +51,15 @@ The paginated GitHub inventory matched the first-parent history on `master`: no 
 ## 12:36 UTC — hourly check
 
 The paginated GitHub inventory matched the first-parent history on `master`: no merges after `2026-12-05T05:04:33Z`. No pending docs follow-ups. The checkpoint is unchanged; no Slack summary was sent.
+
+## 13:40 UTC — hourly check
+
+The paginated GitHub inventory matched five first-parent merges after `2026-12-05T05:04:33Z`.
+
+- [Pinot #20475](https://github.com/apache/pinot/pull/20475): Kotlin BOM 2.4.21 → 2.5.0. The merged diff only changes the dependency version in the root POM; no Pinot user-facing contract change to document.
+- [Pinot #20476](https://github.com/apache/pinot/pull/20476): Jettison 1.5.7 → 1.5.8. The merged diff only changes the dependency version in the root POM; no Pinot user-facing contract change to document.
+- [Pinot #20478](https://github.com/apache/pinot/pull/20478): MongoDB BSON 5.15.0 → 5.16.0. The merged diff only changes the dependency version in the root POM; no Pinot user-facing contract change to document.
+- [Pinot #20479](https://github.com/apache/pinot/pull/20479): OpenTelemetry GCP resources 1.62.1-alpha → 1.63.0-alpha. The merged diff only changes the dependency version in the root POM; no Pinot user-facing contract change to document.
+- [Pinot #20480](https://github.com/apache/pinot/pull/20480): Checker Qual 4.4.0 → 4.5.0. The merged diff only changes the dependency version in the root POM; no Pinot user-facing contract change to document.
+
+No pending follow-ups or new docs PRs. The checkpoint advanced to `2026-12-07T13:30:41Z`; no Slack summary was sent.
