@@ -2765,21 +2765,21 @@
   "last_run_result": "complete",
   "last_run_id": "codex-hourly-20261207T134050Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-07T13:41:04Z",
-    "released_at": "2026-12-07T13:41:48Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261207T144521Z",
+    "status": "held",
+    "acquired_at": "2026-12-07T14:45:32Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-07T15:00:32Z",
     "prev_holder": "codex-hourly-20261207T134050Z"
   },
   "last_run_summary": "Triaged five dependency version bumps; no docs follow-up needed.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-07T13:41:04Z",
-    "released_at": "2026-12-07T13:41:48Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261207T144521Z",
+    "status": "held",
+    "acquired_at": "2026-12-07T14:45:32Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-07T15:00:32Z",
     "prev_holder": "codex-hourly-20261207T134050Z"
   },
   "recent_runs": [
