@@ -6,7 +6,7 @@ description: This section contains reference documentation for the DATETRUNC fun
 
 (Presto) SQL compatible date truncation, equivalent to the Presto function `date_trunc`.
 
-Converts the value into a specified output granularity seconds since UTC epoch that is bucketed on a unit in a specified timezone.
+Truncates an epoch timestamp to the start of the requested calendar unit in the specified time zone. The result is measured from the UTC epoch in the output time unit.
 
 ## Signature
 
@@ -39,6 +39,8 @@ Converts the value into a specified output granularity seconds since UTC epoch t
 * MINUTES
 * HOURS
 * DAYS
+
+If you omit `inputTimeUnitStr`, the input is in milliseconds. If you omit `outputTimeUnitStr`, the result uses the same unit as the input. The default time zone is UTC.
 
 ## Usage Examples
 
