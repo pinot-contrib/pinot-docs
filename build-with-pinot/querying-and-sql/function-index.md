@@ -201,7 +201,7 @@ For full details, see [DateTime Functions](../../functions/datetime/).
 | [`TOEPOCHSECONDSBUCKET`](../../functions/datetime/toepochbucket.md) | `TOEPOCHSECONDSBUCKET(millis, bucket)` | LONG | Buckets millis into epoch second intervals | Both |
 | [`FROMEPOCHSECONDSBUCKET`](../../functions/datetime/fromepochbucket.md) | `FROMEPOCHSECONDSBUCKET(seconds, bucket)` | LONG | Converts bucketed epoch seconds to millis | Both |
 | [`DATETRUNC`](../../functions/datetime/datetrunc.md) | `DATETRUNC(unit, timeVal [, inputUnit [, tz [, outputUnit]]])` | LONG | Truncates timestamp to specified granularity | Both |
-| `DATEBIN` | `DATEBIN(binWidth, sourceTs, originTs)` | TIMESTAMP | Bins a timestamp into intervals | Both |
+| `DATEBIN` | `DATEBIN(binWidth, sourceTs, originTs)` | TIMESTAMP | Returns the start of the origin-aligned bin containing `sourceTs`, even before `originTs`. The width must be positive (for example, `'15m'`). | Both |
 | `TIMESTAMPADD` / `DATEADD` | `TIMESTAMPADD(unit, interval, ts)` | LONG | Adds interval to timestamp | Both |
 | `TIMESTAMPDIFF` / `DATEDIFF` | `TIMESTAMPDIFF(unit, ts1, ts2)` | LONG | Difference between two timestamps | Both |
 | [`EXTRACT`](../../functions/datetime/extract.md) | `EXTRACT(field FROM ts)` | INT | Extracts date/time field from timestamp | Both |
