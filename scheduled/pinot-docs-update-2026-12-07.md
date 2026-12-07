@@ -99,3 +99,13 @@ No pending docs follow-ups. The checkpoint advanced to `2026-12-07T20:10:23Z`; n
 ## 21:44 UTC — hourly check
 
 The paginated GitHub inventory matched the first-parent history on `master`: no merges after `2026-12-07T20:10:23Z`. No pending docs follow-ups. The checkpoint is unchanged; no Slack summary was sent.
+
+## 22:47 UTC — hourly check
+
+The paginated GitHub inventory matched three first-parent merges after `2026-12-07T20:10:23Z`.
+
+- [Pinot #20276](https://github.com/apache/pinot/pull/20276) → [docs #1243](https://github.com/pinot-contrib/pinot-docs/pull/1243): merged and linked upstream. Clarified DATETRUNC default input and output units and time zone.
+- [Pinot #20456](https://github.com/apache/pinot/pull/20456) → [docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244): open; GitBook checks failed with a duplicate-revision error on the validated rebased head. Documented multi-stage logical-table row policy requirements.
+- [Pinot #20246](https://github.com/apache/pinot/pull/20246) → [docs #1245](https://github.com/pinot-contrib/pinot-docs/pull/1245): merged and linked upstream. Documented DATEBIN behavior before the origin and the positive width requirement.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: delivered.
