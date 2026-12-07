@@ -87,3 +87,11 @@ The paginated GitHub inventory matched the first-parent history on `master`: no 
 ## 19:45 UTC — hourly check
 
 The paginated GitHub inventory matched the first-parent history on `master`: no merges after `2026-12-07T13:30:41Z`. No pending docs follow-ups. The checkpoint is unchanged; no Slack summary was sent.
+
+## 20:49 UTC — hourly check
+
+The paginated GitHub inventory matched one first-parent merge after `2026-12-07T13:30:41Z`.
+
+- [Pinot #20477](https://github.com/apache/pinot/pull/20477): AWS SDK BOM 2.59.14 to 2.59.16. The merged diff changes only the dependency version in the root POM; no Pinot user-facing contract change to document.
+
+No pending docs follow-ups. The checkpoint advanced to `2026-12-07T20:10:23Z`; no Slack summary was sent.
