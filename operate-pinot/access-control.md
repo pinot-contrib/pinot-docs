@@ -10,6 +10,8 @@ The access control factory can be configured in the broker configs by setting th
 
 A [logical table](../basics/components/table/logical-table.md) is authorized against its underlying physical tables, not against the logical table name. To query a logical table, the principal must have `READ` access to **every** physical table referenced by the logical table configuration; access to only some of them (or to the logical table name itself) is not sufficient. This applies to both the broker query endpoint and the controller `/sql` endpoint (including the query console).
 
+When row-level security is enabled, the multi-stage broker rejects a logical-table query if the requesting principal has row filters on any of its backing physical tables. A logical-table query can use a row policy defined on the logical table itself; that policy does not replace the required physical-table grants.
+
 For example, if the logical table `orders` maps to the physical tables `ordersUS_OFFLINE`, `ordersEU_OFFLINE`, and `ordersAPAC_OFFLINE`, a Basic Auth principal must be granted all three physical tables to query `orders`:
 
 ```properties
