@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "Durable state for the pinot-docs automation (routine rt_r0leJefO3D). Contains NO secrets (no tokens, no webhook). Checkpoint + processed-PR ledger only.",
   "last_processed_merged_at": "2026-12-07T20:10:23Z",
-  "last_successful_run": "2026-12-07T20:49:58Z",
+  "last_successful_run": "2026-12-07T21:44:55Z",
   "bootstrapped_from_migrated_checkpoint": true,
   "bootstrap_run_utc": "2026-10-27T00:20:00Z",
   "most_recent_completed_pair": {
@@ -2770,24 +2770,24 @@
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
   "last_run_result": "complete",
-  "last_run_id": "codex-hourly-20261207T204913Z",
+  "last_run_id": "codex-hourly-20261207T214443Z",
   "lock": {
-    "holder": "codex-hourly-20261207T214443Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-07T21:44:51Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-07T21:59:51Z",
-    "prev_holder": "codex-hourly-20261207T204913Z"
+    "released_at": "2026-12-07T21:44:55Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261207T214443Z"
   },
   "last_run_summary": "Triaged one dependency version bump; no docs follow-up needed.",
   "run_history_note": "",
   "lease": {
-    "holder": "codex-hourly-20261207T214443Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-07T21:44:51Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-07T21:59:51Z",
-    "prev_holder": "codex-hourly-20261207T204913Z"
+    "released_at": "2026-12-07T21:44:55Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261207T214443Z"
   },
   "recent_runs": [
     {
@@ -6105,6 +6105,18 @@
       "new_prs": [
         20477
       ],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-07T20:10:23Z",
+      "slack_status": "not_applicable"
+    },
+    {
+      "run_id": "codex-hourly-20261207T214443Z",
+      "started_utc": "2026-12-07T21:44:43.560Z",
+      "finished_utc": "2026-12-07T21:44:55Z",
+      "result": "complete",
+      "new_prs": [],
       "docs_prs_created": [],
       "docs_prs_merged": [],
       "pending_docs_prs": [],
@@ -9623,6 +9635,18 @@
       "new_prs": [
         20477
       ],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-07T20:10:23Z",
+      "slack_status": "not_applicable"
+    },
+    {
+      "run_id": "codex-hourly-20261207T214443Z",
+      "started_utc": "2026-12-07T21:44:43.560Z",
+      "finished_utc": "2026-12-07T21:44:55Z",
+      "result": "complete",
+      "new_prs": [],
       "docs_prs_created": [],
       "docs_prs_merged": [],
       "pending_docs_prs": [],
@@ -13180,16 +13204,26 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-07T20:10:23Z",
       "slack_status": "not_applicable"
+    },
+    {
+      "run_id": "codex-hourly-20261207T214443Z",
+      "started_utc": "2026-12-07T21:44:43.560Z",
+      "finished_utc": "2026-12-07T21:44:55Z",
+      "result": "complete",
+      "new_prs": [],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-07T20:10:23Z",
+      "slack_status": "not_applicable"
     }
   ],
   "last_run": {
-    "run_id": "codex-hourly-20261207T204913Z",
-    "started_utc": "2026-12-07T20:49:13.371Z",
-    "finished_utc": "2026-12-07T20:49:58Z",
+    "run_id": "codex-hourly-20261207T214443Z",
+    "started_utc": "2026-12-07T21:44:43.560Z",
+    "finished_utc": "2026-12-07T21:44:55Z",
     "result": "complete",
-    "new_prs": [
-      20477
-    ],
+    "new_prs": [],
     "docs_prs_created": [],
     "docs_prs_merged": [],
     "pending_docs_prs": [],
