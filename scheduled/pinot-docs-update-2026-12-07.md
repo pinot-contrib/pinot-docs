@@ -109,3 +109,7 @@ The paginated GitHub inventory matched three first-parent merges after `2026-12-
 - [Pinot #20246](https://github.com/apache/pinot/pull/20246) → [docs #1245](https://github.com/pinot-contrib/pinot-docs/pull/1245): merged and linked upstream. Documented DATEBIN behavior before the origin and the positive width requirement.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: delivered.
+
+## 23:45 UTC — hourly check
+
+Reconciled two post-checkpoint merges with the existing ledger. [Docs #1245](https://github.com/pinot-contrib/pinot-docs/pull/1245) remains merged and linked upstream. [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open: the current head is based on the latest docs tip, passed docs validation, and still has two failed GitBook checks reporting an existing revision. No PR was recreated or merged. The checkpoint remains `2026-12-07T22:19:47Z`; no Slack summary was sent.
