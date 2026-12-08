@@ -1014,6 +1014,10 @@ The multipart body contains one segment metadata tarball. Pinot reads the segmen
 }
 ```
 
+### DELETE /segments/\{tableName\}/choose
+
+Delete segments selected by a time window. Supply `startTimestamp` (inclusive) and `endTimestamp` (exclusive) in milliseconds. When table authorization is enabled, the caller needs the `DELETE_SEGMENT` permission on the target table.
+
 ### DELETE /deleteSegmentsFromSequenceNum/\{tableNameWithType\}
 
 Delete a contiguous tail of LLC segments per partition for a pauseless realtime table. For each input segment, Pinot finds that segment's partition and deletes every segment in the same partition whose sequence number is greater than or equal to the oldest supplied segment for that partition.
