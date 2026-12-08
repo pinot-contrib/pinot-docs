@@ -24,6 +24,12 @@ Row-Level Security is available starting in Apache Pinot 1.4.0.
 
 Row-Level Security (RLS) enables fine-grained access control at the row level, so that different users or service accounts see only the rows they are authorized to view. This is particularly useful in multi-tenant environments where a single table contains data belonging to multiple organizations, departments, or users.
 
+### Single-stage logical-table queries
+
+For a single-stage logical-table query, Pinot applies the logical table's row policy and each backing table's own row policy to the rows from that backing table. All servers eligible to serve the query must support logical-table RLS. During a rolling upgrade, a query with applicable row filters fails with `BROKER_RESOURCE_MISSING` if the selected routing pool still contains an incompatible server. Finish upgrading those servers before relying on these queries.
+
+### Query rewriting
+
 With RLS enabled, the broker automatically rewrites each incoming query to inject additional WHERE-clause predicates based on the authenticated principal. The rewriting is transparent to the caller -- the original SQL is submitted as usual, and the broker appends the configured filters before execution.
 
 ### How RLS works
