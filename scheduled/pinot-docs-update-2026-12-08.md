@@ -21,3 +21,7 @@ The paginated GitHub inventory matched seven first-parent merges after `2026-12-
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open on the latest docs base. GitBook still reports a duplicate revision on the same head.
 
 The checkpoint is unchanged; no Slack summary was sent.
+
+## 02:42 UTC — hourly check
+
+The paginated GitHub inventory matched 7 post-checkpoint merges, all already recorded. [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open: the same head is on the current docs base, and both GitBook checks still report a duplicate revision. The checkpoint is unchanged; no Slack summary was sent.
