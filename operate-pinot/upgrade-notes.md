@@ -17,6 +17,12 @@ recommended component upgrade order, see
 
 ## Upcoming Release
 
+### Multi-stage IN subqueries that return nulls
+
+With null handling enabled, a multi-stage `WHERE value IN (SELECT ...)` filter now works when the subquery returns `NULL` keys. Only non-null matching keys select rows. If the subquery returns only nulls, no rows match. This fix does not change `NOT IN` behavior.
+
+*Source: [PR #20383](https://github.com/apache/pinot/pull/20383)*
+
 ### Multi-stage SUM and AVG with DISTINCT
 
 The multi-stage query engine now counts each distinct input value once per group for `SUM(DISTINCT column)` and `AVG(DISTINCT column)`. Recheck saved queries that use these expressions on data with duplicates: their results can change after upgrading.
