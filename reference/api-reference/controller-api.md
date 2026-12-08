@@ -1420,6 +1420,8 @@ Added in Pinot 1.4.0
 
 Logical tables provide a unified view over multiple physical tables (REALTIME and OFFLINE). A query against a logical table internally scans all of its underlying physical tables, similar to a SQL VIEW with UNION semantics. This is useful for scaling large tables, performing ALTER TABLE workflows like Kafka topic reconfiguration, and managing time-based data layouts.
 
+To create or update a logical table, the caller needs the corresponding permission on the logical table and permission to update the table configuration of every physical source referenced by the submitted config. This includes physical sources used by a configured time-boundary strategy. Read permission on a source table alone is not enough to save the mapping.
+
 ### GET /logicalTables
 
 List all logical table names in the cluster.
