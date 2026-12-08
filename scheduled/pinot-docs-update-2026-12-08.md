@@ -33,3 +33,12 @@ The paginated GitHub inventory matched 7 post-checkpoint merges, all already rec
 ## 04:42 UTC — hourly check
 
 The paginated GitHub inventory matched 7 post-checkpoint merges, all already recorded. [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open: the same head is on the current docs base, and both GitBook checks still report a duplicate revision. The checkpoint is unchanged; no Slack summary was sent.
+
+## 05:47 UTC — hourly check
+
+The paginated GitHub inventory matched eight first-parent merges after `2026-12-07T22:19:47Z`.
+
+- [Pinot #20456](https://github.com/apache/pinot/pull/20456) → [docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244): open; GitBook checks failed. Documented multi-stage logical-table row policy requirements.
+- [Pinot #20383](https://github.com/apache/pinot/pull/20383) → [docs #1249](https://github.com/pinot-contrib/pinot-docs/pull/1249): merged and linked upstream. Documented null keys in multi-stage IN subquery filters.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: delivered.

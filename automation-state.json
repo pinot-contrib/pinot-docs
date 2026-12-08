@@ -14,6 +14,21 @@
     "note": "Documented the expanded-byte and entry limits for full segment, individual metadata, and batch metadata archives."
   },
   "processed_prs": {
+    "20383": {
+      "merged_at": "2026-12-08T05:34:47Z",
+      "upstream_merge_sha": "f8b9a8ac4d9108ce57ea44a20788b8ef439fe3a2",
+      "upstream_url": "https://github.com/apache/pinot/pull/20383",
+      "docs_pr": 1249,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1249",
+      "note": "Documented null keys in multi-stage IN subquery filters.",
+      "creation_run_id": "codex-hourly-20261208T054719Z",
+      "creation_slack_status": "delivered",
+      "decision": "docs_created",
+      "docs_head_sha": "6b6da3bfac1997274cddc8c08d30dcd6a1230950",
+      "docs_merged_at": "2026-12-08T05:49:09Z",
+      "docs_merge_sha": "5c06cb03373b0d45e85207721adeca6531a0c84e",
+      "upstream_comment": "https://github.com/apache/pinot/pull/20383#issuecomment-7507455842"
+    },
     "20213": {
       "decision": "not_relevant",
       "merged_at": "2026-12-08T00:50:50Z",
@@ -2871,24 +2886,24 @@
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
   "last_run_result": "partial",
-  "last_run_id": "codex-hourly-20261208T044219Z",
+  "last_run_id": "codex-hourly-20261208T054719Z",
   "lock": {
-    "holder": "codex-hourly-20261208T054719Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-08T05:47:30Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-08T06:02:30Z",
-    "prev_holder": "codex-hourly-20261208T044219Z"
+    "released_at": "2026-12-08T05:49:18Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261208T054719Z"
   },
-  "last_run_summary": "No new upstream PRs to triage; docs #1244 remains pending.",
+  "last_run_summary": "Created one docs PR and revisited prior follow-ups; merged 1; pending 1.",
   "run_history_note": "",
   "lease": {
-    "holder": "codex-hourly-20261208T054719Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-08T05:47:30Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-08T06:02:30Z",
-    "prev_holder": "codex-hourly-20261208T044219Z"
+    "released_at": "2026-12-08T05:49:18Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261208T054719Z"
   },
   "recent_runs": [
     {
@@ -6347,9 +6362,29 @@
       ],
       "checkpoint": "2026-12-07T22:19:47Z",
       "slack_status": "not_applicable"
+    },
+    {
+      "run_id": "codex-hourly-20261208T054719Z",
+      "started_utc": "2026-12-08T05:47:19.578Z",
+      "finished_utc": "2026-12-08T05:49:18Z",
+      "result": "partial",
+      "new_prs": [
+        20383
+      ],
+      "docs_prs_created": [
+        1249
+      ],
+      "docs_prs_merged": [
+        1249
+      ],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "delivered"
     }
   ],
-  "last_run_note": "All post-checkpoint merges already recorded; docs #1244 remains blocked by the same GitBook duplicate-revision error.",
+  "last_run_note": "Reconciled eight upstream merges; checkpoint 2026-12-07T22:19:47Z. Slack: delivered.",
   "run_log": [
     {
       "run_id": "run-20261107T100112Z-opus48-875",
@@ -10001,6 +10036,26 @@
       ],
       "checkpoint": "2026-12-07T22:19:47Z",
       "slack_status": "not_applicable"
+    },
+    {
+      "run_id": "codex-hourly-20261208T054719Z",
+      "started_utc": "2026-12-08T05:47:19.578Z",
+      "finished_utc": "2026-12-08T05:49:18Z",
+      "result": "partial",
+      "new_prs": [
+        20383
+      ],
+      "docs_prs_created": [
+        1249
+      ],
+      "docs_prs_merged": [
+        1249
+      ],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "delivered"
     }
   ],
   "run_history": [
@@ -13689,20 +13744,46 @@
       ],
       "checkpoint": "2026-12-07T22:19:47Z",
       "slack_status": "not_applicable"
+    },
+    {
+      "run_id": "codex-hourly-20261208T054719Z",
+      "started_utc": "2026-12-08T05:47:19.578Z",
+      "finished_utc": "2026-12-08T05:49:18Z",
+      "result": "partial",
+      "new_prs": [
+        20383
+      ],
+      "docs_prs_created": [
+        1249
+      ],
+      "docs_prs_merged": [
+        1249
+      ],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "delivered"
     }
   ],
   "last_run": {
-    "run_id": "codex-hourly-20261208T044219Z",
-    "started_utc": "2026-12-08T04:42:19.051Z",
-    "finished_utc": "2026-12-08T04:42:34Z",
+    "run_id": "codex-hourly-20261208T054719Z",
+    "started_utc": "2026-12-08T05:47:19.578Z",
+    "finished_utc": "2026-12-08T05:49:18Z",
     "result": "partial",
-    "new_prs": [],
-    "docs_prs_created": [],
-    "docs_prs_merged": [],
+    "new_prs": [
+      20383
+    ],
+    "docs_prs_created": [
+      1249
+    ],
+    "docs_prs_merged": [
+      1249
+    ],
     "pending_docs_prs": [
       1244
     ],
     "checkpoint": "2026-12-07T22:19:47Z",
-    "slack_status": "not_applicable"
+    "slack_status": "delivered"
   }
 }
