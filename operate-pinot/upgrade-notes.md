@@ -17,6 +17,12 @@ recommended component upgrade order, see
 
 ## Upcoming Release
 
+### Multi-stage SUM and AVG with DISTINCT
+
+The multi-stage query engine now counts each distinct input value once per group for `SUM(DISTINCT column)` and `AVG(DISTINCT column)`. Recheck saved queries that use these expressions on data with duplicates: their results can change after upgrading.
+
+*Source: [PR #20332](https://github.com/apache/pinot/pull/20332)*
+
 ### Deprecated table properties marked for future removal
 
 Table-config getters now record the release in which each property was deprecated and are marked `forRemoval = true`. This annotation change does not remove the JSON properties or change runtime behavior, and does not specify a removal release. Audit saved configs and generators against these replacements; do not interpret the historical deprecation version as a new removal deadline.
