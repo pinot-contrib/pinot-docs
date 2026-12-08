@@ -12,3 +12,12 @@ The paginated GitHub inventory matched six first-parent merges after `2026-12-07
 - [Pinot #20422](https://github.com/apache/pinot/pull/20422) → [docs #1248](https://github.com/pinot-contrib/pinot-docs/pull/1248): merged and linked upstream. Documented the single-stage server compatibility requirement for logical-table row policies.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: delivered.
+
+## 01:47 UTC — hourly check
+
+The paginated GitHub inventory matched seven first-parent merges after `2026-12-07T22:19:47Z`; six were already recorded.
+
+- [Pinot #20213](https://github.com/apache/pinot/pull/20213): Internal controller task-lock recovery after an ambiguous ZooKeeper create; no API, configuration, or operator procedure changed.
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open on the latest docs base. GitBook still reports a duplicate revision on the same head.
+
+The checkpoint is unchanged; no Slack summary was sent.
