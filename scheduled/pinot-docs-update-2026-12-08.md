@@ -42,3 +42,7 @@ The paginated GitHub inventory matched eight first-parent merges after `2026-12-
 - [Pinot #20383](https://github.com/apache/pinot/pull/20383) → [docs #1249](https://github.com/pinot-contrib/pinot-docs/pull/1249): merged and linked upstream. Documented null keys in multi-stage IN subquery filters.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: delivered.
+
+## 06:50 UTC — hourly check
+
+The paginated GitHub inventory matched 8 post-checkpoint merges, all already recorded. [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open: both GitBook checks still report a duplicate revision on the same head, and the newer docs base did not change the affected page. The checkpoint is unchanged; no Slack summary was sent.
