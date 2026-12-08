@@ -122,3 +122,12 @@ The paginated GitHub inventory matched twelve first-parent merges after `2026-12
 - [Pinot #20457](https://github.com/apache/pinot/pull/20457) → [docs #1251](https://github.com/pinot-contrib/pinot-docs/pull/1251): merged and linked upstream. Documented the physical-source table-configuration permissions required to save logical-table mappings.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: delivered.
+
+## 22:43 UTC — hourly check
+
+The paginated GitHub inventory matched thirteen first-parent merges after `2026-12-07T22:19:47Z`.
+
+- [Pinot #20456](https://github.com/apache/pinot/pull/20456) → [docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244): open; GitBook checks failed. Documented multi-stage logical-table row policy requirements.
+- [Pinot #20460](https://github.com/apache/pinot/pull/20460) → [docs #1252](https://github.com/pinot-contrib/pinot-docs/pull/1252): merged and linked upstream. Documented the table-scoped DELETE_SEGMENT permission for time-window deletion.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: delivered.

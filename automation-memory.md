@@ -642,3 +642,4 @@
 - 2026-12-08T19:38:31.482Z — No unrecorded merges; docs #1244 still blocked by GitBook. Checkpoint `2026-12-07T22:19:47Z`; no Slack summary.
 - 2026-12-08T20:37:31.460Z — No unrecorded merges; docs #1244 still blocked by GitBook. Checkpoint `2026-12-07T22:19:47Z`; no Slack summary.
 - 2026-12-08T21:41:02.265Z — Created one docs PR and revisited prior follow-ups; merged 1; pending 1. Checkpoint `2026-12-07T22:19:47Z`. Slack: delivered.
+- 2026-12-08T22:43:03.669Z — Created one docs PR and revisited prior follow-ups; merged 1; pending 1. Checkpoint `2026-12-07T22:19:47Z`. Slack: delivered.
