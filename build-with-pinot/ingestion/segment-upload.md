@@ -223,6 +223,8 @@ If you are pushing from a batch ingestion job, the `jobType` maps to controller 
 | `SegmentMetadataPush` or `SegmentCreationAndMetadataPush` | Metadata push | `POST /v2/segments` |
 | `SegmentMetadataPush` with `batchSegmentUpload: true` | Batch metadata push | `POST /segments/batchUpload` |
 
+Push-only ingestion jobs can also read segment archives stored without a filename extension, such as committed realtime segments in deep storage. The file still needs to contain a supported segment archive. Use an `outputDirURI` and `pushFileNamePattern` that select only the intended segments, and leave `cleanUpOutputDir` disabled: the job rejects cleanup when a selected segment has no archive extension.
+
 For ingestion jobs, define the push behavior in the [ingestion job spec](../../reference/configuration-reference/job-specification.md). Example:
 
 ```yaml
