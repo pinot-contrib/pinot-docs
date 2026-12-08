@@ -1,0 +1,14 @@
+# Pinot docs update — 2026-12-08
+
+## 00:48 UTC — hourly check
+
+The paginated GitHub inventory matched six first-parent merges after `2026-12-07T22:19:47Z`.
+
+- [Pinot #20456](https://github.com/apache/pinot/pull/20456) → [docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244): open; GitBook checks failed with a duplicate-revision error. Documented multi-stage logical-table row policy requirements.
+- [Pinot #20246](https://github.com/apache/pinot/pull/20246) → [docs #1245](https://github.com/pinot-contrib/pinot-docs/pull/1245): previously merged and linked upstream; reverified. Documented DATEBIN behavior before the origin and the positive width requirement.
+- [Pinot #20160](https://github.com/apache/pinot/pull/20160) → [docs #1246](https://github.com/pinot-contrib/pinot-docs/pull/1246): merged and linked upstream. Documented extensionless archive handling and the cleanup restriction for push-only jobs.
+- [Pinot #20332](https://github.com/apache/pinot/pull/20332) → [docs #1247](https://github.com/pinot-contrib/pinot-docs/pull/1247): merged and linked upstream. Documented which multi-stage DISTINCT aggregate results can change after upgrading.
+- [Pinot #20333](https://github.com/apache/pinot/pull/20333): no docs follow-up. Skipped: the optimizer fix restores the already documented ORDER BY contract without adding syntax or settings.
+- [Pinot #20422](https://github.com/apache/pinot/pull/20422) → [docs #1248](https://github.com/pinot-contrib/pinot-docs/pull/1248): merged and linked upstream. Documented the single-stage server compatibility requirement for logical-table row policies.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: delivered.

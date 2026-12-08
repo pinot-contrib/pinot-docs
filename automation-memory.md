@@ -620,3 +620,4 @@
 - 2026-12-07T21:44:43.560Z — No post-checkpoint master merges or pending docs follow-ups. Checkpoint `2026-12-07T20:10:23Z`; no Slack summary.
 - 2026-12-07T22:47:14.777Z — Created three docs PRs; merged 2; pending 1. Checkpoint `2026-12-07T22:19:47Z`. Slack: delivered.
 - 2026-12-07T23:45:45.572Z — Rechecked existing follow-ups; docs #1244 is still blocked by the same GitBook duplicate-revision error. Checkpoint `2026-12-07T22:19:47Z`; no Slack summary.
+- 2026-12-08T00:48:15.990Z — Created three docs PRs and revisited prior follow-ups; merged 3; pending 1. Checkpoint `2026-12-07T22:19:47Z`. Slack: delivered.
