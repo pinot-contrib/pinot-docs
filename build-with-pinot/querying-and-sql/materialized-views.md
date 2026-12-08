@@ -95,6 +95,8 @@ Pinot generates MV segments through `MaterializedViewTask`. The controller task 
 POST /tasks/schedule?taskType=MaterializedViewTask&tableName=<mvTable>_OFFLINE
 ```
 
+If the source table's time column is a SQL reserved word such as `date`, use a double-quoted identifier (`"date"`) when you reference it in the view's `AS SELECT` query. Pinot quotes the source column automatically in the time-window filter it adds to refresh queries.
+
 ## Understand recovery and tuning
 
 When a retention delete or an empty refresh clears a covered MV bucket, Pinot keeps tracking that bucket as an empty covered partition instead of dropping it outright. If source data is later backfilled into the same time window, the controller consistency manager re-marks that bucket `STALE` and the next overwrite cycle rebuilds it.
