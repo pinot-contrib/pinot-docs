@@ -131,3 +131,13 @@ The paginated GitHub inventory matched thirteen first-parent merges after `2026-
 - [Pinot #20460](https://github.com/apache/pinot/pull/20460) → [docs #1252](https://github.com/pinot-contrib/pinot-docs/pull/1252): merged and linked upstream. Documented the table-scoped DELETE_SEGMENT permission for time-window deletion.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: delivered.
+
+## 23:40 UTC — hourly check
+
+The paginated GitHub inventory matched fifteen first-parent merges after `2026-12-07T22:19:47Z`.
+
+- [Pinot #20456](https://github.com/apache/pinot/pull/20456) → [docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244): open; GitBook checks failed. Documented multi-stage logical-table row policy requirements.
+- [Pinot #20467](https://github.com/apache/pinot/pull/20467) → [docs #1253](https://github.com/pinot-contrib/pinot-docs/pull/1253): merged and linked upstream. Clarified that TAR extension metadata counts toward the segment upload path budget.
+- [Pinot #20468](https://github.com/apache/pinot/pull/20468): skipped. Validates stream plugin types earlier; existing plugin interfaces, constructors, configuration, and valid plugin behavior are unchanged.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: delivered.
