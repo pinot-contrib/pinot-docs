@@ -2915,24 +2915,24 @@
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
   "last_run_result": "partial",
-  "last_run_id": "codex-hourly-20261208T134656Z",
+  "last_run_id": "codex-hourly-20261208T144326Z",
   "lock": {
-    "holder": "codex-hourly-20261208T144326Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-08T14:43:38Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-08T14:58:38Z",
-    "prev_holder": "codex-hourly-20261208T134656Z"
+    "released_at": "2026-12-08T14:43:44Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261208T144326Z"
   },
-  "last_run_summary": "Triaged two dependency version bumps; docs #1244 remains pending.",
+  "last_run_summary": "No new upstream PRs to triage; docs #1244 remains pending.",
   "run_history_note": "",
   "lease": {
-    "holder": "codex-hourly-20261208T144326Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-08T14:43:38Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-08T14:58:38Z",
-    "prev_holder": "codex-hourly-20261208T134656Z"
+    "released_at": "2026-12-08T14:43:44Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261208T144326Z"
   },
   "recent_runs": [
     {
@@ -6532,9 +6532,23 @@
       ],
       "checkpoint": "2026-12-07T22:19:47Z",
       "slack_status": "not_applicable"
+    },
+    {
+      "run_id": "codex-hourly-20261208T144326Z",
+      "started_utc": "2026-12-08T14:43:26.861Z",
+      "finished_utc": "2026-12-08T14:43:44Z",
+      "result": "partial",
+      "new_prs": [],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "not_applicable"
     }
   ],
-  "last_run_note": "Reconciled eleven upstream merges; #20485 and #20486 needed no docs follow-up, and docs #1244 remains blocked by GitBook.",
+  "last_run_note": "All post-checkpoint merges already recorded; docs #1244 remains blocked by the same GitBook duplicate-revision error.",
   "run_log": [
     {
       "run_id": "run-20261107T100112Z-opus48-875",
@@ -10320,6 +10334,20 @@
         20485,
         20486
       ],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "not_applicable"
+    },
+    {
+      "run_id": "codex-hourly-20261208T144326Z",
+      "started_utc": "2026-12-08T14:43:26.861Z",
+      "finished_utc": "2026-12-08T14:43:44Z",
+      "result": "partial",
+      "new_prs": [],
       "docs_prs_created": [],
       "docs_prs_merged": [],
       "pending_docs_prs": [
@@ -14156,17 +14184,28 @@
       ],
       "checkpoint": "2026-12-07T22:19:47Z",
       "slack_status": "not_applicable"
+    },
+    {
+      "run_id": "codex-hourly-20261208T144326Z",
+      "started_utc": "2026-12-08T14:43:26.861Z",
+      "finished_utc": "2026-12-08T14:43:44Z",
+      "result": "partial",
+      "new_prs": [],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "not_applicable"
     }
   ],
   "last_run": {
-    "run_id": "codex-hourly-20261208T134656Z",
-    "started_utc": "2026-12-08T13:46:56.624Z",
-    "finished_utc": "2026-12-08T13:47:43Z",
+    "run_id": "codex-hourly-20261208T144326Z",
+    "started_utc": "2026-12-08T14:43:26.861Z",
+    "finished_utc": "2026-12-08T14:43:44Z",
     "result": "partial",
-    "new_prs": [
-      20485,
-      20486
-    ],
+    "new_prs": [],
     "docs_prs_created": [],
     "docs_prs_merged": [],
     "pending_docs_prs": [
