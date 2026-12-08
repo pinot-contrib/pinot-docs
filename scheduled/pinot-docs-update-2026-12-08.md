@@ -75,3 +75,13 @@ The paginated GitHub inventory matched 9 post-checkpoint merges, all already rec
 ## 12:50 UTC — hourly check
 
 The paginated GitHub inventory matched 9 post-checkpoint merges, all already recorded. [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open: both GitBook checks still report a duplicate revision on the same head, and the newer docs base did not change the affected page. The checkpoint is unchanged; no Slack summary was sent.
+
+## 13:46 UTC — hourly check
+
+The paginated GitHub inventory matched eleven first-parent merges after `2026-12-07T22:19:47Z`; nine were already recorded.
+
+- [Pinot #20485](https://github.com/apache/pinot/pull/20485): Bump com.google.cloud:libraries-bom from 26.94.0 to 26.95.0. Only a dependency version changed in the root POM; no Pinot API, configuration, or operator workflow changed.
+- [Pinot #20486](https://github.com/apache/pinot/pull/20486): Bump software.amazon.awssdk:bom from 2.59.16 to 2.60.0. Only a dependency version changed in the root POM; no Pinot API, configuration, or operator workflow changed.
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open. GitBook still reports a duplicate revision on the same head, and the newer docs base did not change the affected page.
+
+The checkpoint is unchanged; no Slack summary was sent.
