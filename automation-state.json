@@ -2917,21 +2917,21 @@
   "last_run_result": "partial",
   "last_run_id": "codex-hourly-20261208T184229Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-08T18:42:41Z",
-    "released_at": "2026-12-08T18:42:47Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261208T193831Z",
+    "status": "held",
+    "acquired_at": "2026-12-08T19:38:41Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-08T19:53:41Z",
     "prev_holder": "codex-hourly-20261208T184229Z"
   },
   "last_run_summary": "No new upstream PRs to triage; docs #1244 remains pending.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-08T18:42:41Z",
-    "released_at": "2026-12-08T18:42:47Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261208T193831Z",
+    "status": "held",
+    "acquired_at": "2026-12-08T19:38:41Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-08T19:53:41Z",
     "prev_holder": "codex-hourly-20261208T184229Z"
   },
   "recent_runs": [
