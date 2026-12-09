@@ -220,6 +220,8 @@ Pinot ships with the following built-in Minion tasks:
 
 {% hint style="info" %}
 `PurgeTask`, `RefreshSegmentTask`, and `UpsertCompactionTask` all rebuild a single segment and upload the replacement segment. If that upload fails, Pinot marks the task attempt as failed instead of reporting success, so the Minion task framework can retry it.
+
+When these tasks rebuild a realtime segment under the same name, they retain the stream start and end offsets if available. They prefer the offsets in the segment metadata stored in ZooKeeper and fall back to the offsets in the original segment. Retaining these offsets lets a rebuilt low-level consumer (LLC) segment be uploaded as a new segment, for example to another table.
 {% endhint %}
 
 ### SegmentGenerationAndPushTask
