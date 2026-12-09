@@ -135,6 +135,7 @@ curl -X GET http://localhost:8099/responseStore/236490978000000006 | jq
 ## Operational Notes
 
 - Cursors are broker-affine; follow-up requests must go back to the same broker.
+- Fetching a page or reading cursor metadata rechecks access to the tables used by the original query, including lookup tables. If Pinot returns HTTP `403 Forbidden` because the cursor permission scope is unavailable, rerun the original query to create a new cursor. A permission denial still requires the appropriate access.
 - Cursor results expire according to `pinot.broker.cursor.response.store.expiration`. Each broker deletes its own expired results. See [Broker cursor cleanup configuration](../../build-with-pinot/querying-and-sql/query-execution-controls/query-using-cursors.md#broker-cursor-cleanup-configuration).
 - `GET /responseStore`, `DELETE /responseStore`, and `DELETE /responseStore/{requestId}` are operator-oriented response-store endpoints, not the normal client pagination flow.
 
