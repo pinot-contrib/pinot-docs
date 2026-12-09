@@ -37,3 +37,11 @@ The paginated GitHub inventory matched 21 first-parent merges after `2026-12-07T
 - [Pinot #20459](https://github.com/apache/pinot/pull/20459) → [docs #1257](https://github.com/pinot-contrib/pinot-docs/pull/1257): merged and [linked upstream](https://github.com/apache/pinot/pull/20459#issuecomment-7539519491). Documented cursor authorization rechecks and recovery when stored permission scope is unavailable.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: delivered.
+
+## 04:40 UTC — hourly check
+
+The paginated GitHub inventory matched 21 first-parent merges after `2026-12-07T22:19:47Z`. All were already recorded.
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
