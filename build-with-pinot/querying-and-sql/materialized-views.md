@@ -97,6 +97,12 @@ POST /tasks/schedule?taskType=MaterializedViewTask&tableName=<mvTable>_OFFLINE
 
 If the source table's time column is a SQL reserved word such as `date`, use a double-quoted identifier (`"date"`) when you reference it in the view's `AS SELECT` query. Pinot quotes the source column automatically in the time-window filter it adds to refresh queries.
 
+## Refresh eligibility and access
+
+Built-in refreshes run as the configured Minion task principal, not the view creator. Grant that principal read access to the source and manage access to the materialized destination separately. If you need to stop further materialization, stop scheduling refreshes and drain any queued or running tasks; revoking access from the creator alone does not stop refreshes.
+
+Refreshes require the single-stage engine and one physical `OFFLINE` source. The scheduler rechecks eligibility on each cycle and skips definitions that no longer qualify. Brokers configured for row- or column-level authorization reject built-in refresh queries because the task identity does not carry the policy of the view creator.
+
 ## Understand recovery and tuning
 
 When a retention delete or an empty refresh clears a covered MV bucket, Pinot keeps tracking that bucket as an empty covered partition instead of dropping it outright. If source data is later backfilled into the same time window, the controller consistency manager re-marks that bucket `STALE` and the next overwrite cycle rebuilds it.
