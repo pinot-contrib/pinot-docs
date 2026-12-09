@@ -113,3 +113,15 @@ The paginated GitHub inventory matched 25 first-parent merges after `2026-12-07T
 - [Pinot #20339](https://github.com/apache/pinot/pull/20339): skipped. Internal mapped-metadata heap optimization; no setting, default, or operator action changed.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: delivered.
+
+## 13:35 UTC — hourly check
+
+The paginated GitHub inventory matched 29 first-parent merges after `2026-12-07T22:19:47Z`.
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+- [Pinot #20492](https://github.com/apache/pinot/pull/20492): skipped. Build dependency patch bump only; no Pinot documentation change.
+- [Pinot #20493](https://github.com/apache/pinot/pull/20493): skipped. Build dependency patch bump only; no Pinot documentation change.
+- [Pinot #20494](https://github.com/apache/pinot/pull/20494): skipped. Build dependency patch bump only; no Pinot documentation change.
+- [Pinot #20495](https://github.com/apache/pinot/pull/20495): skipped. Build dependency patch bump only; no Pinot documentation change.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
