@@ -103,3 +103,13 @@ The paginated GitHub inventory matched 23 first-parent merges after `2026-12-07T
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
+
+## 12:39 UTC — hourly check
+
+The paginated GitHub inventory matched 25 first-parent merges after `2026-12-07T22:19:47Z`.
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+- [Pinot #20441](https://github.com/apache/pinot/pull/20441) → [docs #1259](https://github.com/pinot-contrib/pinot-docs/pull/1259): merged and [linked upstream](https://github.com/apache/pinot/pull/20441#issuecomment-7551326999). Documented how Minion tasks preserve stream offsets when rebuilding realtime segments under the same name.
+- [Pinot #20339](https://github.com/apache/pinot/pull/20339): skipped. Internal mapped-metadata heap optimization; no setting, default, or operator action changed.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: delivered.
