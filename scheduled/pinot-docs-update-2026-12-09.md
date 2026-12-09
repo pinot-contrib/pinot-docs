@@ -181,3 +181,11 @@ The paginated GitHub inventory matched 29 first-parent merges after `2026-12-07T
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
+
+## 21:36 UTC — hourly check
+
+The paginated GitHub inventory matched 29 first-parent merges after `2026-12-07T22:19:47Z`. All were already recorded.
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
