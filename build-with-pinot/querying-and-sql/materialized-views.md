@@ -33,6 +33,7 @@ Pinot also validates the expression that produces the MV time column. The suppor
 - Run at least one Minion.
 - Enable controller task scheduling with `controller.task.scheduler.enabled=true`.
 - Keep the base table on the validated append-only `OFFLINE` path described above.
+- When table authorization is enabled, make sure the caller has `QUERY` permission on the source table, including its resolved `OFFLINE` table, in addition to the permissions for creating or updating the destination. The controller checks source access for both SQL DDL and JSON table configuration requests.
 - Decide whether Pinot should infer the MV schema from the `SELECT` list or whether you need to provide a full explicit column list to override inferred types or roles.
 
 ## Create an MV with SQL DDL
