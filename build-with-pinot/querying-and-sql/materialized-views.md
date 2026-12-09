@@ -100,9 +100,17 @@ If the source table's time column is a SQL reserved word such as `date`, use a d
 
 ## Refresh eligibility and access
 
-Built-in refreshes run as the configured Minion task principal, not the view creator. Grant that principal read access to the source and manage access to the materialized destination separately. If you need to stop further materialization, stop scheduling refreshes and drain any queued or running tasks; revoking access from the creator alone does not stop refreshes.
+Built-in refreshes use the existing Minion task credentials to query the source and list existing view segments. They use separate publisher credentials to write the view. If you need to stop further materialization, stop scheduling refreshes and drain any queued or running tasks; revoking access from the creator alone does not stop refreshes.
 
 Refreshes require the single-stage engine and one physical `OFFLINE` source. The scheduler rechecks eligibility on each cycle and skips definitions that no longer qualify. Brokers configured for row- or column-level authorization reject built-in refresh queries because the task identity does not carry the policy of the view creator.
+
+### Configure a dedicated publisher
+
+For controller Basic Auth (file-backed or ZooKeeper), add the dedicated publisher principal to the comma-separated `controller.admin.access.control.materializedViewWriterPrincipals` setting. Grant that principal `CREATE` and `UPDATE` on the destination table. On Minions, configure the matching credential with `task.materializedview.auth.token` or `task.materializedview.auth.provider.class`. Keep the general `task.auth` principal out of the publisher list.
+
+Custom controller access control must implement `AccessControl.canWriteMaterializedView` to authorize publishers. In a rolling upgrade with authenticated controllers, provision the publisher and update the Minions before upgrading the controllers.
+
+A managed view cannot share its raw table name with a realtime table. If a deployment already has this conflict, resolve it and verify the view data before relying on query rewrite.
 
 ## Understand recovery and tuning
 
