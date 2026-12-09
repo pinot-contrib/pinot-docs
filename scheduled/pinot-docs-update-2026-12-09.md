@@ -10,3 +10,13 @@ The paginated GitHub inventory matched eighteen first-parent merges after `2026-
 - [Pinot #20469](https://github.com/apache/pinot/pull/20469) → [docs #1256](https://github.com/pinot-contrib/pinot-docs/pull/1256): merged and linked upstream. Documented built-in refresh identity, source eligibility, and row- or column-level authorization limits.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: delivered.
+
+## 01:38 UTC — hourly check
+
+The paginated GitHub inventory matched twenty first-parent merges after `2026-12-07T22:19:47Z`.
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+- [Pinot #20462](https://github.com/apache/pinot/pull/20462): skipped. RoaringBitmap patch-version bump only; no Pinot documentation change.
+- [Pinot #20436](https://github.com/apache/pinot/pull/20436): skipped. Pulsar slog patch-version bump only; no Pinot documentation change.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
