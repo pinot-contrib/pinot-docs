@@ -71,3 +71,11 @@ The paginated GitHub inventory matched 23 first-parent merges after `2026-12-07T
 - [Pinot #20347](https://github.com/apache/pinot/pull/20347): skipped. The Arrow upgrade requires Java 17, which [docs #1258](https://github.com/pinot-contrib/pinot-docs/pull/1258) already covers for Pinot libraries.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
+
+## 08:45 UTC — hourly check
+
+The paginated GitHub inventory matched 23 first-parent merges after `2026-12-07T22:19:47Z`. All were already recorded.
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
