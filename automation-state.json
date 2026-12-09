@@ -3065,21 +3065,21 @@
   "last_run_result": "partial",
   "last_run_id": "codex-hourly-20261209T074038Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-09T07:41:08Z",
-    "released_at": "2026-12-09T07:42:17Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261209T084509Z",
+    "status": "held",
+    "acquired_at": "2026-12-09T08:45:41Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-09T09:00:41Z",
     "prev_holder": "codex-hourly-20261209T074038Z"
   },
   "last_run_summary": "Skipped one dependency bump with Java requirements already documented. Docs PR #1244 remains pending.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-09T07:41:08Z",
-    "released_at": "2026-12-09T07:42:17Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261209T084509Z",
+    "status": "held",
+    "acquired_at": "2026-12-09T08:45:41Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-09T09:00:41Z",
     "prev_holder": "codex-hourly-20261209T074038Z"
   },
   "recent_runs": [
