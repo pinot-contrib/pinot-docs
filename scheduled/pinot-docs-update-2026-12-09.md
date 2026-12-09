@@ -54,3 +54,11 @@ The paginated GitHub inventory matched 22 first-parent merges after `2026-12-07T
 - [Pinot #20377](https://github.com/apache/pinot/pull/20377) → [docs #1258](https://github.com/pinot-contrib/pinot-docs/pull/1258): merged and [linked upstream](https://github.com/apache/pinot/pull/20377#issuecomment-7541625189). Updated the Java compatibility matrix and installation guidance for the Pinot 1.7 library minimum.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: delivered.
+
+## 06:41 UTC — hourly check
+
+The paginated GitHub inventory matched 22 first-parent merges after `2026-12-07T22:19:47Z`. All were already recorded.
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
