@@ -14,7 +14,7 @@ Start a multi-component Pinot cluster directly on your machine without container
 * Apache Maven 3.6+ (only if building from source)
 
 {% hint style="info" %}
-**Note:** Java/JDBC clients and the explicitly pinned SPI/common artifacts remain compatible with Java 11 for external JVM consumers.
+**Note:** The JDK requirement above is for Pinot services. For applications that use Pinot Java/JDBC clients or standalone libraries, see the [version-specific Java requirements](../pinot-versions.md#compatibility-notes).
 {% endhint %}
 
 ## Steps

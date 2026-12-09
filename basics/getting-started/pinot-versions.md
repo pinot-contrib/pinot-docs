@@ -44,11 +44,14 @@ Start Here pages never use the `latest` Docker tag. Always pin to a specific ver
 | Requirement | Detail |
 | --- | --- |
 | **Pinot 1.6.0+ services** | **JDK 25+** for build and runtime |
-| **Client libraries** | JDK 11+ (Java/JDBC clients and explicitly pinned SPI/common artifacts remain compatible with Java 11) |
+| **Pinot 1.7.0+ Java/JDBC clients, common, and SPI libraries** | **Java 17+** |
+| **Pinot 1.6.0 Java/JDBC clients, common, and SPI libraries** | **Java 11+** |
 | Pinot 1.0–1.5.x minimum | JDK 11 or higher required; follow the build/runtime guidance for that release |
 | JDK 8 support | Pinot **0.12.1** is the last version that supports JDK 8 |
 
-**Starting with Pinot 1.6.0:** services require **JDK 25 or later** for building and runtime. Java/JDBC clients and the explicitly pinned SPI/common artifacts continue to target Java 11 bytecode for backward compatibility with external JVM consumers. See the [1.6.0 upgrade notes](../../reference/releases/1.6.0.md#upgrade-notes-and-removals) before upgrading.
+**Starting with Pinot 1.6.0:** services require **JDK 25 or later** to build and run. See the [1.6.0 upgrade notes](../../reference/releases/1.6.0.md#upgrade-notes-and-removals) before upgrading services.
+
+**Starting with Pinot 1.7.0:** upgrade your application JVM to **Java 17 or later** before adopting the 1.7.0 or later versions of `pinot-java-client`, `pinot-jdbc-client`, `pinot-common`, `pinot-spi`, `pinot-segment-spi`, or `pinot-timeseries-spi`. The 1.6.0 versions of these artifacts support Java 11. This library change does not change the JDK 25 minimum for services.
 
 ## Release links
 
