@@ -7,6 +7,8 @@ Pinot currently supports two ways for you to implement your own functions:
 
 ### Groovy Scripts
 
+Groovy query functions are not supported when brokers send queries to servers over gRPC, even if Groovy is enabled at the broker or table. Use a built-in or registered scalar function for queries that need to run on that transport.
+
 Pinot allows you to run any function using [Apache Groovy](https://groovy-lang.org) scripts. The syntax for executing Groovy script within the query is as follows:
 
 **`GROOVY('result value metadata json', ''groovy script', arg0, arg1, arg2...)`**
