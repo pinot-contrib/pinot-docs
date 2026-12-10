@@ -111,6 +111,12 @@ The same endpoint also accepts multi-stage queries. For example, a query with `S
 
 This endpoint is DQL-only. Malformed JSON, a missing `sql` field, invalid SQL, or a non-DQL statement all return HTTP `400 Bad Request`. Unlike the broker config `pinot.broker.enable.query.fingerprinting`, this helper endpoint can generate fingerprints on demand without enabling automatic fingerprinting for normal query execution.
 
+## SQL Routing Table Lookup
+
+`GET /debug/routingTable/sql` returns the broker routing assignments for a SQL query. `GET /debug/routingTableWithOptionalSegments/sql` also includes optional segments. Pass the SQL in the `query` parameter and use a type-suffixed physical table name, such as `myTable_OFFLINE`.
+
+With broker Basic Auth (file-backed or ZooKeeper), the caller must have access to that physical table. Grant this access to clients that fetch routing assignments, such as Spark direct-server reads. Custom access-control providers can authorize the table-scoped `GET_ROUTING_TABLE` action. The broker returns HTTP `403 Forbidden` if the caller lacks access.
+
 ## Cursor Pagination
 
 Cursor-backed queries return the first page together with metadata that the client must reuse for later fetches. The most important fields are `requestId`, `brokerHost`, `brokerPort`, `offset`, `numRows`, `numRowsResultSet`, and `expirationTimeMs`.
