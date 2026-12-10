@@ -3173,21 +3173,21 @@
   "last_run_result": "partial",
   "last_run_id": "codex-hourly-20261210T004051Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-10T00:41:24Z",
-    "released_at": "2026-12-10T00:43:58Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261210T013752Z",
+    "status": "held",
+    "acquired_at": "2026-12-10T01:38:23Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-10T01:53:23Z",
     "prev_holder": "codex-hourly-20261210T004051Z"
   },
   "last_run_summary": "Created, merged, and linked one docs PR; skipped four dependency bumps. Docs PR #1244 remains pending.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-10T00:41:24Z",
-    "released_at": "2026-12-10T00:43:58Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261210T013752Z",
+    "status": "held",
+    "acquired_at": "2026-12-10T01:38:23Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-10T01:53:23Z",
     "prev_holder": "codex-hourly-20261210T004051Z"
   },
   "recent_runs": [
