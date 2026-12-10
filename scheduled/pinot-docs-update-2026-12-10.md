@@ -99,3 +99,12 @@ The paginated GitHub inventory matched 42 first-parent merges after `2026-12-07T
 - [Pinot #20501](https://github.com/apache/pinot/pull/20501): skipped. Internal DISTINCTCOUNTHLL allocation optimization. Hashing behavior, query syntax, and configuration are unchanged.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
+
+## 11:23 UTC — hourly check
+
+The paginated GitHub inventory matched 43 first-parent merges after `2026-12-07T22:19:47Z`.
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+- [Pinot #20361](https://github.com/apache/pinot/pull/20361) → [docs #1264](https://github.com/pinot-contrib/pinot-docs/pull/1264): merged and [linked upstream](https://github.com/apache/pinot/pull/20361#issuecomment-7584383077). Documented idempotent cleanup for custom forward-index reader contexts.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: delivered.
