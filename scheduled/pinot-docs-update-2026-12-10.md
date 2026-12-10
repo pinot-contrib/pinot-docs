@@ -195,3 +195,12 @@ The paginated GitHub inventory matched all 50 first-parent merges after `2026-12
 - [Pinot #20520](https://github.com/apache/pinot/pull/20520): skipped. Test concurrency accounting only; no production behavior changed.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
+
+## 22:40 UTC — hourly check
+
+The paginated GitHub inventory matched all 51 first-parent merges after `2026-12-07T22:19:47Z`.
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+- [Pinot #20503](https://github.com/apache/pinot/pull/20503): skipped. Updates bundled Hadoop and shaded dependency versions plus the build linkage baseline. No documented Pinot settings or steps changed.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
