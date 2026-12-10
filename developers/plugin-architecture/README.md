@@ -152,12 +152,16 @@ For the default OSS materialized-view surface, see [Materialized Views](../../bu
 
 ### WorkerManager leaf-stage segment hooks
 
-Advanced multi-stage routing customizations can also subclass `org.apache.pinot.query.routing.WorkerManager`. Pinot already lets a subclass influence worker placement through `getCandidateServers(...)` and `getCandidateServersForReplicatedLeaf(...)`. Pinot 1.6.0 adds two later hooks that run after the leaf-stage segment assignment is built:
+Advanced multi-stage routing customizations can also subclass `org.apache.pinot.query.routing.WorkerManager`. Pinot lets a subclass influence worker placement through `getCandidateServers(...)` and `getCandidateServersForReplicatedLeaf(...)`. Starting in Pinot 1.6.0, the V1 planner also calls two hooks after assigning leaf-stage segments:
 
 - `filterLeafStageSegments(...)` for the normal leaf-stage assignment path
 - `filterReplicatedLeafStageSegments(...)` for replicated or broadcast leaf-stage assignments
 
 These hooks receive the `DispatchablePlanContext` and `DispatchablePlanMetadata`, so a subclass can inspect or rewrite `getWorkerIdToSegmentsMap()` or `getReplicatedSegments()` and then write the adjusted assignment back with the existing setters. Query-scoped routing choices can still read request options from `DispatchablePlanContext.getPlannerContext().getOptions()`.
+
+The V2 physical optimizer instead calls `filterTableScanSegments(TableScanMetadata, Map<String, String>)` for physical table scans. It does not call this hook for logical table scans. The default implementation returns the original metadata unchanged. To filter a scan, return new metadata with the filtered required and optional segment lists, keep every assigned worker ID even when its lists are empty, and preserve the time boundary. Treat the input metadata as read-only.
+
+Do not narrow the dimension side of a lookup join. Also, this hook filters the broker assignment, not the final server scan: upsert servers can add recently loaded segments to keep updated rows visible. To support both planners, implement the hooks for each planner.
 
 Treat this as an upgrade-sensitive code-level extension, not as a stable standalone plugin family. Revalidate custom `WorkerManager` subclasses on every Pinot upgrade, especially if they depend on a specific leaf-stage planning path or `DispatchablePlanMetadata` shape.
 
