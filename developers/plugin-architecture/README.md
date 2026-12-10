@@ -148,6 +148,10 @@ Register the handler once at controller startup through `DdlCompiler.setMaterial
 
 If a custom handler stamps a task type other than the built-in `MaterializedViewTask`, it also owns that task type's runtime contract. In practice that means the custom task generator/executor, its validation rules, and any definition-metadata persistence or consistency tracking required by that alternate MV implementation.
 
+For a custom refresh task, implement `getCustomRefreshSources(...)` to return the complete, nonempty set of source tables for controller authorization. Return `null` only for tasks the handler does not own. Use `normalizeRefreshTask(...)` to canonicalize the task config without modifying the input. Normalizing an already canonical config must leave it unchanged. The custom task type and its `definedSQL` cannot be changed after creation.
+
+Custom multi-stage refreshes also need a broker handler that validates the named view and its sources before dispatch. The refresh requires unrestricted reads of the view and its sources, a complete result, and operator statistics from every dispatched worker. During a rolling upgrade, resume these refreshes only after all servers that can execute them support streaming operator statistics. The built-in refresh task still uses the single-stage engine.
+
 For the default OSS materialized-view surface, see [Materialized Views](../../build-with-pinot/querying-and-sql/materialized-views.md).
 
 ### WorkerManager leaf-stage segment hooks
