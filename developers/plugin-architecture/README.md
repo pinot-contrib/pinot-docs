@@ -182,6 +182,8 @@ above. Revalidate these extensions on every Pinot upgrade. For example, Pinot
 [upgrade notes](../../operate-pinot/upgrade-notes.md) before upgrading custom
 segment/index extensions.
 
+For custom forward indexes, make `ForwardIndexReaderContext.close()` idempotent: calling it more than once must not release the same resource twice. The query task closes any reader contexts that are still registered when it ends, including on cancellation, timeout, or before the reader reaches the end of the scan.
+
 The current `latest` branch also tightens the `JsonIndexReader` contract for
 custom JSON index readers and any code that calls the SPI directly:
 `getMatchingDocIds(...)` now returns `ImmutableRoaringBitmap`, and Pinot treats
