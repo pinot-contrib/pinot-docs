@@ -23,3 +23,12 @@ The paginated GitHub inventory matched 38 first-parent merges after `2026-12-07T
 - [Pinot #20502](https://github.com/apache/pinot/pull/20502): skipped. Restores existing unavailable-segment handling in the V2 planner; no query option or response contract changed.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
+
+## 02:33 UTC — hourly check
+
+The paginated GitHub inventory matched 39 first-parent merges after `2026-12-07T22:19:47Z`.
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+- [Pinot #20429](https://github.com/apache/pinot/pull/20429): skipped. Controller UI dependency lockfile update only; no Pinot setting or usage change.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
