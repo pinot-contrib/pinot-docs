@@ -125,3 +125,11 @@ The paginated GitHub inventory matched 44 first-parent merges after `2026-12-07T
 - [Pinot #20511](https://github.com/apache/pinot/pull/20511): skipped. HttpCore patch dependency bump only; no Pinot setting or usage change.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
+
+## 14:25 UTC — hourly check
+
+No new upstream merges. The paginated GitHub inventory matched all 44 first-parent merges after `2026-12-07T22:19:47Z`, with an existing ledger entry for each.
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
