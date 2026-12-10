@@ -3194,21 +3194,21 @@
   "last_run_result": "partial",
   "last_run_id": "codex-hourly-20261210T013752Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-10T01:38:23Z",
-    "released_at": "2026-12-10T01:39:29Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261210T023322Z",
+    "status": "held",
+    "acquired_at": "2026-12-10T02:33:53Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-10T02:48:53Z",
     "prev_holder": "codex-hourly-20261210T013752Z"
   },
   "last_run_summary": "Skipped three correctness fixes with no documentation changes. Docs PR #1244 remains pending.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-10T01:38:23Z",
-    "released_at": "2026-12-10T01:39:29Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261210T023322Z",
+    "status": "held",
+    "acquired_at": "2026-12-10T02:33:53Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-10T02:48:53Z",
     "prev_holder": "codex-hourly-20261210T013752Z"
   },
   "recent_runs": [
