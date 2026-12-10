@@ -12,3 +12,14 @@ The paginated GitHub inventory matched 35 first-parent merges after `2026-12-07T
 - [Pinot #20432](https://github.com/apache/pinot/pull/20432): skipped. Dependency version bump only; no documented Pinot setting or usage change.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: delivered.
+
+## 01:37 UTC — hourly check
+
+The paginated GitHub inventory matched 38 first-parent merges after `2026-12-07T22:19:47Z`.
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+- [Pinot #20320](https://github.com/apache/pinot/pull/20320): skipped. Automatic recovery fix for partially initialized upsert segments on ONLINE retry; no operator step or configuration changed.
+- [Pinot #20466](https://github.com/apache/pinot/pull/20466): skipped. Automatic repair of stale raw multi-value metadata on segment load; no operator step or configuration changed.
+- [Pinot #20502](https://github.com/apache/pinot/pull/20502): skipped. Restores existing unavailable-segment handling in the V2 planner; no query option or response contract changed.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
