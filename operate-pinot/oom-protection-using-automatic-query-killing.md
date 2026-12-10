@@ -196,7 +196,7 @@ pinot.server.query.accounting.oom.enable.killing.query=false
 
 ### Scan-Based Query Killing on Servers
 
-Pinot servers can also stop a query when cumulative scan work crosses configured thresholds. This path is separate from heap-based and CPU-based killing: server operators report scan deltas as the query runs, and Pinot checks the cumulative totals at block boundaries.
+Pinot servers can also stop a query when cumulative scan work crosses configured thresholds. This path is separate from heap-based and CPU-based killing: server operators report scan deltas as the query runs, and Pinot checks the cumulative totals at block boundaries. For restricted filter scans, Pinot also reports filter-entry counts and checks the budget after each scan chunk, including chunks that return no matching rows.
 
 Scan-based killing evaluates these counters:
 
