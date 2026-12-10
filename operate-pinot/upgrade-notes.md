@@ -17,6 +17,25 @@ recommended component upgrade order, see
 
 ## Upcoming Release
 
+### Realtime segments are always built column-major
+
+The `columnMajorSegmentBuilderEnabled` table property is removed from both `tableIndexConfig` and `ingestionConfig.streamIngestionConfig`. A consuming segment is now always converted to an immutable segment column by column, which was already the default. A table that set the property to `false` to keep the row-major builder now uses the column-major builder. Table configs that still carry the property keep loading: Pinot ignores it, and the controller lists it under the unrecognized properties in its response when such a config is added or updated. You can remove it from your table configs at any time.
+
+*Source: [PR #20489](https://github.com/apache/pinot/pull/20489)*
+
+### Segment creation driver is a single class
+
+This is a developer-facing compatibility change for code that builds segments directly, such as custom ingestion jobs, minion tasks, and tests. It does not change table configuration or the segment format.
+
+- The `org.apache.pinot.segment.spi.creator.SegmentIndexCreationDriver` interface is removed, and `SegmentIndexCreationDriverImpl` is renamed to `org.apache.pinot.segment.local.segment.creator.impl.SegmentIndexCreationDriver`.
+- The driver has no no-arg constructor and no `init` methods. Replace `new SegmentIndexCreationDriverImpl()` followed by `driver.init(args)` with `new SegmentIndexCreationDriver(args)`, then call `build()`. Each constructor takes the arguments of the `init` overload it replaces.
+- `buildByColumn(indexSegment, validDocIds)` is no longer public. `build()` selects the build mode from the input the driver is created with.
+- The driver is no longer `Serializable`.
+- `IngestionSchemaValidator`, `SchemaValidatorFactory`, `SchemaValidatorResult`, and `AvroIngestionSchemaValidator` are removed, along with `getIngestionSchemaValidator()` on the driver. Creating a driver for Avro input no longer opens the input file a second time to compare its schema with the Pinot schema.
+- `SegmentCreator.indexColumn(columnName, sortedDocIds, segment)` is removed. Custom `SegmentCreator` implementations must implement `indexColumn(columnName, sortedDocIds, segment, validDocIds)`, which was a default method before.
+
+*Source: [PR #20489](https://github.com/apache/pinot/pull/20489)*
+
 ### Multi-stage IN subqueries that return nulls
 
 With null handling enabled, a multi-stage `WHERE value IN (SELECT ...)` filter now works when the subquery returns `NULL` keys. Only non-null matching keys select rows. If the subquery returns only nulls, no rows match. This fix does not change `NOT IN` behavior.

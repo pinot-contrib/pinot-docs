@@ -7,7 +7,7 @@ Pinot [supports multiple input formats](../../../build-with-pinot/ingestion/pino
 All the batch input formats supported by Pinot use [RecordReader](https://github.com/apache/pinot/blob/master/pinot-spi/src/main/java/org/apache/pinot/spi/data/readers/RecordReader.java) to deserialize the data.\
 You can also implement the `RecordReader` and [RecordExtractor](https://github.com/apache/pinot/blob/master/pinot-spi/src/main/java/org/apache/pinot/spi/data/readers/RecordExtractor.java) interfaces to add support for your own file formats.
 
-To index the file into a Pinot segment, implement the interface and plug it into the index engine - [SegmentIndexCreationDriverImpl](https://github.com/apache/pinot/blob/master/pinot-core/src/main/java/org/apache/pinot/core/segment/creator/impl/SegmentIndexCreationDriverImpl.java). Pinot uses a two-pass algorithm to index the file into a segment, so the `rewind()` method is required for the record reader.
+To index the file into a Pinot segment, implement the interface and plug it into the index engine - [SegmentIndexCreationDriver](https://github.com/apache/pinot/blob/master/pinot-segment-local/src/main/java/org/apache/pinot/segment/local/segment/creator/impl/SegmentIndexCreationDriver.java). Pinot uses a two-pass algorithm to index the file into a segment, so the `rewind()` method is required for the record reader.
 
 ### Generic Row
 
