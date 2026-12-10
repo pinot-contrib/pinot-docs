@@ -691,3 +691,4 @@
 - 2026-12-10T20:33:27.525Z — Merged docs PR #1265, linked it upstream, and skipped two other merges. Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: delivered.
 - 2026-12-10T21:37:58.084Z — Skipped two upstream merges with no supported usage change. Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: not sent.
 - 2026-12-10T22:40:58.489Z — Skipped one Hadoop dependency update with no docs impact. Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: not sent.
+- 2026-12-10T23:43:59.555Z — Merged docs PR #1267, linked it upstream, and skipped two other merges. Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: delivered.

@@ -204,3 +204,14 @@ The paginated GitHub inventory matched all 51 first-parent merges after `2026-12
 - [Pinot #20503](https://github.com/apache/pinot/pull/20503): skipped. Updates bundled Hadoop and shaded dependency versions plus the build linkage baseline. No documented Pinot settings or steps changed.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
+
+## 23:43 UTC — hourly check
+
+The paginated GitHub inventory matched all 54 first-parent merges after `2026-12-07T22:19:47Z`.
+
+- [Pinot #20507](https://github.com/apache/pinot/pull/20507) → [Docs #1267](https://github.com/pinot-contrib/pinot-docs/pull/1267): created and squash-merged. The local validator, both hosted docs jobs, and both GitBook checks passed on the exact PR head. [Upstream comment](https://github.com/apache/pinot/pull/20507#issuecomment-7604401718) posted and verified.
+- [Pinot #20385](https://github.com/apache/pinot/pull/20385): skipped. Fixes internal upsert segment cleanup with metadata TTL; existing settings and operator steps are unchanged.
+- [Pinot #20519](https://github.com/apache/pinot/pull/20519): skipped. Changes upstream GitHub CI checks only; no Pinot runtime or setup changes.
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: delivered for the new docs PR.
