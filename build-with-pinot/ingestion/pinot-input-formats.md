@@ -301,21 +301,24 @@ When `extractRawTimeValues` is `false` (the default), Pinot converts Arrow `Date
 
 Standard batch ingestion job specs continue to use `ArrowRecordReader`. If you build segments directly in application code, Pinot also exposes an optional Arrow column-major path through `new SegmentIndexCreationDriver(config, columnReaderFactory)`.
 
-Use `ArrowFileColumnReaderFactory` for Arrow IPC files on disk:
+Use `ArrowFileColumnReaderFactory` for Arrow IPC files on disk. Pass the columns to read, typically the physical columns of the schema:
 
 ```java
-try (ArrowFileColumnReaderFactory factory = new ArrowFileColumnReaderFactory(arrowFile)) {
+try (ArrowFileColumnReaderFactory factory =
+    new ArrowFileColumnReaderFactory(arrowFile, schema.getPhysicalColumnNames())) {
   SegmentIndexCreationDriver driver = new SegmentIndexCreationDriver(config, factory);
   driver.build();
 }
 ```
 
-The file-backed factory reads one Arrow record batch at a time during segment build. For direct integrations, it also exposes these config keys:
+The column-major path applies the same per-value handling as row-based ingestion: data type conversion, time value validation (`rowTimeValueCheck`), special values (`NaN`, `-0.0`, and BigDecimal trailing zeros), default null values, and string sanitization. It does not apply record-level transforms, so it fails for a table that needs them: ingestion transforms, schema transform functions, a timestamp index, a filter, or complex-type, enrichment, schema-conforming, or source field configs. A schema column that the Arrow file does not contain is filled with its default value and, when null handling is enabled, recorded as null.
 
-* **`arrowAllocatorLimit`**: Maximum Arrow off-heap allocator size in bytes for the file-backed column-major path. The default is `268435456` (256 MB).
+The file-backed factory reads one Arrow record batch at a time during segment build. To change its defaults, use the constructor `ArrowFileColumnReaderFactory(arrowFile, columns, allocatorLimit, extractRawTimeValues)`:
+
+* **`allocatorLimit`**: Maximum Arrow off-heap allocator size in bytes for the file-backed column-major path. The default is `268435456` (256 MB).
 * **`extractRawTimeValues`**: Keeps Arrow `Date`, `Time`, and `Timestamp` values as raw integers instead of Pinot's default converted values. The default is `false`.
 
-If you already manage an `ArrowReader` and allocator in process, use `ArrowColumnReaderFactory` instead. That path supports the same `extractRawTimeValues` behavior, but allocator sizing remains caller-managed.
+If you already manage an `ArrowReader` and allocator in process, use `ArrowColumnReaderFactory(reader, allocator, columns)` instead. It reads every record batch when it is created and keeps the requested columns in memory, and it does not close the reader or the allocator. It takes the same optional `extractRawTimeValues` argument, but allocator sizing remains caller-managed.
 
 #### Stream ingestion
 
