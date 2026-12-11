@@ -80,6 +80,23 @@ try (PinotAdminClient adminClient = new PinotAdminClient(controllerAddress, prop
 execEnv.execute();
 ```
 
+## Authenticate segment uploads
+
+If your connector build includes the authenticated `PinotSink` constructor and the controller requires authentication, pass the full `Authorization` header value as the final argument. For example, inject the value as a secret into the Flink job:
+
+```java
+String authToken = System.getenv("PINOT_AUTH_TOKEN");
+if (authToken == null || authToken.isBlank()) {
+  throw new IllegalStateException("PINOT_AUTH_TOKEN is required");
+}
+srcRows.sinkTo(new PinotSink<>(
+    new FlinkRowGenericRowConverter(typeInfo), tableConfig, schema, controllerUrl, authToken));
+```
+
+The value can be a static `Bearer <token>` or `Basic <base64-encoded credentials>` header value. A nonblank constructor value takes precedence over an `authToken` in the first batch config map. Keep the token out of the table config saved on the controller; Pinot persists that config and returns it through the table APIs. Flink serializes the sink token into the job graph sent to task managers, so protect access to the job graph.
+
+This token authenticates segment uploads only. If the job fetches the schema or table config, configure authentication separately on its `PinotAdminClient`.
+
 ## Full Configuration Reference
 
 For complete configuration details, including upsert partitioning requirements, segment flush control, segment naming, and realtime table support, see the [Flink batch ingestion reference](../ingestion/batch-ingestion/flink.md).

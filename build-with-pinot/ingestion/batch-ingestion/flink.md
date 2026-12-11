@@ -80,6 +80,8 @@ execEnv.execute();
 Passing `controllerUrl` to `PinotSink` lets the sink inject the `push.controllerUri` and default `outputDirURI`
 values it needs for segment upload.
 
+If your controller requires authentication, see [Authenticate segment uploads](../../connectors-clients-apis/flink-connector.md#authenticate-segment-uploads).
+
 ### Table Configuration
 
 The `PinotSink` uses the TableConfig to determine batch ingestion settings for segment generation and upload. Here's an example table configuration:
