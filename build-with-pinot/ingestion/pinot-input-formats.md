@@ -299,14 +299,13 @@ When `extractRawTimeValues` is `false` (the default), Pinot converts Arrow `Date
 
 #### Direct segment generation
 
-Standard batch ingestion job specs continue to use `ArrowRecordReader`. If you build segments directly in application code, Pinot also exposes an optional Arrow column-major path through `SegmentIndexCreationDriverImpl.init(config, columnReaderFactory)`.
+Standard batch ingestion job specs continue to use `ArrowRecordReader`. If you build segments directly in application code, Pinot also exposes an optional Arrow column-major path through `new SegmentIndexCreationDriver(config, columnReaderFactory)`.
 
 Use `ArrowFileColumnReaderFactory` for Arrow IPC files on disk:
 
 ```java
-SegmentIndexCreationDriverImpl driver = new SegmentIndexCreationDriverImpl();
 try (ArrowFileColumnReaderFactory factory = new ArrowFileColumnReaderFactory(arrowFile)) {
-  driver.init(config, factory);
+  SegmentIndexCreationDriver driver = new SegmentIndexCreationDriver(config, factory);
   driver.build();
 }
 ```

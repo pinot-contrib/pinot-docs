@@ -602,7 +602,6 @@ Note the field to ingest is `recordArray||name` not `data_for_unnesting||name`&#
     "skipSegmentPreprocess": false,
     "optimizeDictionaryType": false,
     "enableDynamicStarTreeCreation": false,
-    "columnMajorSegmentBuilderEnabled": true,
     "createInvertedIndexDuringSegmentGeneration": true,
     "optimizeDictionaryForMetrics": false,
     "noDictionarySizeRatioThreshold": 0,
