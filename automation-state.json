@@ -14,6 +14,41 @@
     "note": "Documented metadata sidecar removal on segment refresh and the archive fallback for later batch pushes."
   },
   "processed_prs": {
+    "20527": {
+      "decision": "not_relevant",
+      "merged_at": "2026-12-11T13:00:52Z",
+      "upstream_merge_sha": "019c15757bbbc5fb6be775b0772ba7e9511f7325",
+      "upstream_url": "https://github.com/apache/pinot/pull/20527",
+      "note": "Develocity build extension patch update only; no Pinot settings or usage changed."
+    },
+    "20530": {
+      "decision": "not_relevant",
+      "merged_at": "2026-12-11T13:01:02Z",
+      "upstream_merge_sha": "35afa8f2a4a2191b3aa107d26c3222eec93d49a5",
+      "upstream_url": "https://github.com/apache/pinot/pull/20530",
+      "note": "AWS SDK BOM patch update only; no Pinot settings or usage changed."
+    },
+    "20532": {
+      "decision": "not_relevant",
+      "merged_at": "2026-12-11T13:01:13Z",
+      "upstream_merge_sha": "91a9985c73206873597d8d41e3d5c36150f67368",
+      "upstream_url": "https://github.com/apache/pinot/pull/20532",
+      "note": "RoaringBitmap patch update only; no Pinot settings or usage changed."
+    },
+    "20533": {
+      "decision": "not_relevant",
+      "merged_at": "2026-12-11T13:01:23Z",
+      "upstream_merge_sha": "ff09283c3df9025b6a4dbc789dd54587499b7f96",
+      "upstream_url": "https://github.com/apache/pinot/pull/20533",
+      "note": "Maven Wrapper distribution patch update only; the documented build steps and requirements are unchanged."
+    },
+    "20534": {
+      "decision": "not_relevant",
+      "merged_at": "2026-12-11T13:01:33Z",
+      "upstream_merge_sha": "75a9a5d9670529519d5a72eb1c613d1511eafdc6",
+      "upstream_url": "https://github.com/apache/pinot/pull/20534",
+      "note": "Managed HttpClient patch update only; no Pinot settings or usage changed."
+    },
     "20284": {
       "decision": "docs_created",
       "merged_at": "2026-12-11T07:19:59Z",
@@ -3403,24 +3438,24 @@
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
   "last_run_result": "partial",
-  "last_run_id": "codex-hourly-20261211T124509Z",
+  "last_run_id": "codex-hourly-20261211T134611Z",
   "lock": {
-    "holder": "codex-hourly-20261211T134611Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-11T13:46:44Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-11T14:01:44Z",
-    "prev_holder": "codex-hourly-20261211T124509Z"
+    "released_at": "2026-12-11T13:47:44Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261211T134611Z"
   },
-  "last_run_summary": "No new upstream merges. Docs PR #1244 remains pending.",
+  "last_run_summary": "Skipped five dependency and build-tool patch updates. Docs PR #1244 remains pending.",
   "run_history_note": "",
   "lease": {
-    "holder": "codex-hourly-20261211T134611Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-11T13:46:44Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-11T14:01:44Z",
-    "prev_holder": "codex-hourly-20261211T124509Z"
+    "released_at": "2026-12-11T13:47:44Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261211T134611Z"
   },
   "recent_runs": [
     {
@@ -8161,9 +8196,29 @@
       ],
       "checkpoint": "2026-12-07T22:19:47Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261211T134611Z",
+      "started_utc": "2026-12-11T13:46:11.082Z",
+      "finished_utc": "2026-12-11T13:47:44Z",
+      "result": "partial",
+      "new_prs": [
+        20527,
+        20530,
+        20532,
+        20533,
+        20534
+      ],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "not_sent_no_new_docs_prs"
     }
   ],
-  "last_run_note": "Reconciled 59 upstream merges; checkpoint 2026-12-07T22:19:47Z. Slack: not sent.",
+  "last_run_note": "Reconciled 64 upstream merges; checkpoint 2026-12-07T22:19:47Z. Slack: not sent.",
   "run_log": [
     {
       "run_id": "run-20261107T100112Z-opus48-875",
@@ -13090,6 +13145,26 @@
       "finished_utc": "2026-12-11T12:46:35Z",
       "result": "partial",
       "new_prs": [],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261211T134611Z",
+      "started_utc": "2026-12-11T13:46:11.082Z",
+      "finished_utc": "2026-12-11T13:47:44Z",
+      "result": "partial",
+      "new_prs": [
+        20527,
+        20530,
+        20532,
+        20533,
+        20534
+      ],
       "docs_prs_created": [],
       "docs_prs_merged": [],
       "pending_docs_prs": [
@@ -18067,14 +18142,40 @@
       ],
       "checkpoint": "2026-12-07T22:19:47Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261211T134611Z",
+      "started_utc": "2026-12-11T13:46:11.082Z",
+      "finished_utc": "2026-12-11T13:47:44Z",
+      "result": "partial",
+      "new_prs": [
+        20527,
+        20530,
+        20532,
+        20533,
+        20534
+      ],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "not_sent_no_new_docs_prs"
     }
   ],
   "last_run": {
-    "run_id": "codex-hourly-20261211T124509Z",
-    "started_utc": "2026-12-11T12:45:09.729Z",
-    "finished_utc": "2026-12-11T12:46:35Z",
+    "run_id": "codex-hourly-20261211T134611Z",
+    "started_utc": "2026-12-11T13:46:11.082Z",
+    "finished_utc": "2026-12-11T13:47:44Z",
     "result": "partial",
-    "new_prs": [],
+    "new_prs": [
+      20527,
+      20530,
+      20532,
+      20533,
+      20534
+    ],
     "docs_prs_created": [],
     "docs_prs_merged": [],
     "pending_docs_prs": [
