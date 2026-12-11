@@ -31,7 +31,7 @@ pinot-admin.sh AddTable \\
 
 The PinotFS uploader can store a best-effort metadata sidecar containing `metadata.properties` and `creation.meta` next to a committed realtime segment. Pinot can use this sidecar to read metadata without downloading the full segment.
 
-To keep existing sidecars when segments are deleted, set `controller.deleted.segments.preserveMetadata` to `true` (default `false`). With positive deleted-segment retention, the controller moves the sidecars to `Deleted_Segments_Metadata/<raw-table-name>/` under its data directory. Retention cleanup expires them with the corresponding archived segments. With zero retention, Pinot deletes the sidecar rather than archiving it.
+To keep existing sidecars when segments are deleted, set `controller.deleted.segments.preserveMetadata` to `true` (default `false`). With positive deleted-segment retention, the controller normally moves the sidecars to `Deleted_Segments_Metadata/<raw-table-name>/` under its data directory. [Retention cleanup](../../basics/concepts/segment-retention.md) expires them with the corresponding archived segments. Pinot deletes the sidecar instead when retention is zero or when the controller cannot verify that the metadata archive directory is clear of live tables.
 
 ## Controller upload endpoints
 
