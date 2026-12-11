@@ -699,3 +699,4 @@
 - 2026-12-11T04:45:33.187Z — No new upstream merges. Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: not sent.
 - 2026-12-11T05:44:03.963Z — Merged docs PR #1269 and linked it upstream. Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: delivered.
 - 2026-12-11T06:46:04.885Z — No new upstream merges. Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: not sent.
+- 2026-12-11T07:43:05.292Z — Merged docs PR #1270 and linked it upstream. Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: delivered.

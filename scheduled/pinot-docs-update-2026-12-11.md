@@ -59,3 +59,12 @@ No new upstream merges. The paginated GitHub inventory matched all 58 first-pare
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
+
+## 07:43 UTC — hourly check
+
+The paginated GitHub inventory matched all 59 first-parent merges after `2026-12-07T22:19:47Z`.
+
+- [Pinot #20284](https://github.com/apache/pinot/pull/20284) → [Docs #1270](https://github.com/pinot-contrib/pinot-docs/pull/1270): created and squash-merged. The local validator, both hosted docs jobs, and both GitBook checks passed on the exact PR head. [Upstream comment](https://github.com/apache/pinot/pull/20284#issuecomment-7613732580) posted and verified.
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: delivered for the new docs PR.
