@@ -28,4 +28,6 @@ If the retention period isn't specified, segments aren't purged from tables.
 
 The retention manager initially moves these segments into a _Deleted Segments_ area, from where they will eventually be permanently removed. The duration that deleted segments are kept is controlled by the `controller.deleted.segments.retentionInDays` configuration (default: 7 days).
 
+The controller skips cleanup of an archive directory if it belongs to a live table or if the controller cannot verify ownership. Archived files under that directory can remain past their retention period. If cleanup is skipped repeatedly, check the controller logs and resolve the naming or metadata access issue before relying on the retention window.
+
 When deleting a table via the API, you can override this behavior by passing a `retention` query parameter. For example, `DELETE /tables/{tableName}?retention=0d` deletes all segments immediately without moving them to the deleted-segments area. See the [Controller API Examples](../../reference/api-reference/controller-api.md#delete-tablestablename) for more details.
