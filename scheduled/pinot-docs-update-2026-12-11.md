@@ -153,3 +153,12 @@ No new upstream merges. The paginated GitHub inventory matched all 64 first-pare
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
+
+## 18:47 UTC — hourly check
+
+The paginated GitHub inventory matched all 65 first-parent merges after `2026-12-07T22:19:47Z`.
+
+- [Pinot #20489](https://github.com/apache/pinot/pull/20489) → [Docs #1266](https://github.com/pinot-contrib/pinot-docs/pull/1266): verified the existing merge for the segment creation driver and column-major realtime builds. The docs and GitBook checks passed on the recorded PR head; local validation passed for the five changed pages. [Upstream comment](https://github.com/apache/pinot/pull/20489#issuecomment-7631157110) posted and verified.
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
