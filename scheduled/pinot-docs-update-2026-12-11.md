@@ -178,3 +178,12 @@ No new upstream merges. The paginated GitHub inventory matched all 65 first-pare
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
+
+## 21:51 UTC — hourly check
+
+The paginated GitHub inventory matched all 66 first-parent merges after `2026-12-07T22:19:47Z`.
+
+- [Pinot #20531](https://github.com/apache/pinot/pull/20531): skipped. Updates the Maven Core patch dependency for the dependency verifier and excludes transitive Commons Logging. Documented build requirements and usage are unchanged.
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
