@@ -1,0 +1,11 @@
+# Pinot docs update — 2026-12-12
+
+## 00:48 UTC — hourly check
+
+The paginated GitHub inventory matched all 68 first-parent merges after `2026-12-07T22:19:47Z`.
+
+- [Pinot #20366](https://github.com/apache/pinot/pull/20366) → [Docs #1272](https://github.com/pinot-contrib/pinot-docs/pull/1272): created and squash-merged. The strict local validator, both hosted docs jobs, and both GitBook checks passed on the exact PR head. [Upstream comment](https://github.com/apache/pinot/pull/20366#issuecomment-7640542972) posted and verified.
+- [Pinot #20538](https://github.com/apache/pinot/pull/20538): skipped. Preserves the underlying stream metadata error for diagnostics. No stream configuration, supported connector, or ingestion procedure changed.
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: delivered for the new docs PR.

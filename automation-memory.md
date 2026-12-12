@@ -716,3 +716,4 @@
 - 2026-12-11T21:51:52.754Z — Skipped a Maven Core build dependency update. Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: not sent.
 - 2026-12-11T22:54:52.791Z — No new upstream merges. Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: not sent.
 - 2026-12-11T23:51:23.338Z — No new upstream merges. Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: not sent.
+- 2026-12-12T00:48:24.465Z — Merged docs PR #1272 and linked it upstream; skipped one diagnostics-only change. Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: delivered.
