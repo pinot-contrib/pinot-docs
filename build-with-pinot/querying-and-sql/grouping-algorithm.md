@@ -18,8 +18,7 @@ If the number of groups of a segment reaches this value, the extra groups will b
 
 After the inner segment groups have been computed, the Pinot query engine optionally trims tail groups. Tail groups are ones that have a lower rank based on the `ORDER BY` clause used in the query.
 
-When segment group trim is enabled, the query engine will trim the tail groups and keep only `max(minSegmentGroupTrimSize, 5 * LIMIT)` , \
-where LIMIT  is the maximum  number of records returned by query - usually set via `LIMIT` clause). Pinot keeps at least `5 * LIMIT` groups when trimming tail groups to ensure the accuracy of results. Trimming is performed only when ordering and limit is specified.
+If a query orders by all and only its group keys and has no `HAVING`, the segment can keep just `LIMIT` groups. For other ordered queries, optional segment trimming keeps `max(minSegmentGroupTrimSize, 5 * LIMIT)` candidates when enabled.
 
 This value can be overridden on a query by query basis by passing the following option:
 
@@ -31,13 +30,13 @@ OPTION(minSegmentGroupTrimSize=value)
 
 ## Cross segments
 
-Once grouping has been done within a segment, Pinot will merge segment results and trim tail groups and keep `max(minServerGroupTrimSize, 5 * LIMIT)` groups if it gets more groups.
+Pinot merges segment results on each server. When trimming is enabled, a query ordered by all and only its group keys without `HAVING` can keep just `LIMIT` groups. For other ordered queries, the candidate size is based on `max(minServerGroupTrimSize, 5 * LIMIT)`.
 
 `minServerGroupTrimSize` is set to 5,000 by default and can be adjusted by configuring the `pinot.server.query.executor.min.server.group.trim.size` property. Cross segments trim can be disabled by setting the property to `-1`.
 
 When cross segments trim is enabled, the server will trim the tail groups before sending the results back to the broker. To reduce memory usage while merging per-segment results, It will also trim the tail groups when the number of groups reaches the `trimThreshold`.
 
-`trimThreshold` is the upper bound of groups allowed in a server for each query to protect servers from running out of memory. To avoid too frequent trimming, the actual trim size is bounded to `trimThreshold / 2`. Combining this with the above equation, the actual trim size for a query is calculated as `min(max(minServerGroupTrimSize, 5 * LIMIT), trimThreshold / 2)`.
+`trimThreshold` controls when a server trims its merge table. For a nonzero `LIMIT` with group-key-only ordering and no `HAVING`, the generic combine trims at `2 * LIMIT` unless trimming is disabled. For other queries, the threshold and candidate size are based on the configured trim settings.
 
 This configuration is set to 1,000,000 by default and can be adjusted by configuring the `pinot.server.query.executor.groupby.trim.threshold` property.
 
@@ -53,8 +52,7 @@ OPTION(groupTrimThreshold=value)
 
 ## At Broker
 
-When broker performs the final merge of the groups returned by various servers, there is another level of trimming that takes place. The tail groups are trimmed and \
-&#x20;`max(minBrokerGroupTrimSize, 5 * LIMIT)` groups are retained.&#x20;
+During final reduction, the broker uses the same `LIMIT` candidate size and `2 * LIMIT` threshold for eligible queries when trimming is enabled and `LIMIT` is nonzero. For other ordered queries it uses a candidate size based on `max(minBrokerGroupTrimSize, 5 * LIMIT)`.
 
 Default value of `minBrokerGroupTrimSize` is set to 5000. This can be adjusted by configuring  `pinot.broker.min.group.trim.size` property.
 
@@ -62,11 +60,7 @@ Default value of `minBrokerGroupTrimSize` is set to 5000. This can be adjusted b
 
 Pinot sets a default `LIMIT` of 10 if one isn't defined and this applies to SSE `GROUP BY` queries as well. Therefore, if no limit is specified on SSE, Pinot will return 10 groups. MSE does not apply that same implicit 10-row result limit; still set `LIMIT` explicitly when you care about result size. See also [Querying Pinot](querying-pinot.md#group-by-quirks-default-limit-trimming-order-by).
 
-Pinot will trim tail groups based on the `ORDER BY` clause to reduce the memory footprint and improve the query performance. It keeps at least `5 * LIMIT` groups so that the results give good enough approximation in most cases. The configurable min trim size can be used to increase the groups kept to improve the accuracy but has a larger extra memory footprint.
-
-**Without `ORDER BY`**, SSE group-by does not define a ranking. By default, result tables stop admitting unseen group keys after they reach the requested result size, so processing order can affect which keys survive. Do not treat `GROUP BY ... LIMIT N` as a top-N query.
-
-Set `accurateGroupByWithoutOrderBy=true` when you need a deterministic subset: Pinot retains the lexicographically smallest group keys during server and broker reduction. This does not rank groups by an aggregate, and it cannot recover keys dropped by `numGroupsLimit`; use `ORDER BY` for top-N results. See [Query options](query-execution-controls/query-options.md).
+The SSE broker can add ordering on all group keys even when the query does not specify it. When the executed query orders by all and only those keys and has no `HAVING`, each stage can keep its own top `LIMIT` groups without losing contributions to the groups returned by the broker. This does not recover keys already dropped by `numGroupsLimit`. Other ordered queries can still have approximate results due to distributed trimming. If a query remains unordered, processing order can affect which keys survive. See [GROUP BY with ORDER BY vs without ORDER BY](querying-pinot.md#group-by-with-order-by-vs-without-order-by).
 
 ## HAVING behavior
 

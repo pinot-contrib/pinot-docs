@@ -17,6 +17,12 @@ recommended component upgrade order, see
 
 ## Upcoming Release
 
+### Single-stage GROUP BY can add group-key ordering
+
+The default `AUTO` mode can change the groups returned by a small-limit `GROUP BY` without `ORDER BY` and the groups selected when an explicit order has ties. Check saved queries that depend on which groups appear or in what order. Add an explicit ordering for application-defined results, or disable the rewrite with `SET orderByGroupKeysRewriteMode='OFF'` for a query or `pinot.broker.query.order.by.group.keys.rewrite.mode=OFF` for a broker. See [GROUP BY ordering](../build-with-pinot/querying-and-sql/querying-pinot.md#group-by-with-order-by-vs-without-order-by).
+
+*Source: [PR #20366](https://github.com/apache/pinot/pull/20366)*
+
 ### Realtime segments are always built column-major
 
 The `columnMajorSegmentBuilderEnabled` table property is removed from both `tableIndexConfig` and `ingestionConfig.streamIngestionConfig`. A consuming segment is now always converted to an immutable segment column by column, which was already the default. A table that set the property to `false` to keep the row-major builder now uses the column-major builder. Table configs that still carry the property keep loading: Pinot ignores it, and the controller lists it under the unrecognized properties in its response when such a config is added or updated. You can remove it from your table configs at any time.

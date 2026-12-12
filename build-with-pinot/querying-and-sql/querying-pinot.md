@@ -71,7 +71,7 @@ The **multi-stage engine (MSE)** does not apply this broker default. Still set a
 
 ### Tail trimming on GROUP BY
 
-For SSE group-by with `ORDER BY`, Pinot may **trim tail groups** while aggregating so servers stay within memory limits. Where trimming is enabled, the candidate size is based on `max(minTrimSize, 5 * LIMIT)`; segment trimming is disabled by default, while server and broker reduction have their own defaults. Pinot ranks candidates using the query's `ORDER BY`. See [Grouping algorithm](grouping-algorithm.md) for the stage-specific settings.
+For SSE group-by with `ORDER BY`, Pinot may **trim tail groups** while aggregating to limit memory use. If the query orders by all and only its group keys and has no `HAVING`, an enabled trim can keep just `LIMIT` groups. Other query shapes use larger candidate sets. See [Grouping algorithm](grouping-algorithm.md) for the stage-specific settings.
 
 Implications:
 
@@ -84,7 +84,7 @@ Implications:
 | Pattern | Execution behavior |
 | --- | --- |
 | `GROUP BY ... ORDER BY ... LIMIT N` | Each trim stage ranks candidate groups by the `ORDER BY` expressions and drops lower-ranked candidates. This is the intended top-N shape, although distributed trimming can still make results approximate when candidate sets are too small. |
-| `GROUP BY ... LIMIT N` (**no** `ORDER BY`) | There is no ranking. By default, SSE result tables stop admitting unseen group keys after reaching their result size, so processing order can affect which N keys survive. |
+| `GROUP BY ... LIMIT N` (**no** `ORDER BY`) | The SSE broker can add ascending group-key ordering, as described below. If it leaves the query unordered, processing order can affect which keys survive. Neither case ranks groups by an aggregate. |
 
 ```sql
 -- Ordered top-N cities by count (trim keeps high counts when ORDER BY matches the ranking)
@@ -94,14 +94,16 @@ GROUP BY city
 ORDER BY cnt DESC
 LIMIT 20;
 
--- Unordered: at most 20 groups, but not a defined "top" set
+-- Eligible SSE query: up to 20 groups by ascending city, not by count
 SELECT city, COUNT(*) AS cnt
 FROM stores
 GROUP BY city
 LIMIT 20;
 ```
 
-Do **not** assume a stable or ranked group set without `ORDER BY`. For a deterministic subset, set `accurateGroupByWithoutOrderBy=true`; SSE then keeps the lexicographically smallest group keys during server and broker reduction. This does not rank by an aggregate and cannot recover keys dropped by `numGroupsLimit`. See [Query options](query-execution-controls/query-options.md).
+By default (`AUTO`), the SSE broker adds ordering when there is no `HAVING`, the `LIMIT` is below `sortAggregateLimitThreshold` (10,000 by default), and the query either has no `ORDER BY` or orders only by grouping expressions. It appends missing keys in `GROUP BY` order, ascending, and preserves existing sort terms and null ordering. For example, `GROUP BY a, b ORDER BY a DESC` becomes `ORDER BY a DESC, b ASC` when eligible.
+
+`orderByGroupKeysRewriteMode` overrides the broker default: `ON` also adds missing keys to ordinary grouped queries that `AUTO` leaves alone, but does not make their trimming exact; `OFF` disables the rewrite. `GROUPING SETS`, `ROLLUP`, `CUBE`, and multi-stage queries are never rewritten by this option. When SSE leaves a query with no `ORDER BY` or `HAVING`, `accurateGroupByWithoutOrderBy=true` can still keep a deterministic subset during reduction. Neither option recovers groups dropped by `numGroupsLimit`. Use an explicit `ORDER BY` when your application requires a particular ranking. See [Query options](query-execution-controls/query-options.md).
 
 ### HAVING and post-aggregation
 
@@ -225,7 +227,7 @@ LIMIT 50
 ```
 
 {% hint style="info" %}
-On the single-stage engine, omitting `LIMIT` defaults to **10 groups**. Without `ORDER BY`, which group keys survive a small result size can depend on processing order. See [Group-by quirks](#group-by-quirks-default-limit-trimming-order-by).
+On the single-stage engine, omitting `LIMIT` defaults to **10 groups**. The broker can add group-key ordering when there is no explicit `ORDER BY`. See [Group-by quirks](#group-by-quirks-default-limit-trimming-order-by).
 {% endhint %}
 
 ### Ordering on Aggregation
