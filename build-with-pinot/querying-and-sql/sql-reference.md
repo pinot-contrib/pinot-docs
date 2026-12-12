@@ -442,7 +442,7 @@ GROUP BY city
 ORDER BY total DESC
 ```
 
-Without `ORDER BY`, Pinot does not guarantee row or group order. For SSE `GROUP BY` without `ORDER BY`, result tables can also stop admitting unseen group keys after reaching a small `LIMIT`, so processing order can affect which keys survive. See [Querying Pinot](querying-pinot.md#group-by-quirks-default-limit-trimming-order-by).
+Use an explicit `ORDER BY` when the result order matters. The single-stage broker can add group-key ordering to eligible `GROUP BY` queries that do not specify it. If the query remains unordered, processing order can affect which groups survive a small `LIMIT`. See [GROUP BY with ORDER BY vs without ORDER BY](querying-pinot.md#group-by-with-order-by-vs-without-order-by).
 
 ### Ordering Direction
 
