@@ -3496,21 +3496,21 @@
   "last_run_result": "partial",
   "last_run_id": "codex-hourly-20261213T140629Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-13T14:06:32Z",
-    "released_at": "2026-12-13T14:06:40Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261213T150559Z",
+    "status": "held",
+    "acquired_at": "2026-12-13T15:06:04Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-13T15:21:04Z",
     "prev_holder": "codex-hourly-20261213T140629Z"
   },
   "last_run_summary": "No new upstream merges. Docs PR #1244 remains pending.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-13T14:06:32Z",
-    "released_at": "2026-12-13T14:06:40Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261213T150559Z",
+    "status": "held",
+    "acquired_at": "2026-12-13T15:06:04Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-13T15:21:04Z",
     "prev_holder": "codex-hourly-20261213T140629Z"
   },
   "recent_runs": [
