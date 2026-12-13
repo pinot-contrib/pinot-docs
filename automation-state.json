@@ -3494,24 +3494,24 @@
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
   "last_run_result": "partial",
-  "last_run_id": "codex-hourly-20261213T211356Z",
+  "last_run_id": "codex-hourly-20261213T221126Z",
   "lock": {
-    "holder": "codex-hourly-20261213T221126Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-13T22:11:51Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-13T22:26:51Z",
-    "prev_holder": "codex-hourly-20261213T211356Z"
+    "released_at": "2026-12-13T22:12:47Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261213T221126Z"
   },
   "last_run_summary": "No new upstream merges. Docs PR #1244 remains pending.",
   "run_history_note": "",
   "lease": {
-    "holder": "codex-hourly-20261213T221126Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-13T22:11:51Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-13T22:26:51Z",
-    "prev_holder": "codex-hourly-20261213T211356Z"
+    "released_at": "2026-12-13T22:12:47Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261213T221126Z"
   },
   "recent_runs": [
     {
@@ -9048,6 +9048,20 @@
       "run_id": "codex-hourly-20261213T211356Z",
       "started_utc": "2026-12-13T21:13:56.178Z",
       "finished_utc": "2026-12-13T21:15:26Z",
+      "result": "partial",
+      "new_prs": [],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261213T221126Z",
+      "started_utc": "2026-12-13T22:11:26.863Z",
+      "finished_utc": "2026-12-13T22:12:47Z",
       "result": "partial",
       "new_prs": [],
       "docs_prs_created": [],
@@ -14789,6 +14803,20 @@
       "run_id": "codex-hourly-20261213T211356Z",
       "started_utc": "2026-12-13T21:13:56.178Z",
       "finished_utc": "2026-12-13T21:15:26Z",
+      "result": "partial",
+      "new_prs": [],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261213T221126Z",
+      "started_utc": "2026-12-13T22:11:26.863Z",
+      "finished_utc": "2026-12-13T22:12:47Z",
       "result": "partial",
       "new_prs": [],
       "docs_prs_created": [],
@@ -20573,12 +20601,26 @@
       ],
       "checkpoint": "2026-12-07T22:19:47Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261213T221126Z",
+      "started_utc": "2026-12-13T22:11:26.863Z",
+      "finished_utc": "2026-12-13T22:12:47Z",
+      "result": "partial",
+      "new_prs": [],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "not_sent_no_new_docs_prs"
     }
   ],
   "last_run": {
-    "run_id": "codex-hourly-20261213T211356Z",
-    "started_utc": "2026-12-13T21:13:56.178Z",
-    "finished_utc": "2026-12-13T21:15:26Z",
+    "run_id": "codex-hourly-20261213T221126Z",
+    "started_utc": "2026-12-13T22:11:26.863Z",
+    "finished_utc": "2026-12-13T22:12:47Z",
     "result": "partial",
     "new_prs": [],
     "docs_prs_created": [],
