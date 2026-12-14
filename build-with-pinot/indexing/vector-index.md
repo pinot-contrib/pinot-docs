@@ -158,8 +158,8 @@ Disk-backed IVF for large indexes. Supports all quantizer types and full filter-
 Set `storeInSegmentFile` in the vector index `properties` map to store vector index payloads in the segment's combined index file (`columns.psf`) on V3 segments instead of leaving backend-specific files beside it. The default is `false`. Pinot supports this for `HNSW`, `IVF_FLAT`, `IVF_PQ`, and `IVF_ON_DISK`.
 
 - When the flag changes from `false` to `true`, Pinot absorbs the existing vector index into `columns.psf` on the next segment load.
-- When the flag changes from `true` to `false`, Pinot extracts the vector index back to the legacy on-disk layout on the next segment load.
-- When `storeInSegmentFile` is `true`, Pinot can load the vector index directly from `columns.psf` even when the segment directory is non-local or remote-backed, such as tiered storage on S3, so no local legacy sidecar files are required.
+- When the flag changes from `true` to `false`, Pinot extracts the vector index back to the legacy on-disk layout on the next segment load if the segment has a local index directory.
+- A segment without a local index directory, such as one on a remote storage tier, keeps existing packed vector indexes during a same-tier reload. Pinot can read those indexes directly from `columns.psf` even with `storeInSegmentFile=false`. To pack new indexes on the target tier, set `storeInSegmentFile=true` after all replicas on that tier can read packed indexes.
 - The query surface does not change. This flag only changes how Pinot stores the segment index bytes.
 
 For HNSW-style configs, add the property under `indexes.vector.properties`. For IVF-style configs, add it to the vector index `properties` map.
