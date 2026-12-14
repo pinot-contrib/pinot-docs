@@ -31,3 +31,14 @@ No new upstream merges. The paginated GitHub inventory matched all 70 first-pare
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
+
+## 04:07 UTC — hourly check
+
+Matched all 73 first-parent merges after `2026-12-07T22:19:47Z` against the paginated GitHub inventory. Three merges were new to the ledger.
+
+- [Apache Pinot #20499](https://github.com/apache/pinot/pull/20499) → [Docs #1273](https://github.com/pinot-contrib/pinot-docs/pull/1273) (squash-merged). Clarified when constant null checks still allow star-tree use. Local docs validation and the hosted docs and GitBook checks passed on the PR head. [Upstream comment](https://github.com/apache/pinot/pull/20499#issuecomment-7687280690).
+- Skipped [Apache Pinot #20498](https://github.com/apache/pinot/pull/20498): Internal filter planning optimization for absent or empty null bitmaps; does not change SQL results, supported predicates, or configuration.
+- Skipped [Apache Pinot #20490](https://github.com/apache/pinot/pull/20490): Adds an optional EXPLAIN hook for JSON sub-indexes. No bundled reader implements it, so Apache Pinot's built-in JSON index output is unchanged.
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) is still blocked by the duplicate-revision GitBook failures.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: delivered.
