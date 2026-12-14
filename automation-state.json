@@ -14,6 +14,34 @@
     "note": "Documented when per-segment null checks permit star-tree use, including columns outside the star-tree dimensions."
   },
   "processed_prs": {
+    "20555": {
+      "decision": "not_relevant",
+      "merged_at": "2026-12-14T13:02:24Z",
+      "upstream_merge_sha": "679d0acbf10b50dd98d274baa2699986e5744996",
+      "upstream_url": "https://github.com/apache/pinot/pull/20555",
+      "note": "MongoDB BSON dependency version bump only. No Pinot documentation change identified."
+    },
+    "20556": {
+      "decision": "not_relevant",
+      "merged_at": "2026-12-14T13:03:15Z",
+      "upstream_merge_sha": "baf06845bb89bd94162e56c60f2f4e00f924d366",
+      "upstream_url": "https://github.com/apache/pinot/pull/20556",
+      "note": "Protocol Buffers BOM dependency version bump only. No Pinot documentation change identified."
+    },
+    "20557": {
+      "decision": "not_relevant",
+      "merged_at": "2026-12-14T13:03:47Z",
+      "upstream_merge_sha": "91c7373726c61a6f64fe0e49490c2b51725d5a36",
+      "upstream_url": "https://github.com/apache/pinot/pull/20557",
+      "note": "Nimbus JOSE + JWT dependency version bump only. No Pinot documentation change identified."
+    },
+    "20558": {
+      "decision": "not_relevant",
+      "merged_at": "2026-12-14T13:32:24Z",
+      "upstream_merge_sha": "7c740fe07a45ee87f3ff9c13a3706d7d71003259",
+      "upstream_url": "https://github.com/apache/pinot/pull/20558",
+      "note": "AWS SDK BOM dependency version bump only. No Pinot documentation change identified."
+    },
     "20500": {
       "decision": "not_relevant",
       "merged_at": "2026-12-14T05:17:52Z",
@@ -3530,24 +3558,24 @@
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
   "last_run_result": "partial",
-  "last_run_id": "codex-hourly-20261214T125743Z",
+  "last_run_id": "codex-hourly-20261214T135411Z",
   "lock": {
-    "holder": "codex-hourly-20261214T135411Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-14T13:54:23Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-14T14:09:23Z",
-    "prev_holder": "codex-hourly-20261214T125743Z"
+    "released_at": "2026-12-14T13:54:56Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261214T135411Z"
   },
-  "last_run_summary": "No new upstream merges. Docs PR #1244 remains pending.",
+  "last_run_summary": "Skipped four dependency-version bumps. Docs PR #1244 remains pending.",
   "run_history_note": "",
   "lease": {
-    "holder": "codex-hourly-20261214T135411Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-14T13:54:23Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-14T14:09:23Z",
-    "prev_holder": "codex-hourly-20261214T125743Z"
+    "released_at": "2026-12-14T13:54:56Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261214T135411Z"
   },
   "recent_runs": [
     {
@@ -9327,9 +9355,28 @@
       ],
       "checkpoint": "2026-12-07T22:19:47Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261214T135411Z",
+      "started_utc": "2026-12-14T13:54:11.792Z",
+      "finished_utc": "2026-12-14T13:54:56Z",
+      "result": "partial",
+      "new_prs": [
+        20558,
+        20557,
+        20556,
+        20555
+      ],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "not_sent_no_new_docs_prs"
     }
   ],
-  "last_run_note": "Reconciled 74 upstream merges; checkpoint 2026-12-07T22:19:47Z. Slack: not sent.",
+  "last_run_note": "Reconciled 78 upstream merges; checkpoint 2026-12-07T22:19:47Z. Slack: not sent.",
   "run_log": [
     {
       "run_id": "run-20261107T100112Z-opus48-875",
@@ -15295,6 +15342,25 @@
       "finished_utc": "2026-12-14T12:58:05Z",
       "result": "partial",
       "new_prs": [],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261214T135411Z",
+      "started_utc": "2026-12-14T13:54:11.792Z",
+      "finished_utc": "2026-12-14T13:54:56Z",
+      "result": "partial",
+      "new_prs": [
+        20558,
+        20557,
+        20556,
+        20555
+      ],
       "docs_prs_created": [],
       "docs_prs_merged": [],
       "pending_docs_prs": [
@@ -21311,14 +21377,38 @@
       ],
       "checkpoint": "2026-12-07T22:19:47Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261214T135411Z",
+      "started_utc": "2026-12-14T13:54:11.792Z",
+      "finished_utc": "2026-12-14T13:54:56Z",
+      "result": "partial",
+      "new_prs": [
+        20558,
+        20557,
+        20556,
+        20555
+      ],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "not_sent_no_new_docs_prs"
     }
   ],
   "last_run": {
-    "run_id": "codex-hourly-20261214T125743Z",
-    "started_utc": "2026-12-14T12:57:43.455Z",
-    "finished_utc": "2026-12-14T12:58:05Z",
+    "run_id": "codex-hourly-20261214T135411Z",
+    "started_utc": "2026-12-14T13:54:11.792Z",
+    "finished_utc": "2026-12-14T13:54:56Z",
     "result": "partial",
-    "new_prs": [],
+    "new_prs": [
+      20558,
+      20557,
+      20556,
+      20555
+    ],
     "docs_prs_created": [],
     "docs_prs_merged": [],
     "pending_docs_prs": [
