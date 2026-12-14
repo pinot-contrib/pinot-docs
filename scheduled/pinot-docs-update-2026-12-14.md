@@ -42,3 +42,11 @@ Matched all 73 first-parent merges after `2026-12-07T22:19:47Z` against the pagi
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) is still blocked by the duplicate-revision GitBook failures.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: delivered.
+
+## 05:06 UTC — hourly check
+
+No new upstream merges. The paginated GitHub inventory matched all 73 first-parent merges after `2026-12-07T22:19:47Z`, with an existing ledger entry for each.
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
