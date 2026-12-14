@@ -3560,21 +3560,21 @@
   "last_run_result": "partial",
   "last_run_id": "codex-hourly-20261214T135411Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-14T13:54:23Z",
-    "released_at": "2026-12-14T13:54:56Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261214T145342Z",
+    "status": "held",
+    "acquired_at": "2026-12-14T14:53:48Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-14T15:08:48Z",
     "prev_holder": "codex-hourly-20261214T135411Z"
   },
   "last_run_summary": "Skipped four dependency-version bumps. Docs PR #1244 remains pending.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-14T13:54:23Z",
-    "released_at": "2026-12-14T13:54:56Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261214T145342Z",
+    "status": "held",
+    "acquired_at": "2026-12-14T14:53:48Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-14T15:08:48Z",
     "prev_holder": "codex-hourly-20261214T135411Z"
   },
   "recent_runs": [
