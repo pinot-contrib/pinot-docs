@@ -182,3 +182,13 @@ No new upstream merges. The paginated GitHub inventory matched all 78 first-pare
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
+
+## 22:11 UTC — hourly check
+
+Matched all 79 first-parent merges after `2026-12-07T22:19:47Z` against the paginated inventory. One merge was new to the ledger.
+
+- [Apache Pinot #20509](https://github.com/apache/pinot/pull/20509) → [Docs #1274](https://github.com/pinot-contrib/pinot-docs/pull/1274) (squash-merged and [linked upstream](https://github.com/apache/pinot/pull/20509#issuecomment-7715663149)). Clarified when same-tier reloads preserve existing packed vector indexes and when new packed writes require opt-in.
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: delivered.

@@ -6,14 +6,29 @@
   "bootstrapped_from_migrated_checkpoint": true,
   "bootstrap_run_utc": "2026-10-27T00:20:00Z",
   "most_recent_completed_pair": {
-    "upstream_pr": 20499,
-    "upstream_url": "https://github.com/apache/pinot/pull/20499",
-    "docs_pr": 1273,
-    "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1273",
+    "upstream_pr": 20509,
+    "upstream_url": "https://github.com/apache/pinot/pull/20509",
+    "docs_pr": 1274,
+    "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1274",
     "decision": "docs_created",
-    "note": "Documented when per-segment null checks permit star-tree use, including columns outside the star-tree dimensions."
+    "note": "Clarified when same-tier reloads preserve existing packed vector indexes and when new packed writes require opt-in."
   },
   "processed_prs": {
+    "20509": {
+      "decision": "docs_created",
+      "merged_at": "2026-12-14T21:54:56Z",
+      "upstream_merge_sha": "8af91c5ac2e46b11208b53274bd226cf988e8716",
+      "upstream_url": "https://github.com/apache/pinot/pull/20509",
+      "note": "Clarified when same-tier reloads preserve existing packed vector indexes and when new packed writes require opt-in.",
+      "docs_pr": 1274,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1274",
+      "docs_head_sha": "6a815e001466dc3b759773f98e3f4e25b8f057ed",
+      "creation_run_id": "codex-hourly-20261214T221118Z",
+      "creation_slack_status": "delivered",
+      "docs_merged_at": "2026-12-14T22:13:37Z",
+      "docs_merge_sha": "1488135808977b835b64a4d400547b7835da028c",
+      "upstream_comment": "https://github.com/apache/pinot/pull/20509#issuecomment-7715663149"
+    },
     "20555": {
       "decision": "not_relevant",
       "merged_at": "2026-12-14T13:02:24Z",
@@ -3558,24 +3573,24 @@
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
   "last_run_result": "partial",
-  "last_run_id": "codex-hourly-20261214T210618Z",
+  "last_run_id": "codex-hourly-20261214T221118Z",
   "lock": {
-    "holder": "codex-hourly-20261214T221118Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-14T22:11:28Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-14T22:26:28Z",
-    "prev_holder": "codex-hourly-20261214T210618Z"
+    "released_at": "2026-12-14T22:14:18Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261214T221118Z"
   },
-  "last_run_summary": "No new upstream merges. Docs PR #1244 remains pending.",
+  "last_run_summary": "Merged and linked docs PR #1274 for #20509. Docs PR #1244 remains pending.",
   "run_history_note": "",
   "lease": {
-    "holder": "codex-hourly-20261214T221118Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-14T22:11:28Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-14T22:26:28Z",
-    "prev_holder": "codex-hourly-20261214T210618Z"
+    "released_at": "2026-12-14T22:14:18Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261214T221118Z"
   },
   "recent_runs": [
     {
@@ -9472,9 +9487,29 @@
       ],
       "checkpoint": "2026-12-07T22:19:47Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261214T221118Z",
+      "started_utc": "2026-12-14T22:11:18.150Z",
+      "finished_utc": "2026-12-14T22:14:18Z",
+      "result": "partial",
+      "new_prs": [
+        20509
+      ],
+      "docs_prs_created": [
+        1274
+      ],
+      "docs_prs_merged": [
+        1274
+      ],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "delivered"
     }
   ],
-  "last_run_note": "Reconciled 78 upstream merges; checkpoint 2026-12-07T22:19:47Z. Slack: not sent.",
+  "last_run_note": "Reconciled 79 upstream merges; checkpoint 2026-12-07T22:19:47Z. Slack: delivered.",
   "run_log": [
     {
       "run_id": "run-20261107T100112Z-opus48-875",
@@ -15564,6 +15599,26 @@
       ],
       "checkpoint": "2026-12-07T22:19:47Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261214T221118Z",
+      "started_utc": "2026-12-14T22:11:18.150Z",
+      "finished_utc": "2026-12-14T22:14:18Z",
+      "result": "partial",
+      "new_prs": [
+        20509
+      ],
+      "docs_prs_created": [
+        1274
+      ],
+      "docs_prs_merged": [
+        1274
+      ],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "delivered"
     }
   ],
   "run_history": [
@@ -21690,20 +21745,46 @@
       ],
       "checkpoint": "2026-12-07T22:19:47Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261214T221118Z",
+      "started_utc": "2026-12-14T22:11:18.150Z",
+      "finished_utc": "2026-12-14T22:14:18Z",
+      "result": "partial",
+      "new_prs": [
+        20509
+      ],
+      "docs_prs_created": [
+        1274
+      ],
+      "docs_prs_merged": [
+        1274
+      ],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "delivered"
     }
   ],
   "last_run": {
-    "run_id": "codex-hourly-20261214T210618Z",
-    "started_utc": "2026-12-14T21:06:18.074Z",
-    "finished_utc": "2026-12-14T21:06:41Z",
+    "run_id": "codex-hourly-20261214T221118Z",
+    "started_utc": "2026-12-14T22:11:18.150Z",
+    "finished_utc": "2026-12-14T22:14:18Z",
     "result": "partial",
-    "new_prs": [],
-    "docs_prs_created": [],
-    "docs_prs_merged": [],
+    "new_prs": [
+      20509
+    ],
+    "docs_prs_created": [
+      1274
+    ],
+    "docs_prs_merged": [
+      1274
+    ],
     "pending_docs_prs": [
       1244
     ],
     "checkpoint": "2026-12-07T22:19:47Z",
-    "slack_status": "not_sent_no_new_docs_prs"
+    "slack_status": "delivered"
   }
 }
