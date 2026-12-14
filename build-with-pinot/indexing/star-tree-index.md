@@ -397,11 +397,10 @@ Star-tree predicate filtering works for dimensions backed by either a dictionary
 ### Unsupported Predicates
 
 * **REGEXP\_LIKE**: It is intentionally left unsupported because it requires scanning the entire dictionary.
-* **IS NULL**: Currently `NULL` value info is not stored in star-tree index, and the dimension will be indexed as default value. A workaround is to do `col = <default>` instead.
-* **IS NOT NULL**: Same as `IS NULL`. A workaround is to do `col != <default>`.
 
 ### Limited Support Predicates
 
+* **IS NULL / IS NOT NULL**: Pinot can simplify a null check on a column that contains no nulls in the segment. For example, if `status` contains no nulls in a segment, `WHERE status IS NOT NULL` does not prevent an otherwise eligible aggregation from using the star-tree. The `status` column does not need to be a star-tree dimension or have a dictionary. If the column does contain nulls, the star-tree cannot evaluate the null check.
 * **OR**
   * It can be applied to predicates on the same dimension, e.g. `WHERE d1 < 10 OR d1 > 50)`
   * It CANNOT be applied to predicates on multiple dimensions because star-tree index will double counting with pre-aggregated results.
@@ -417,10 +416,9 @@ For e.g if query contains `round(colA,600) as roundedValue from tableA group by 
 
 ## Limitations
 
-- Only queries whose filter columns, group-by columns, and aggregation functions all match a star-tree configuration will use the index.
+- Filter columns that remain after predicate simplification, group-by columns, and aggregation functions must match a star-tree configuration.
 - `DISTINCT_COUNT` (exact), `SEGMENT_PARTITIONED_DISTINCT_COUNT`, and `PERCENTILE` (exact) are not supported because their intermediate results are unbounded.
 - `REGEXP_LIKE` predicates are not supported in star-tree queries.
-- `IS NULL` and `IS NOT NULL` are not supported because null value info is not stored in the star-tree index. Use `col = <default>` or `col != <default>` as workarounds.
 - When the query option `enableNullHandling=true` is used, Pinot can still use the star-tree index for a segment if the aggregated columns, filtered columns, and group-by columns involved in the query do not actually contain null values in that segment.
 - `OR` predicates across multiple dimensions are not supported (they cause double counting with pre-aggregated results).
 - `NOT` on top of `AND`/`OR` is not supported for the same double-counting reason.
