@@ -18,6 +18,8 @@ greatest(col1, col2)
 
 Returns the same numeric type as the inputs (or the wider type if inputs differ).
 
+In the multi-stage query engine, fractional `DECIMAL(p, s)` operands with `s > 0` and `p <= 30` count as `DOUBLE` for return-type inference. For example, `greatest(CAST(col1 AS DOUBLE), 1.0)` returns `DOUBLE`, not `BIG_DECIMAL`. Scale-zero decimals and fractional decimals with precision above 30 do not use this rule.
+
 ## Usage Examples
 
 ```sql
