@@ -45,3 +45,13 @@ No new upstream merges. The paginated GitHub inventory matched all 83 first-pare
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
+
+## 05:07 UTC — hourly check
+
+Matched all 84 first-parent merges after `2026-12-07T22:19:47Z` against the paginated inventory. One merge was new to the ledger.
+
+- [Apache Pinot #20554](https://github.com/apache/pinot/pull/20554) → [Docs #1278](https://github.com/pinot-contrib/pinot-docs/pull/1278) (squash-merged and [linked upstream](https://github.com/apache/pinot/pull/20554#issuecomment-7724281694)). Documented multi-stage return-type inference for fractional decimal operands of GREATEST and LEAST.
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: delivered.
