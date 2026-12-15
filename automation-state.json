@@ -6,14 +6,51 @@
   "bootstrapped_from_migrated_checkpoint": true,
   "bootstrap_run_utc": "2026-10-27T00:20:00Z",
   "most_recent_completed_pair": {
-    "upstream_pr": 20472,
-    "upstream_url": "https://github.com/apache/pinot/pull/20472",
-    "docs_pr": 1275,
-    "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1275",
+    "upstream_pr": 20365,
+    "upstream_url": "https://github.com/apache/pinot/pull/20365",
+    "docs_pr": 1277,
+    "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1277",
     "decision": "docs_created",
-    "note": "Added an upgrade note about generated configs omitting the legacy segment push type while retaining the APPEND default."
+    "note": "Multi-stage plans that use SUM0 now return zero, rather than NULL, when no non-null values contribute."
   },
   "processed_prs": {
+    "19267": {
+      "decision": "docs_created",
+      "merged_at": "2026-12-15T02:13:30Z",
+      "upstream_merge_sha": "093066d5c46c0b92dd10c314db0ae80d0a6898d2",
+      "upstream_url": "https://github.com/apache/pinot/pull/19267",
+      "note": "Startup catch-up uses the Kafka consumer position, including progress past transaction markers, without changing segment offsets.",
+      "docs_pr": 1276,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1276",
+      "docs_head_sha": "44794f8e1d6f639a18d2d0a89bd3c7af6a0e47eb",
+      "creation_run_id": "codex-hourly-20261215T030621Z",
+      "creation_slack_status": "delivered",
+      "docs_merged_at": "2026-12-15T03:08:24Z",
+      "docs_merge_sha": "d754a4530f505c9ad5c261fe100e39fa9624b3c7",
+      "upstream_comment": "https://github.com/apache/pinot/pull/19267#issuecomment-7721950004"
+    },
+    "20365": {
+      "decision": "docs_created",
+      "merged_at": "2026-12-15T02:17:44Z",
+      "upstream_merge_sha": "28738c16acdec74bb3b1730a0532903ea303bf41",
+      "upstream_url": "https://github.com/apache/pinot/pull/20365",
+      "note": "Multi-stage plans that use SUM0 now return zero, rather than NULL, when no non-null values contribute.",
+      "docs_pr": 1277,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1277",
+      "docs_head_sha": "de7190b65f918f07d425c61997d7ed9eca4119d5",
+      "creation_run_id": "codex-hourly-20261215T030621Z",
+      "creation_slack_status": "delivered",
+      "docs_merged_at": "2026-12-15T03:08:33Z",
+      "docs_merge_sha": "5380a75327abaf76c3f23f779a3cc7997823ce03",
+      "upstream_comment": "https://github.com/apache/pinot/pull/20365#issuecomment-7721949965"
+    },
+    "20397": {
+      "decision": "not_relevant",
+      "merged_at": "2026-12-15T02:16:38Z",
+      "upstream_merge_sha": "1ed006b9bd11699db7424e56e5068476196f04b8",
+      "upstream_url": "https://github.com/apache/pinot/pull/20397",
+      "note": "Limits the dictionary and metadata fast path to compatible stored types. Restores scan-path behavior for explicitly typed aggregates; the documented input contract is unchanged."
+    },
     "20472": {
       "decision": "docs_created",
       "merged_at": "2026-12-15T01:56:37Z",
@@ -3588,24 +3625,24 @@
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
   "last_run_result": "partial",
-  "last_run_id": "codex-hourly-20261215T020220Z",
+  "last_run_id": "codex-hourly-20261215T030621Z",
   "lock": {
-    "holder": "codex-hourly-20261215T030621Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-15T03:06:28Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-15T03:21:28Z",
-    "prev_holder": "codex-hourly-20261215T020220Z"
+    "released_at": "2026-12-15T03:08:54Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261215T030621Z"
   },
-  "last_run_summary": "Merged and linked docs PR #1275 for #20472. Docs PR #1244 remains pending.",
+  "last_run_summary": "Created 2 docs PRs, merged 2, and recorded one skip. Docs PR #1244 remains pending.",
   "run_history_note": "",
   "lease": {
-    "holder": "codex-hourly-20261215T030621Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-15T03:06:28Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-15T03:21:28Z",
-    "prev_holder": "codex-hourly-20261215T020220Z"
+    "released_at": "2026-12-15T03:08:54Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261215T030621Z"
   },
   "recent_runs": [
     {
@@ -9584,9 +9621,33 @@
       ],
       "checkpoint": "2026-12-07T22:19:47Z",
       "slack_status": "delivered"
+    },
+    {
+      "run_id": "codex-hourly-20261215T030621Z",
+      "started_utc": "2026-12-15T03:06:21.168Z",
+      "finished_utc": "2026-12-15T03:08:54Z",
+      "result": "partial",
+      "new_prs": [
+        20397,
+        20365,
+        19267
+      ],
+      "docs_prs_created": [
+        1276,
+        1277
+      ],
+      "docs_prs_merged": [
+        1276,
+        1277
+      ],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "delivered"
     }
   ],
-  "last_run_note": "Reconciled 80 upstream merges; checkpoint 2026-12-07T22:19:47Z. Slack: delivered.",
+  "last_run_note": "Reconciled 83 upstream merges; checkpoint 2026-12-07T22:19:47Z. Slack: delivered.",
   "run_log": [
     {
       "run_id": "run-20261107T100112Z-opus48-875",
@@ -15752,6 +15813,30 @@
       ],
       "docs_prs_merged": [
         1275
+      ],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "delivered"
+    },
+    {
+      "run_id": "codex-hourly-20261215T030621Z",
+      "started_utc": "2026-12-15T03:06:21.168Z",
+      "finished_utc": "2026-12-15T03:08:54Z",
+      "result": "partial",
+      "new_prs": [
+        20397,
+        20365,
+        19267
+      ],
+      "docs_prs_created": [
+        1276,
+        1277
+      ],
+      "docs_prs_merged": [
+        1276,
+        1277
       ],
       "pending_docs_prs": [
         1244
@@ -21966,21 +22051,49 @@
       ],
       "checkpoint": "2026-12-07T22:19:47Z",
       "slack_status": "delivered"
+    },
+    {
+      "run_id": "codex-hourly-20261215T030621Z",
+      "started_utc": "2026-12-15T03:06:21.168Z",
+      "finished_utc": "2026-12-15T03:08:54Z",
+      "result": "partial",
+      "new_prs": [
+        20397,
+        20365,
+        19267
+      ],
+      "docs_prs_created": [
+        1276,
+        1277
+      ],
+      "docs_prs_merged": [
+        1276,
+        1277
+      ],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "delivered"
     }
   ],
   "last_run": {
-    "run_id": "codex-hourly-20261215T020220Z",
-    "started_utc": "2026-12-15T02:02:20.031Z",
-    "finished_utc": "2026-12-15T02:04:08Z",
+    "run_id": "codex-hourly-20261215T030621Z",
+    "started_utc": "2026-12-15T03:06:21.168Z",
+    "finished_utc": "2026-12-15T03:08:54Z",
     "result": "partial",
     "new_prs": [
-      20472
+      20397,
+      20365,
+      19267
     ],
     "docs_prs_created": [
-      1275
+      1276,
+      1277
     ],
     "docs_prs_merged": [
-      1275
+      1276,
+      1277
     ],
     "pending_docs_prs": [
       1244

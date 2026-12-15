@@ -25,3 +25,15 @@ Matched all 80 first-parent merges after `2026-12-07T22:19:47Z` against the pagi
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: delivered.
+
+## 03:06 UTC — hourly check
+
+Matched all 83 first-parent merges after `2026-12-07T22:19:47Z` against the paginated inventory. Three merges were new to the ledger.
+
+- [Apache Pinot #19267](https://github.com/apache/pinot/pull/19267) → [Docs #1276](https://github.com/pinot-contrib/pinot-docs/pull/1276) (squash-merged and [linked upstream](https://github.com/apache/pinot/pull/19267#issuecomment-7721950004)). Startup catch-up uses the Kafka consumer position, including progress past transaction markers, without changing segment offsets.
+- [Apache Pinot #20365](https://github.com/apache/pinot/pull/20365) → [Docs #1277](https://github.com/pinot-contrib/pinot-docs/pull/1277) (squash-merged and [linked upstream](https://github.com/apache/pinot/pull/20365#issuecomment-7721949965)). Multi-stage plans that use SUM0 now return zero, rather than NULL, when no non-null values contribute.
+- Skipped [Apache Pinot #20397](https://github.com/apache/pinot/pull/20397): the documented input contract is unchanged.
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: delivered.
