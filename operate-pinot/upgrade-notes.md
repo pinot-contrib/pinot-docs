@@ -17,6 +17,12 @@ recommended component upgrade order, see
 
 ## Upcoming Release
 
+### Generated table configs omit the legacy segment push type
+
+The Java `TableConfigBuilder` no longer writes `segmentsConfig.segmentPushType` into generated JSON unless explicitly set. Batch ingestion still defaults to `APPEND` when neither the current nor the legacy setting is present, and existing configs that explicitly set the legacy field still work. If a template or validator requires the field to be present, update it to use `ingestionConfig.batchIngestionConfig.segmentIngestionType` instead.
+
+*Source: [PR #20472](https://github.com/apache/pinot/pull/20472)*
+
 ### Single-stage GROUP BY can add group-key ordering
 
 The default `AUTO` mode can change the groups returned by a small-limit `GROUP BY` without `ORDER BY` and the groups selected when an explicit order has ties. Check saved queries that depend on which groups appear or in what order. Add an explicit ordering for application-defined results, or disable the rewrite with `SET orderByGroupKeysRewriteMode='OFF'` for a query or `pinot.broker.query.order.by.group.keys.rewrite.mode=OFF` for a broker. See [GROUP BY ordering](../build-with-pinot/querying-and-sql/querying-pinot.md#group-by-with-order-by-vs-without-order-by).
