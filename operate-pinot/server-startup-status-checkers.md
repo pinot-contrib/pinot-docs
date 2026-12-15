@@ -59,7 +59,9 @@ In the above example, a Pinot server will wait 60 seconds for all consuming segm
 
 ## Offset Based Segment Checker
 
-The first option to determine fresher real-time data is the offset based status checker. This checker will determine the end offset of each consuming segment at the time of Pinot startup. It will then consume to that offset before marking the segment as healthy. Once all segments are healthy, this checker will return healthy.
+The offset-based checker captures the latest available stream offset for each consuming segment at startup. A segment qualifies as caught up when its consumer position reaches that offset. Once all segments are caught up, the checker reports healthy.
+
+For transactional topics on the Kafka 4.x connector, the offset-based checker and the offset check in the freshness-based checker count progress past transaction control records, even when a poll returns no records to ingest. A trailing commit marker no longer keeps the offset check waiting for another data record. This does not change where Pinot resumes fetching records or the end offset it commits for a segment.
 
 ```
 # this is the default, 10 minutes.
@@ -106,7 +108,7 @@ pinot.server.starter.realtimeFreshnessIdleTimeoutMs=0
 pinot.server.starter.exitServerOnStartupStatusFailure=false
 ```
 
-In the example above, the Pinot server will wait up to 1 minute for all consuming streams to have data within 10 seconds of the current system time. This is re-evaluated for each pass of the checker, so this checker gives the best guarantee of having fresh data before a server starts. This checker also checks the current offset a segment is at compared to the max offset of the stream, and it will mark the segment as healthy when those are equal. This is useful when you have a low volume stream where there may never be data fresher than `realtimeConsumptionCatchupWaitMs`.
+In the example above, the Pinot server waits up to 1 minute for the consuming streams to meet the freshness check, which looks for data within 10 seconds of the current time. It also accepts a segment whose consumer position has reached the latest available stream offset. This lets low-volume streams pass even when no recent events are available.
 
 There are still some caveats that apply here:
 
