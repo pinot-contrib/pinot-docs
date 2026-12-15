@@ -17,6 +17,12 @@ recommended component upgrade order, see
 
 ## Upcoming Release
 
+### Multi-stage plans return zero for empty SUM0 inputs
+
+When the multi-stage query plan uses `$SUM0`, the aggregate now returns `0` instead of `NULL` if no non-null values contribute. This can affect queries that the planner rewrites to use `$SUM0`; check saved queries or downstream consumers that expect a null result. Ordinary `SUM` retains its null-handling behavior.
+
+*Source: [PR #20365](https://github.com/apache/pinot/pull/20365)*
+
 ### Generated table configs omit the legacy segment push type
 
 The Java `TableConfigBuilder` no longer writes `segmentsConfig.segmentPushType` into generated JSON unless explicitly set. Batch ingestion still defaults to `APPEND` when neither the current nor the legacy setting is present, and existing configs that explicitly set the legacy field still work. If a template or validator requires the field to be present, update it to use `ingestionConfig.batchIngestionConfig.segmentIngestionType` instead.
