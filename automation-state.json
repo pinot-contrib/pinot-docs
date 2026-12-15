@@ -3627,21 +3627,21 @@
   "last_run_result": "partial",
   "last_run_id": "codex-hourly-20261215T030621Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-15T03:06:28Z",
-    "released_at": "2026-12-15T03:08:54Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261215T041022Z",
+    "status": "held",
+    "acquired_at": "2026-12-15T04:10:28Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-15T04:25:28Z",
     "prev_holder": "codex-hourly-20261215T030621Z"
   },
   "last_run_summary": "Created 2 docs PRs, merged 2, and recorded one skip. Docs PR #1244 remains pending.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-15T03:06:28Z",
-    "released_at": "2026-12-15T03:08:54Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261215T041022Z",
+    "status": "held",
+    "acquired_at": "2026-12-15T04:10:28Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-15T04:25:28Z",
     "prev_holder": "codex-hourly-20261215T030621Z"
   },
   "recent_runs": [
