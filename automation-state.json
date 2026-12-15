@@ -3671,21 +3671,21 @@
   "last_run_result": "partial",
   "last_run_id": "codex-hourly-20261215T211837Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-15T21:18:44Z",
-    "released_at": "2026-12-15T21:19:08Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261215T221733Z",
+    "status": "held",
+    "acquired_at": "2026-12-15T22:18:09Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-15T22:33:09Z",
     "prev_holder": "codex-hourly-20261215T211837Z"
   },
   "last_run_summary": "Skipped upstream PR #20570 (dependency version bump only). Docs PR #1244 remains pending.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-15T21:18:44Z",
-    "released_at": "2026-12-15T21:19:08Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261215T221733Z",
+    "status": "held",
+    "acquired_at": "2026-12-15T22:18:09Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-15T22:33:09Z",
     "prev_holder": "codex-hourly-20261215T211837Z"
   },
   "recent_runs": [
