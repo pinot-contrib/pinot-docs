@@ -310,12 +310,16 @@ try (ArrowFileColumnReaderFactory factory = new ArrowFileColumnReaderFactory(arr
 }
 ```
 
-The file-backed factory reads one Arrow record batch at a time during segment build. For direct integrations, it also exposes these config keys:
+The file-backed factory reads one Arrow record batch at a time, visiting the selected columns in each batch before loading the next. The segment builder scans the file once for statistics and again to build indexes. Keep the file unchanged until `build()` completes. A malformed record batch can fail during the build even if the factory opened the file successfully.
+
+For direct integrations, the file-backed factory exposes these config keys:
 
 * **`arrowAllocatorLimit`**: Maximum Arrow off-heap allocator size in bytes for the file-backed column-major path. The default is `268435456` (256 MB).
 * **`extractRawTimeValues`**: Keeps Arrow `Date`, `Time`, and `Timestamp` values as raw integers instead of Pinot's default converted values. The default is `false`.
 
 If you already manage an `ArrowReader` and allocator in process, use `ArrowColumnReaderFactory` instead. That path supports the same `extractRawTimeValues` behavior, but allocator sizing remains caller-managed.
+
+Custom columnar sources can implement the optional `BatchColumnReaderFactory` interface to use batch scans. Each scan must return the same logical values in the same row order, with the same global document IDs as the whole-column readers. A batch reader is valid only during its callback; do not retain or close it.
 
 #### Stream ingestion
 
