@@ -123,3 +123,13 @@ No new upstream merges. The paginated GitHub inventory matched all 95 first-pare
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
+
+## 14:25 UTC — hourly check
+
+The paginated GitHub inventory matched all 97 first-parent merges after `2026-12-07T22:19:47Z`. Two merges were new to the ledger.
+
+- Skipped [Apache Pinot #20583](https://github.com/apache/pinot/pull/20583) and [#20584](https://github.com/apache/pinot/pull/20584): each changes only a dependency version in the root POM.
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
