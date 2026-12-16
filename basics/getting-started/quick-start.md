@@ -137,6 +137,23 @@ pinot-admin QuickStart -type batch
 {% endtab %}
 {% endtabs %}
 
+### Try offline upsert
+
+In builds that include [PR #20559](https://github.com/apache/pinot/pull/20559), the batch quickstart also loads `upsertOrders`, an [offline upsert table](../../build-with-pinot/ingestion/upsert-and-dedup/offline-table-upsert.md). It uses `orderId` as the primary key and `updatedAt` to decide which row wins.
+
+```sql
+SELECT orderId, status, updatedAt FROM upsertOrders ORDER BY orderId LIMIT 20;
+```
+
+The query returns 11 orders. Older versions and orders whose latest row is a delete are hidden. For example, `o10` appears as `PLACED` because a newer row reinserted it after a delete.
+
+```sql
+SET skipUpsert = true;
+SELECT COUNT(*) FROM upsertOrders;
+```
+
+With upsert filtering disabled for this query, the count is 36, including superseded rows and delete records.
+
 ## Batch JSON
 
 This example demonstrates how to import and query JSON documents in Pinot. The command:
