@@ -1,0 +1,11 @@
+# Pinot docs update — 2026-12-16 (UTC)
+
+## 00:16 UTC — hourly check
+
+The paginated GitHub inventory matched all 90 first-parent merges after `2026-12-07T22:19:47Z`. One merge was new to the ledger.
+
+- Skipped [Apache Pinot #20568](https://github.com/apache/pinot/pull/20568): OpenTelemetry BOM version bump only; no Pinot docs change identified.
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
