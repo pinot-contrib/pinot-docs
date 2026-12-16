@@ -822,3 +822,4 @@
 - 2026-12-16T08:24:41.399Z — Merged and linked docs PR #1282 for #20559. Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: delivered.
 - 2026-12-16T09:22:42.219Z — No new upstream merges. Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: not sent.
 - 2026-12-16T10:21:43.173Z — No new upstream merges. Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: not sent.
+- 2026-12-16T11:23:44.388Z — Skipped upstream PR #20553 (internal distinct-count optimization). Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: not sent.
