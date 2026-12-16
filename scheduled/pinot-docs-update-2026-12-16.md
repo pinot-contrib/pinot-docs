@@ -9,3 +9,13 @@ The paginated GitHub inventory matched all 90 first-parent merges after `2026-12
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
+
+## 01:12 UTC — hourly check
+
+The paginated GitHub inventory matched all 91 first-parent merges after `2026-12-07T22:19:47Z`. One merge was new to the ledger.
+
+- Skipped [Apache Pinot #20569](https://github.com/apache/pinot/pull/20569): LZ4 Java dependency version bump only; no Pinot docs change identified.
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
