@@ -6,14 +6,29 @@
   "bootstrapped_from_migrated_checkpoint": true,
   "bootstrap_run_utc": "2026-10-27T00:20:00Z",
   "most_recent_completed_pair": {
-    "upstream_pr": 20560,
-    "upstream_url": "https://github.com/apache/pinot/pull/20560",
-    "docs_pr": 1280,
-    "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1280",
+    "upstream_pr": 20559,
+    "upstream_url": "https://github.com/apache/pinot/pull/20559",
+    "docs_pr": 1282,
+    "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1282",
     "decision": "docs_created",
-    "note": "Documented client error handling and broker-log troubleshooting for queries subject to row-level security."
+    "note": "Documented the offline upsert quickstart with the visible latest orders and the unfiltered row count."
   },
   "processed_prs": {
+    "20559": {
+      "decision": "docs_created",
+      "merged_at": "2026-12-16T07:28:19Z",
+      "upstream_merge_sha": "0681a032100b9aa7840e76d69fb6af8e2f12f7fb",
+      "upstream_url": "https://github.com/apache/pinot/pull/20559",
+      "note": "Documented the offline upsert quickstart with the visible latest orders and the unfiltered row count.",
+      "docs_pr": 1282,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1282",
+      "docs_head_sha": "ac88d68aef4ddb7a2a1769354cac67135606a321",
+      "creation_run_id": "codex-hourly-20261216T082441Z",
+      "creation_slack_status": "delivered",
+      "docs_merged_at": "2026-12-16T08:26:10Z",
+      "docs_merge_sha": "80475126b79259e0d6b04f4701f93c4533d9619b",
+      "upstream_comment": "https://github.com/apache/pinot/pull/20559#issuecomment-7764062385"
+    },
     "20577": {
       "decision": "not_relevant",
       "merged_at": "2026-12-16T03:40:15Z",
@@ -3719,24 +3734,24 @@
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
   "last_run_result": "partial",
-  "last_run_id": "codex-hourly-20261216T072211Z",
+  "last_run_id": "codex-hourly-20261216T082441Z",
   "lock": {
-    "holder": "codex-hourly-20261216T082441Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-16T08:24:48Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-16T08:39:48Z",
-    "prev_holder": "codex-hourly-20261216T072211Z"
+    "released_at": "2026-12-16T08:26:29Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261216T082441Z"
   },
-  "last_run_summary": "No new upstream merges. Docs PR #1244 remains pending.",
+  "last_run_summary": "Merged and linked docs PR #1282 for #20559. Docs PR #1244 remains pending.",
   "run_history_note": "",
   "lease": {
-    "holder": "codex-hourly-20261216T082441Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-16T08:24:48Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-16T08:39:48Z",
-    "prev_holder": "codex-hourly-20261216T072211Z"
+    "released_at": "2026-12-16T08:26:29Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261216T082441Z"
   },
   "recent_runs": [
     {
@@ -10162,9 +10177,29 @@
       ],
       "checkpoint": "2026-12-07T22:19:47Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261216T082441Z",
+      "started_utc": "2026-12-16T08:24:41.399Z",
+      "finished_utc": "2026-12-16T08:26:29Z",
+      "result": "partial",
+      "new_prs": [
+        20559
+      ],
+      "docs_prs_created": [
+        1282
+      ],
+      "docs_prs_merged": [
+        1282
+      ],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "delivered"
     }
   ],
-  "last_run_note": "Reconciled 93 upstream merges; checkpoint 2026-12-07T22:19:47Z. Slack: not sent.",
+  "last_run_note": "Reconciled 94 upstream merges; checkpoint 2026-12-07T22:19:47Z. Slack: delivered.",
   "run_log": [
     {
       "run_id": "run-20261107T100112Z-opus48-875",
@@ -16783,6 +16818,26 @@
       ],
       "checkpoint": "2026-12-07T22:19:47Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261216T082441Z",
+      "started_utc": "2026-12-16T08:24:41.399Z",
+      "finished_utc": "2026-12-16T08:26:29Z",
+      "result": "partial",
+      "new_prs": [
+        20559
+      ],
+      "docs_prs_created": [
+        1282
+      ],
+      "docs_prs_merged": [
+        1282
+      ],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "delivered"
     }
   ],
   "run_history": [
@@ -23438,20 +23493,46 @@
       ],
       "checkpoint": "2026-12-07T22:19:47Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261216T082441Z",
+      "started_utc": "2026-12-16T08:24:41.399Z",
+      "finished_utc": "2026-12-16T08:26:29Z",
+      "result": "partial",
+      "new_prs": [
+        20559
+      ],
+      "docs_prs_created": [
+        1282
+      ],
+      "docs_prs_merged": [
+        1282
+      ],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "delivered"
     }
   ],
   "last_run": {
-    "run_id": "codex-hourly-20261216T072211Z",
-    "started_utc": "2026-12-16T07:22:11.051Z",
-    "finished_utc": "2026-12-16T07:22:24Z",
+    "run_id": "codex-hourly-20261216T082441Z",
+    "started_utc": "2026-12-16T08:24:41.399Z",
+    "finished_utc": "2026-12-16T08:26:29Z",
     "result": "partial",
-    "new_prs": [],
-    "docs_prs_created": [],
-    "docs_prs_merged": [],
+    "new_prs": [
+      20559
+    ],
+    "docs_prs_created": [
+      1282
+    ],
+    "docs_prs_merged": [
+      1282
+    ],
     "pending_docs_prs": [
       1244
     ],
     "checkpoint": "2026-12-07T22:19:47Z",
-    "slack_status": "not_sent_no_new_docs_prs"
+    "slack_status": "delivered"
   }
 }

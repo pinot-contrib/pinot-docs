@@ -71,3 +71,13 @@ No new upstream merges. The paginated GitHub inventory matched all 93 first-pare
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
+
+## 08:24 UTC — hourly check
+
+Matched all 94 first-parent merges after `2026-12-07T22:19:47Z` against the paginated inventory. One merge was new to the ledger.
+
+- [Apache Pinot #20559](https://github.com/apache/pinot/pull/20559) → [Docs #1282](https://github.com/pinot-contrib/pinot-docs/pull/1282) (squash-merged and [linked upstream](https://github.com/apache/pinot/pull/20559#issuecomment-7764062385)). Documented the offline upsert quickstart with the visible latest orders and the unfiltered row count.
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: delivered.
