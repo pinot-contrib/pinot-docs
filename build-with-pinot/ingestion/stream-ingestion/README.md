@@ -236,7 +236,7 @@ docker run \
     --network=pinot-demo \
     -v /tmp/pinot-quick-start:/tmp/pinot-quick-start \
     --name pinot-streaming-table-creation \
-    apachepinot/pinot:latest AddTable \
+    apachepinot/pinot:1.6.1 AddTable \
     -schemaFile /tmp/pinot-quick-start/transcript-schema.json \
     -tableConfigFile /tmp/pinot-quick-start/transcript-table-realtime.json \
     -controllerHost pinot-quickstart \

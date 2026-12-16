@@ -482,7 +482,7 @@ Note that you need to config above three all together in `JAVA_OPTS`. If you onl
 E.g. standalone Docker job:
 
 ```
-docker run --rm -ti -e JAVA_OPTS="-Xms8G -Dlog4j2.configurationFile=/opt/pinot/conf/pinot-admin-log4j2.xml  -Dplugins.dir=/opt/pinot/plugins" --name pinot-data-ingestion-job apachepinot/pinot:latest LaunchDataIngestionJob -jobSpecFile /path/to/ingestion_job_spec.yaml
+docker run --rm -ti -e JAVA_OPTS="-Xms8G -Dlog4j2.configurationFile=/opt/pinot/conf/pinot-admin-log4j2.xml  -Dplugins.dir=/opt/pinot/plugins" --name pinot-data-ingestion-job apachepinot/pinot:1.6.1 LaunchDataIngestionJob -jobSpecFile /path/to/ingestion_job_spec.yaml
 ```
 
 You can also add your customized `JAVA_OPTS` if necessary.

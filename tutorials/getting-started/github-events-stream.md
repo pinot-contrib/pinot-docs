@@ -36,7 +36,7 @@ In this recipe you will perform the following steps:
 Get the latest Docker image.
 
 ```bash
-export PINOT_VERSION=latest
+export PINOT_VERSION=1.6.1
 export PINOT_IMAGE=apachepinot/pinot:${PINOT_VERSION}
 docker pull ${PINOT_IMAGE}
 ```

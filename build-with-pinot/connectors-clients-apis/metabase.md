@@ -38,7 +38,7 @@ Ensure the following tools are installed on your system:
 To be simple, use Pinot docker image to run with quickstart
 
 ```bash
-docker run -d --name pinot-quickstart -p 9000:9000 -p 8000:8000 -p 8080:8080 apachepinot/pinot:latest  QuickStart -type MULTI_STAGE
+docker run -d --name pinot-quickstart -p 9000:9000 -p 8000:8000 -p 8080:8080 apachepinot/pinot:1.6.1  QuickStart -type MULTI_STAGE
 ```
 
 * Download Metabase

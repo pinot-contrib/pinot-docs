@@ -15,6 +15,10 @@ For guidance on running the cross-release compatibility tester and the
 recommended component upgrade order, see
 [Upgrading Pinot](upgrading-pinot-cluster.md).
 
+## 1.6.1
+
+Review the [1.6.1 upgrade notes](../reference/releases/1.6.1.md#upgrade-notes) before rolling out the patch, especially if you use external segment staging, custom Protobuf decoder JARs, ZooKeeper-backed Basic Auth, or managed materialized views.
+
 ## 1.6.0
 
 ### Deprecated table properties marked for future removal

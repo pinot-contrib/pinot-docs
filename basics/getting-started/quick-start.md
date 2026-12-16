@@ -97,7 +97,7 @@ This example demonstrates how to do batch processing with Pinot. The command:
 ```
 docker run \
     -p 9000:9000 \
-    apachepinot/pinot:latest QuickStart \
+    apachepinot/pinot:1.6.1 QuickStart \
     -type batch
 ```
 {% endtab %}
@@ -129,7 +129,7 @@ This example demonstrates how to import and query JSON documents in Pinot. The c
 ```
 docker run \
     -p 9000:9000 \
-    apachepinot/pinot:latest QuickStart \
+    apachepinot/pinot:1.6.1 QuickStart \
     -type batch
 ```
 {% endtab %}
@@ -161,7 +161,7 @@ This example demonstrates how to do batch processing in Pinot where the the data
 ```
 docker run \
     -p 9000:9000 \
-    apachepinot/pinot:latest QuickStart \
+    apachepinot/pinot:1.6.1 QuickStart \
     -type batch
 ```
 {% endtab %}
@@ -194,7 +194,7 @@ This example demonstrates how to do stream processing with Pinot. The command:
 ```
 docker run \
     -p 9000:9000 \
-    apachepinot/pinot:latest QuickStart \
+    apachepinot/pinot:1.6.1 QuickStart \
     -type stream
 ```
 {% endtab %}
@@ -227,7 +227,7 @@ This example demonstrates how to do stream processing with JSON documents in Pin
 ```
 docker run \
     -p 9000:9000 \
-    apachepinot/pinot:latest QuickStart \
+    apachepinot/pinot:1.6.1 QuickStart \
     -type realtime
 ```
 {% endtab %}
@@ -260,7 +260,7 @@ This example demonstrates how to do stream processing in Pinot with RealtimeToOf
 ```
 docker run \
     -p 9000:9000 \
-    apachepinot/pinot:latest QuickStart \
+    apachepinot/pinot:1.6.1 QuickStart \
     -type realtime_minion
 ```
 {% endtab %}
@@ -293,7 +293,7 @@ This example demonstrates how to do stream processing in Pinot where the stream 
 ```
 docker run \
     -p 9000:9000 \
-    apachepinot/pinot:latest QuickStart \
+    apachepinot/pinot:1.6.1 QuickStart \
     -type realtime
 ```
 {% endtab %}
@@ -326,7 +326,7 @@ This example demonstrates how to do [stream processing with upsert](../../build-
 ```
 docker run \
     -p 9000:9000 \
-    apachepinot/pinot:latest QuickStart \
+    apachepinot/pinot:1.6.1 QuickStart \
     -type realtime
 ```
 {% endtab %}
@@ -359,7 +359,7 @@ This example demonstrates how to do [stream processing with upsert](../../build-
 ```
 docker run \
     -p 9000:9000 \
-    apachepinot/pinot:latest QuickStart \
+    apachepinot/pinot:1.6.1 QuickStart \
     -type realtime
 ```
 {% endtab %}
@@ -393,7 +393,7 @@ This example demonstrates how to do hybrid stream and batch processing with Pino
 ```
 docker run \
     -p 9000:9000 \
-    apachepinot/pinot:latest QuickStart \
+    apachepinot/pinot:1.6.1 QuickStart \
     -type hybrid
 ```
 {% endtab %}
@@ -427,7 +427,7 @@ This example demonstrates how to do joins in Pinot using the [Lookup UDF](../../
 ```
 docker run \
     -p 9000:9000 \
-    apachepinot/pinot:latest QuickStart \
+    apachepinot/pinot:1.6.1 QuickStart \
     -type batch
 ```
 {% endtab %}
@@ -459,7 +459,7 @@ This example demonstrates how to use logical tables in Pinot, which provide a un
 ```
 docker run \
     -p 9000:9000 \
-    apachepinot/pinot:latest QuickStart \
+    apachepinot/pinot:1.6.1 QuickStart \
     -type LOGICAL_TABLE
 ```
 {% endtab %}
@@ -491,7 +491,7 @@ This example starts a bare Pinot cluster with no tables or data loaded. Use this
 ```
 docker run \
     -p 9000:9000 \
-    apachepinot/pinot:latest QuickStart \
+    apachepinot/pinot:1.6.1 QuickStart \
     -type EMPTY
 ```
 {% endtab %}
@@ -523,7 +523,7 @@ This example demonstrates the [multi-stage query engine](../../build-with-pinot/
 ```
 docker run \
     -p 9000:9000 \
-    apachepinot/pinot:latest QuickStart \
+    apachepinot/pinot:1.6.1 QuickStart \
     -type batch
 ```
 {% endtab %}
@@ -555,7 +555,7 @@ This example demonstrates how to do [stream processing with partial upsert](../.
 ```
 docker run \
     -p 9000:9000 \
-    apachepinot/pinot:latest QuickStart \
+    apachepinot/pinot:1.6.1 QuickStart \
     -type realtime
 ```
 {% endtab %}
@@ -587,7 +587,7 @@ This example demonstrates [geospatial indexing and query capabilities](../../bui
 ```
 docker run \
     -p 9000:9000 \
-    apachepinot/pinot:latest QuickStart \
+    apachepinot/pinot:1.6.1 QuickStart \
     -type GEOSPATIAL
 ```
 {% endtab %}
@@ -619,7 +619,7 @@ This example demonstrates [null value handling](../../build-with-pinot/querying-
 ```
 docker run \
     -p 9000:9000 \
-    apachepinot/pinot:latest QuickStart \
+    apachepinot/pinot:1.6.1 QuickStart \
     -type NULL_HANDLING
 ```
 {% endtab %}
@@ -651,7 +651,7 @@ This example loads the 8 TPC-H benchmark tables (customer, lineitem, nation, ord
 ```
 docker run \
     -p 9000:9000 \
-    apachepinot/pinot:latest QuickStart \
+    apachepinot/pinot:1.6.1 QuickStart \
     -type TPCH
 ```
 {% endtab %}
@@ -683,7 +683,7 @@ This example demonstrates [colocated join](../../build-with-pinot/querying-and-s
 ```
 docker run \
     -p 9000:9000 \
-    apachepinot/pinot:latest QuickStart \
+    apachepinot/pinot:1.6.1 QuickStart \
     -type COLOCATED_JOIN
 ```
 {% endtab %}
@@ -715,7 +715,7 @@ This example demonstrates the [lookup join strategy](../../build-with-pinot/quer
 ```
 docker run \
     -p 9000:9000 \
-    apachepinot/pinot:latest QuickStart \
+    apachepinot/pinot:1.6.1 QuickStart \
     -type LOOKUP_JOIN
 ```
 {% endtab %}
@@ -746,7 +746,7 @@ This example demonstrates how to run Pinot with [basic authentication](../../ope
 ```
 docker run \
     -p 9000:9000 \
-    apachepinot/pinot:latest QuickStart \
+    apachepinot/pinot:1.6.1 QuickStart \
     -type AUTH
 ```
 {% endtab %}
@@ -778,7 +778,7 @@ This example demonstrates sorted column indexing in Pinot with a generated datas
 ```
 docker run \
     -p 9000:9000 \
-    apachepinot/pinot:latest QuickStart \
+    apachepinot/pinot:1.6.1 QuickStart \
     -type SORTED
 ```
 {% endtab %}
@@ -810,7 +810,7 @@ This example demonstrates [timestamp index](../../build-with-pinot/indexing/time
 ```
 docker run \
     -p 9000:9000 \
-    apachepinot/pinot:latest QuickStart \
+    apachepinot/pinot:1.6.1 QuickStart \
     -type batch
 ```
 {% endtab %}
@@ -842,7 +842,7 @@ This example sets up a streaming demo using GitHub events data. The command:
 ```
 docker run \
     -p 9000:9000 \
-    apachepinot/pinot:latest QuickStart \
+    apachepinot/pinot:1.6.1 QuickStart \
     -type GITHUB_EVENTS
 ```
 {% endtab %}
@@ -874,7 +874,7 @@ This example demonstrates cross-cluster querying via [logical tables](../../basi
 ```
 docker run \
     -p 9000:9000 \
-    apachepinot/pinot:latest QuickStart \
+    apachepinot/pinot:1.6.1 QuickStart \
     -type MULTI_CLUSTER
 ```
 {% endtab %}
@@ -906,7 +906,7 @@ This example demonstrates multi-directory (tiered storage) support with hot and 
 ```
 docker run \
     -p 9000:9000 \
-    apachepinot/pinot:latest QuickStart \
+    apachepinot/pinot:1.6.1 QuickStart \
     -type BATCH_MULTIDIR
 ```
 {% endtab %}
@@ -948,7 +948,7 @@ fetch{table="meetupRsvp_REALTIME",filter="",ts_column="__metadata$recordTimestam
 ```
 docker run \
     -p 9000:9000 \
-    apachepinot/pinot:latest QuickStart \
+    apachepinot/pinot:1.6.1 QuickStart \
     -type time_series
 ```
 {% endtab %}

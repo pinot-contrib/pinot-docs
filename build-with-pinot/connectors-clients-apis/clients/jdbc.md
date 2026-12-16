@@ -12,19 +12,19 @@ You can include the JDBC dependency in your code as follows:
 <dependency>
     <groupId>org.apache.pinot</groupId>
     <artifactId>pinot-jdbc-client</artifactId>
-    <version>1.4.0</version>
+    <version>1.6.1</version>
 </dependency>
 ```
 {% endtab %}
 
 {% tab title="Gradle" %}
 ```java
-implementation "org.apache.pinot:pinot-jdbc-client:1.4.0"
+implementation "org.apache.pinot:pinot-jdbc-client:1.6.1"
 ```
 {% endtab %}
 {% endtabs %}
 
-You can also compile the [JDBC code](https://github.com/apache/pinot/tree/master/pinot-clients/pinot-jdbc-client) into a JAR and place the JAR in the Drivers directory of your application.
+You can also compile the [JDBC code](https://github.com/apache/pinot/tree/release-1.6.1/pinot-clients/pinot-jdbc-client) into a JAR and place the JAR in the Drivers directory of your application.
 
 There is no need to register the driver manually as it will automatically register itself at the startup of the application.
 

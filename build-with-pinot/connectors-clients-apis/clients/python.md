@@ -80,7 +80,7 @@ docker run \
   -p 2123:2123 \
   -p 9000:9000 \
   -p 8000:8000 \
-  apachepinot/pinot:latest QuickStart -type batch
+  apachepinot/pinot:1.6.1 QuickStart -type batch
 ```
 
 Once pinot batch quickstart is up, you can run the sample code snippet to query Pinot:
@@ -151,7 +151,7 @@ docker run \
   -p 2123:2123 \
   -p 9000:9000 \
   -p 8000:8000 \
-  apachepinot/pinot:latest QuickStart -type hybrid
+  apachepinot/pinot:1.6.1 QuickStart -type hybrid
 ```
 
 Below is an example to query against Pinot Quickstart Hybrid:

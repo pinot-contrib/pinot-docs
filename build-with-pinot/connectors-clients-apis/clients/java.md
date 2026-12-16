@@ -14,19 +14,19 @@ You can use the client by including the following dependency:
 <dependency>
     <groupId>org.apache.pinot</groupId>
     <artifactId>pinot-java-client</artifactId>
-    <version>1.4.0</version>
+    <version>1.6.1</version>
 </dependency>
 ```
 {% endtab %}
 
 {% tab title="Gradle" %}
 ```java
-include 'org.apache.pinot:pinot-java-client:1.4.0'
+include 'org.apache.pinot:pinot-java-client:1.6.1'
 ```
 {% endtab %}
 {% endtabs %}
 
-You can also build [the code for java client](https://github.com/apache/pinot/tree/master/pinot-clients/pinot-java-client) locally and use it.
+You can also build [the code for java client](https://github.com/apache/pinot/tree/release-1.6.1/pinot-clients/pinot-java-client) locally and use it.
 
 {% hint style="info" %}
 Basic authorization is supported in the JDBC and Java clients since Pinot 0.10.0. Make sure you are using client JARs from that release or later.

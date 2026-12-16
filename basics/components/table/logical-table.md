@@ -317,7 +317,7 @@ Try the logical table quickstart to see the feature in action:
 ```bash
 docker run \
     -p 9000:9000 \
-    apachepinot/pinot:latest QuickStart \
+    apachepinot/pinot:1.6.1 QuickStart \
     -type LOGICAL_TABLE
 ```
 {% endtab %}

@@ -7,6 +7,8 @@ description: >-
 
 # Introduction
 
+This documentation is for Apache Pinot 1.6.1. See the [release notes and upgrade guidance](reference/releases/1.6.1.md).
+
 Apache Pinot™ is a real-time distributed online analytical processing (OLAP) datastore. Use Pinot to ingest and immediately query data from streaming or batch data sources (including, Apache Kafka, Amazon Kinesis, Hadoop HDFS, Amazon S3, Azure ADLS, and Google Cloud Storage).
 
 {% hint style="info" %}

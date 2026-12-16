@@ -18,14 +18,14 @@ The admin client ships in the same artifact as the Java query client.
 <dependency>
   <groupId>org.apache.pinot</groupId>
   <artifactId>pinot-java-client</artifactId>
-  <version>1.4.0</version>
+  <version>1.6.1</version>
 </dependency>
 ```
 {% endtab %}
 
 {% tab title="Gradle" %}
 ```groovy
-implementation "org.apache.pinot:pinot-java-client:1.4.0"
+implementation "org.apache.pinot:pinot-java-client:1.6.1"
 ```
 {% endtab %}
 {% endtabs %}
