@@ -108,7 +108,7 @@ This is a list of questions frequently asked in our troubleshooting channel on S
 
 The [json\_format\(field\)](../../build-with-pinot/ingestion/ingestion-level-transformations.md#json-functions) function can store a top level json field as a STRING in Pinot.
 
-Then, use these [json functions](../../functions/transformations.md#json-functions) during query time, to extract fields from the json string.
+Then, use these [json functions](../../functions/transformations.md#json-helpers-worth-calling-out) during query time, to extract fields from the json string.
 
 {% hint style="warning" %}
 **NOTE**  

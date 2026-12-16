@@ -72,9 +72,9 @@ Click `TEST CONNECTION` to check if the Pinot cluster is successfully connected.
 
 User can add an existing table into Superset:
 
-![Add Table Definition](<../.gitbook/assets/add-table-definition.png>)
+![Add Table Definition](<../../.gitbook/assets/add-table-definition.png>)
 
-![Table Definition](<../.gitbook/assets/superset-table-definition-baseball-stats.png>)
+![Table Definition](<../../.gitbook/assets/superset-table-definition-baseball-stats.png>)
 
 User can edit table/column definition by clicking the `edit` button left to the table name.
 
@@ -82,14 +82,14 @@ User can edit table/column definition by clicking the `edit` button left to the 
 
 User can configure an existing column `mergedTimeMillis` as temporal and set `Datetime Format` accordingly.
 
-![Configure time column](<../.gitbook/assets/superset-configure-time-column.png>)
+![Configure time column](<../../.gitbook/assets/superset-configure-time-column.png>)
 
 ### Adding a derived column
 
 User can also add a new column by setting the expression.
 
-![Add a simple derived column](<../.gitbook/assets/superset-add-derived-column.png>)
+![Add a simple derived column](<../../.gitbook/assets/superset-add-derived-column.png>)
 
 Another example:
 
-![Add a derived column with Pinot UDFs](<../.gitbook/assets/add-derived-column-udf.png>)
+![Add a derived column with Pinot UDFs](<../../.gitbook/assets/add-derived-column-udf.png>)

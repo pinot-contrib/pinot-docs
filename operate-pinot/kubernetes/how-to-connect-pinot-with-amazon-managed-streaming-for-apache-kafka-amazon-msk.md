@@ -45,7 +45,7 @@ This is configured through Amazon VPC Page.
 1. Record the Amazon MSK `SecurityGroup` from the Cluster page, in the above demo, it's `sg-01e7ab1320a77f1a9`.
 2. Open [Amazon VPC Page](https://us-west-2.console.aws.amazon.com/vpc/home), click on **`SecurityGroups`** on left bar. Find the EKS Security group: `eksctl-${PINOT_EKS_CLUSTER}-cluster/ClusterSharedNodeSecurityGroup.`
 
-![Amazon EKS ClusterSharedNodeSecurityGroup](<../../../.gitbook/assets/.unused/amazon_eks_cluster (1) (1) (4).png>)
+![Amazon EKS ClusterSharedNodeSecurityGroup](<../../.gitbook/assets/.unused/amazon_eks_cluster (1) (1) (4).png>)
 
 {% hint style="info" %}
 Ensure you are picking **ClusterShardNodeSecurityGroup**

@@ -81,7 +81,7 @@ The task only moves completed (`ONLINE`) segments of the real-time table. If the
 }
 ```
 
-The task fetches valid document IDs from servers to filter out stale records. This requires `snapshot` to not be set to `DISABLE`. See [upsert snapshot](../build-with-pinot/ingestion/upsert-and-dedup/upsert.md#snapshot-and-recovery) for details.
+The task fetches valid document IDs from servers to filter out stale records. This requires `snapshot` to not be set to `DISABLE`. See [upsert snapshot](../build-with-pinot/ingestion/upsert-and-dedup/upsert.md#enable-validdocids-snapshots-for-upsert-metadata-recovery) for details.
 
 4. Create the corresponding offline table.
 5. Enable the `PinotTaskManager` periodic task using one of the two methods described in [Auto-schedule](../basics/components/cluster/minion.md#auto-schedule).
