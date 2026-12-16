@@ -3721,21 +3721,21 @@
   "last_run_result": "partial",
   "last_run_id": "codex-hourly-20261216T041708Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-16T04:17:14Z",
-    "released_at": "2026-12-16T04:17:35Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261216T052109Z",
+    "status": "held",
+    "acquired_at": "2026-12-16T05:21:15Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-16T05:36:15Z",
     "prev_holder": "codex-hourly-20261216T041708Z"
   },
   "last_run_summary": "Skipped upstream PR #20577 (repository CI ruleset only). Docs PR #1244 remains pending.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-16T04:17:14Z",
-    "released_at": "2026-12-16T04:17:35Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261216T052109Z",
+    "status": "held",
+    "acquired_at": "2026-12-16T05:21:15Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-16T05:36:15Z",
     "prev_holder": "codex-hourly-20261216T041708Z"
   },
   "recent_runs": [
