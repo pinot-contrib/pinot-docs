@@ -25,6 +25,8 @@ VAR_SAMP(col)
 
 Returns the sample variance of a numeric column as `Double`. Sample variance uses Bessel's correction (divides by N-1 instead of N), making it an unbiased estimator when working with a sample of the population.
 
+From Apache Pinot 1.7.0, `VARIANCE` is an alias for `VAR_SAMP` ([#20414](https://github.com/apache/pinot/pull/20414)), as in PostgreSQL, Trino and Calcite. MySQL's `VARIANCE` is the population variance, so use [`VAR_POP`](varpop.md) for that.
+
 ```sql
 SELECT VAR_SAMP(responseTime) AS response_variance
 FROM apiMetrics
@@ -52,6 +54,8 @@ STDDEV_SAMP(col)
 ```
 
 Returns the sample standard deviation of a numeric column as `Double`. This is the square root of the sample variance.
+
+From Apache Pinot 1.7.0, `STDDEV` is an alias for `STDDEV_SAMP` ([#20414](https://github.com/apache/pinot/pull/20414)), as in PostgreSQL, Trino and Calcite. MySQL's `STDDEV` is the population standard deviation, so use [`STDDEV_POP`](stddevpop.md) for that.
 
 ```sql
 SELECT STDDEV_SAMP(revenue) AS revenue_stddev
