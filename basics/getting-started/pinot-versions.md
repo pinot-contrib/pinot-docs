@@ -9,7 +9,7 @@ description: Current Apache Pinot release version and how to pin versions in exa
 Know which Pinot version to use and how to pin versions in examples.
 
 {% hint style="warning" %}
-All code samples in the **Start Here** guide use `PINOT_VERSION=1.6.0`. If you are using a different version, set the variable accordingly before running any commands.
+All code samples in the **Start Here** guide use `PINOT_VERSION=1.6.1`. If you are using a different version, set the variable accordingly before running any commands.
 {% endhint %}
 
 This page is the single source of truth for version information across the Start Here guide and the wider documentation. When following tutorials or code samples, make sure the version you use matches your installed release.
@@ -18,16 +18,16 @@ This page is the single source of truth for version information across the Start
 
 | Artifact | Version |
 | --- | --- |
-| Apache Pinot binary | **1.6.0** |
-| Docker image | `apachepinot/pinot:1.6.0` |
-| Maven / Gradle clients | `1.6.0` |
+| Apache Pinot binary | **1.6.1** |
+| Docker image | `apachepinot/pinot:1.6.1` |
+| Maven / Gradle clients | `1.6.1` |
 
 ## Using PINOT\_VERSION in examples
 
 Most code samples in these docs set a `PINOT_VERSION` environment variable near the top of each snippet. Always verify that the value matches your installed version:
 
 ```bash
-export PINOT_VERSION=1.6.0
+export PINOT_VERSION=1.6.1
 
 # Then use ${PINOT_VERSION} in commands:
 docker pull apachepinot/pinot:${PINOT_VERSION}
@@ -45,13 +45,13 @@ Start Here pages never use the `latest` Docker tag. Always pin to a specific ver
 | --- | --- |
 | **Pinot 1.6.0+ services** | **JDK 25+** for build and runtime |
 | **Pinot 1.7.0+ Java/JDBC clients, common, and SPI libraries** | **Java 17+** |
-| **Pinot 1.6.0 Java/JDBC clients, common, and SPI libraries** | **Java 11+** |
+| **Pinot 1.6.x Java/JDBC clients, common, and SPI libraries** | **Java 11+** |
 | Pinot 1.0–1.5.x minimum | JDK 11 or higher required; follow the build/runtime guidance for that release |
 | JDK 8 support | Pinot **0.12.1** is the last version that supports JDK 8 |
 
 **Starting with Pinot 1.6.0:** services require **JDK 25 or later** to build and run. See the [1.6.0 upgrade notes](../../reference/releases/1.6.0.md#upgrade-notes-and-removals) before upgrading services.
 
-**Starting with Pinot 1.7.0:** upgrade your application JVM to **Java 17 or later** before adopting the 1.7.0 or later versions of `pinot-java-client`, `pinot-jdbc-client`, `pinot-common`, `pinot-spi`, `pinot-segment-spi`, or `pinot-timeseries-spi`. The 1.6.0 versions of these artifacts support Java 11. This library change does not change the JDK 25 minimum for services.
+**Starting with Pinot 1.7.0:** upgrade your application JVM to **Java 17 or later** before adopting the 1.7.0 or later versions of `pinot-java-client`, `pinot-jdbc-client`, `pinot-common`, `pinot-spi`, `pinot-segment-spi`, or `pinot-timeseries-spi`. The 1.6.x versions of these artifacts support Java 11. This library change does not change the JDK 25 minimum for services.
 
 ## Release links
 
