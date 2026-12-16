@@ -37,3 +37,13 @@ Matched all 92 first-parent merges after `2026-12-07T22:19:47Z` against the pagi
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
 
 Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: delivered.
+
+## 04:17 UTC — hourly check
+
+The paginated GitHub inventory matched all 93 first-parent merges after `2026-12-07T22:19:47Z`. One merge was new to the ledger.
+
+- Skipped [Apache Pinot #20577](https://github.com/apache/pinot/pull/20577): repository CI ruleset change only; no product docs update needed.
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
