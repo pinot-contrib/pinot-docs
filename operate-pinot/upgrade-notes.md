@@ -17,6 +17,12 @@ recommended component upgrade order, see
 
 ## Upcoming Release
 
+### Broker errors for queries subject to row-level security
+
+When row-level security applies, the broker can replace detailed query error messages with a generic message that includes a request ID. Query error responses keep their error codes. Use the error code for client-side handling instead of matching the message text. For troubleshooting, give the request ID to an operator with access to the broker logs.
+
+*Source: [PR #20560](https://github.com/apache/pinot/pull/20560)*
+
 ### Multi-stage plans return zero for empty SUM0 inputs
 
 When the multi-stage query plan uses `$SUM0`, the aggregate now returns `0` instead of `NULL` if no non-null values contribute. This can affect queries that the planner rewrites to use `$SUM0`; check saved queries or downstream consumers that expect a null result. Ordinary `SUM` retains its null-handling behavior.
