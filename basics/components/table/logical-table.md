@@ -33,20 +33,16 @@ For hybrid logical tables (containing both offline and realtime physical tables)
 
 ## Segment Pruning Optimization
 
-Pinot performs automatic cross-table segment pruning when querying logical tables. Instead of pruning segments independently for each physical table, segment pruning operates once across all physical tables collectively. This optimization is particularly beneficial for queries using ORDER BY with LIMIT, where the `SelectionQuerySegmentPruner` can now prune segments across the entire logical table.
+For eligible queries, Pinot can prune segments across a logical table rather than considering each physical table separately. For `ORDER BY` with `LIMIT`, the selection pruner uses the sort column's minimum and maximum values to skip segments that cannot contribute a top result.
 
 For example, with a logical table spanning three physical tables (US, EU, APAC), a query like:
 ```sql
 SELECT * FROM orders ORDER BY createdTime DESC LIMIT 10
 ```
 
-Previously, the pruner would prune segments within each physical table independently, potentially returning more segments than necessary. Now, pruning happens across all physical tables together, allowing the pruner to identify and return only the minimum set of segments needed to satisfy the query requirements.
+Pinot can skip a region's segments when their bounds prove that they cannot contain one of the ten newest orders. This optimization does not guarantee the smallest possible set of segments.
 
-**Key benefits:**
-- Improved query performance by reducing segments processed
-- Automatic optimization with no configuration changes required
-- Particularly effective for ORDER BY + LIMIT queries across logical tables
-- Single-table behavior remains unchanged
+On builds that include [Apache Pinot #20575](https://github.com/apache/pinot/pull/20575), ordinary selection pruning skips this optimization if any candidate segment may contain replaced or deleted rows, including queries over a mix of upsert and regular physical tables. With null handling enabled, Pinot keeps segments that may contain nulls in the sort column and does not count their rows toward the limit when deciding which other segments to skip.
 
 ## Logical Table Configuration
 
