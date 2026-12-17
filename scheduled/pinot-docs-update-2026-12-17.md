@@ -1,0 +1,11 @@
+# Pinot docs update — 2026-12-17 (UTC)
+
+## 00:26 UTC — hourly check
+
+The paginated GitHub inventory matched all 98 first-parent merges after `2026-12-07T22:19:47Z`. One merge was new to the ledger.
+
+- Skipped [Apache Pinot #20588](https://github.com/apache/pinot/pull/20588): updates Apache project release metadata only. The [1.6.1 release notes](https://github.com/pinot-contrib/pinot-docs/blob/latest/reference/releases/1.6.1.md) and installation docs already cover the release.
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z`. Slack: not sent; no new docs PRs.
