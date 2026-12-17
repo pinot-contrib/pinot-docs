@@ -836,3 +836,4 @@
 - 2026-12-16T22:21:43.914Z — No new upstream merges. Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: not sent.
 - 2026-12-16T23:24:14.831Z — No new upstream merges. Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: not sent.
 - 2026-12-17T00:26:15.398Z — Skipped upstream PR #20588 (release metadata only; 1.6.1 docs already current). Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: not sent.
+- 2026-12-17T01:27:45.645Z — No new upstream merges. Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: not sent.
