@@ -107,3 +107,14 @@ No new upstream merges. The paginated GitHub inventory matched all 100 first-par
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
 
 Shared checkpoint: `2026-12-07T22:19:47Z` (unchanged because #1244 is pending). Slack: not sent; no new docs PRs.
+
+## 13:25 UTC — hourly check
+
+The paginated GitHub inventory matched all 102 first-parent merges after `2026-12-07T22:19:47Z`. Two merges were new to the ledger.
+
+- Skipped [Apache Pinot #20599](https://github.com/apache/pinot/pull/20599): Updates the Maven org.json dependency version only; no Pinot user-facing configuration, API, or procedure changed.
+- Skipped [Apache Pinot #20598](https://github.com/apache/pinot/pull/20598): Updates the Maven HttpClient 5 dependency version only; no Pinot user-facing configuration, API, or procedure changed.
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z` (unchanged because #1244 is pending). Slack: not sent; no new docs PRs.
