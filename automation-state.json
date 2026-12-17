@@ -6,12 +6,12 @@
   "bootstrapped_from_migrated_checkpoint": true,
   "bootstrap_run_utc": "2026-10-27T00:20:00Z",
   "most_recent_completed_pair": {
-    "upstream_pr": 20559,
-    "upstream_url": "https://github.com/apache/pinot/pull/20559",
-    "docs_pr": 1282,
-    "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1282",
+    "upstream_pr": 20581,
+    "upstream_url": "https://github.com/apache/pinot/pull/20581",
+    "docs_pr": 1286,
+    "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1286",
     "decision": "docs_created",
-    "note": "Documented the offline upsert quickstart with the visible latest orders and the unfiltered row count."
+    "note": "Documented requester-aware materialized-view refresh authorization for access-control providers and custom broker handlers."
   },
   "processed_prs": {
     "20588": {
@@ -3758,28 +3758,43 @@
       "upstream_merge_sha": "5811924c9aa50b5706a85a8864a3a42691942997",
       "upstream_url": "https://github.com/apache/pinot/pull/20420",
       "note": "Only a pom.xml version bump: com.github.luben:zstd-jni from 1.5.7-29 to 1.6.0-1. No change to documented Pinot configuration, API, or operator workflow."
+    },
+    "20581": {
+      "decision": "docs_created",
+      "merged_at": "2026-12-17T02:02:42Z",
+      "upstream_merge_sha": "5c4ab02995c72ab931b1206fac0c99d51e972d3b",
+      "upstream_url": "https://github.com/apache/pinot/pull/20581",
+      "note": "Documented requester-aware materialized-view refresh authorization for access-control providers and custom broker handlers.",
+      "docs_pr": 1286,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1286",
+      "docs_head_sha": "8a337eedd78df6eba6cd1c6b4463ff70ef8a427c",
+      "creation_run_id": "codex-hourly-20261217T023116Z",
+      "creation_slack_status": "delivered",
+      "docs_merged_at": "2026-12-17T02:35:36Z",
+      "docs_merge_sha": "dd7b98ec4b02f35b02446609982dcae7ede83bff",
+      "upstream_comment": "https://github.com/apache/pinot/pull/20581#issuecomment-7792994457"
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
   "last_run_result": "partial",
-  "last_run_id": "codex-hourly-20261217T012745Z",
+  "last_run_id": "codex-hourly-20261217T023116Z",
   "lock": {
-    "holder": "codex-hourly-20261217T023116Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-17T02:31:41Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-17T02:46:41Z",
-    "prev_holder": "codex-hourly-20261217T012745Z"
+    "released_at": "2026-12-17T02:36:36Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261217T023116Z"
   },
-  "last_run_summary": "No new upstream merges. Docs PR #1244 remains pending.",
+  "last_run_summary": "Created and merged docs PR #1286 for upstream #20581; posted the upstream link. Docs PR #1244 remains pending.",
   "run_history_note": "",
   "lease": {
-    "holder": "codex-hourly-20261217T023116Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-17T02:31:41Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-17T02:46:41Z",
-    "prev_holder": "codex-hourly-20261217T012745Z"
+    "released_at": "2026-12-17T02:36:36Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261217T023116Z"
   },
   "recent_runs": [
     {
@@ -10470,9 +10485,29 @@
       ],
       "checkpoint": "2026-12-07T22:19:47Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261217T023116Z",
+      "started_utc": "2026-12-17T02:31:16.312Z",
+      "finished_utc": "2026-12-17T02:36:36Z",
+      "result": "partial",
+      "new_prs": [
+        20581
+      ],
+      "docs_prs_created": [
+        1286
+      ],
+      "docs_prs_merged": [
+        1286
+      ],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "delivered"
     }
   ],
-  "last_run_note": "Reconciled 98 upstream merges; checkpoint 2026-12-07T22:19:47Z. Slack: not sent.",
+  "last_run_note": "Reconciled 99 upstream merges; checkpoint 2026-12-07T22:19:47Z. Slack: delivered.",
   "run_log": [
     {
       "run_id": "run-20261107T100112Z-opus48-875",
@@ -17356,6 +17391,26 @@
       ],
       "checkpoint": "2026-12-07T22:19:47Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261217T023116Z",
+      "started_utc": "2026-12-17T02:31:16.312Z",
+      "finished_utc": "2026-12-17T02:36:36Z",
+      "result": "partial",
+      "new_prs": [
+        20581
+      ],
+      "docs_prs_created": [
+        1286
+      ],
+      "docs_prs_merged": [
+        1286
+      ],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "delivered"
     }
   ],
   "run_history": [
@@ -24276,20 +24331,46 @@
       ],
       "checkpoint": "2026-12-07T22:19:47Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261217T023116Z",
+      "started_utc": "2026-12-17T02:31:16.312Z",
+      "finished_utc": "2026-12-17T02:36:36Z",
+      "result": "partial",
+      "new_prs": [
+        20581
+      ],
+      "docs_prs_created": [
+        1286
+      ],
+      "docs_prs_merged": [
+        1286
+      ],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "delivered"
     }
   ],
   "last_run": {
-    "run_id": "codex-hourly-20261217T012745Z",
-    "started_utc": "2026-12-17T01:27:45.645Z",
-    "finished_utc": "2026-12-17T01:30:18Z",
+    "run_id": "codex-hourly-20261217T023116Z",
+    "started_utc": "2026-12-17T02:31:16.312Z",
+    "finished_utc": "2026-12-17T02:36:36Z",
     "result": "partial",
-    "new_prs": [],
-    "docs_prs_created": [],
-    "docs_prs_merged": [],
+    "new_prs": [
+      20581
+    ],
+    "docs_prs_created": [
+      1286
+    ],
+    "docs_prs_merged": [
+      1286
+    ],
     "pending_docs_prs": [
       1244
     ],
     "checkpoint": "2026-12-07T22:19:47Z",
-    "slack_status": "not_sent_no_new_docs_prs"
+    "slack_status": "delivered"
   }
 }
