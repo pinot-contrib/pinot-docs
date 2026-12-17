@@ -18,9 +18,9 @@ SSE is the default because it has lower overhead for the most common Pinot workl
 | --- | --- | --- |
 | Basic filtering, projection, aggregation | SSE | Lowest overhead; simple scatter-gather model |
 | `GROUP BY GROUPING SETS`, `ROLLUP`, `CUBE`, `GROUPING()`, or `GROUPING_ID()` | SSE or MSE | Supported by both engines; use MSE when the query also needs multi-stage features |
-| JOINs | MSE | JOIN support requires the multi-stage engine |
+| [SQL joins](joins.md) | MSE | Supports distributed joins, including [`FULL OUTER JOIN`](joins.md#full-join), between fact and dimension tables or two fact tables |
 | Window functions | MSE | Window functions require multi-stage execution |
-| Colocated or partitioned joins | MSE | These are multi-stage patterns |
+| Colocated or partitioned joins | MSE | Pinot can [partition inputs at query time](multi-stage-query/join-strategies/query-time-partition-join-strategy.md) or use [colocation](multi-stage-query/join-strategies/colocated-join-strategy.md) to reduce data movement |
 | Complex operator trees or advanced SQL | MSE | Built for distributed query planning |
 
 ## Single-stage engine (SSE)
