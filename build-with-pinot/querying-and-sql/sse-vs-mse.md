@@ -123,14 +123,14 @@ Size joins so that the build side of each hash join (the right input) is the sma
 
 ### Choosing a join approach
 
-Pinot supports several ways to combine data from more than one table. Choose based on query shape and freshness requirements:
+MSE is the most general way to join data in Pinot. It supports distributed joins between tables of any type, with no changes to your ingestion pipeline. Start with an MSE join, and use a more specific approach when your tables or workload call for it:
 
-| Approach | Use when |
-| --- | --- |
-| Denormalize at ingestion, for example with a stream processor | The same enrichment is needed on every query and the joined attributes rarely change |
-| [Lookup join](multi-stage-query/join-strategies/lookup-join-strategy.md) with a dimension table | You enrich a fact table with attributes from a small dimension table that changes independently |
-| MSE join with a [colocated](multi-stage-query/join-strategies/colocated-join-strategy.md) or [partitioned](multi-stage-query/join-strategies/query-time-partition-join-strategy.md) strategy | You run interactive joins between fact tables, or between fact tables and large dimension tables, with selective filters |
-| External engine such as Trino or Spark | You run batch or ETL-style joins that scan most of several large tables |
+| Order | Approach | Use when |
+| --- | --- | --- |
+| 1. Default | MSE join | You join fact tables with each other or with large dimension tables. Filter each input first, and use a [colocated join](multi-stage-query/join-strategies/colocated-join-strategy.md) if the tables are partitioned on the join key. Otherwise, the planner chooses a strategy such as a [query-time partition join](multi-stage-query/join-strategies/query-time-partition-join-strategy.md) |
+| 2. If a dimension table exists | MSE [lookup join](multi-stage-query/join-strategies/lookup-join-strategy.md) | The right side is a [dimension table](../ingestion/batch-ingestion/dim-table.md) replicated to every server. The join runs in MSE without shuffling the fact table |
+| 3. Fallback | Denormalize at ingestion, for example with a stream processor | An MSE join can't meet your latency or concurrency target, and the joined attributes rarely change |
+| 3. Fallback | External engine such as Trino or Spark | You run batch or ETL-style joins that scan most of several large tables, or whose intermediate results don't fit in memory |
 
 ### Null handling
 
