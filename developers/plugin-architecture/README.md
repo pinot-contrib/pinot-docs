@@ -185,6 +185,10 @@ segment/index extensions.
 
 For custom forward indexes, make `ForwardIndexReaderContext.close()` idempotent: calling it more than once must not release the same resource twice. The query task closes any reader contexts that are still registered when it ends, including on cancellation, timeout, or before the reader reaches the end of the scan.
 
+Treat the inputs to `IndexType.createIndexHandler(...)` as read-only. During a reload check or a reload, Pinot can share the column index-config map and schema across handlers. The map includes empty configs for segment columns not covered by the table config, such as virtual columns.
+
+For forward-index extensions, `ForwardIndexConfig.getDefault(...)` can return a shared instance, and the map returned by `getConfigs()` is read-only. If you need to change entries, copy the map into a mutable map and pass that copy to a builder for a new config.
+
 The current `latest` branch also tightens the `JsonIndexReader` contract for
 custom JSON index readers and any code that calls the SPI directly:
 `getMatchingDocIds(...)` now returns `ImmutableRoaringBitmap`, and Pinot treats
