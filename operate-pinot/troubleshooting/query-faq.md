@@ -12,6 +12,16 @@ This is a list of questions frequently asked in our troubleshooting channel on S
 
 ## Querying
 
+### Does Apache Pinot support FULL OUTER JOIN?
+
+Yes. The [multi-stage engine (MSE)](../../build-with-pinot/querying-and-sql/sse-vs-mse.md#how-to-enable-mse) supports both `FULL JOIN` and `FULL OUTER JOIN`. Put `SET useMultistageEngine = true;` before your query. See the [full outer join example](../../build-with-pinot/querying-and-sql/joins.md#full-join).
+
+### Do I need a star-tree index or colocated tables to join two fact tables?
+
+No. For an equality join, Pinot can [partition both inputs by the join keys at query time](../../build-with-pinot/querying-and-sql/multi-stage-query/join-strategies/query-time-partition-join-strategy.md). Colocation can reduce network traffic. A [star-tree index](../../build-with-pinot/indexing/star-tree-index.md) speeds up eligible aggregations.
+
+If a large join exceeds a row limit, check the size of the hash table and the number of matching pairs. See [join and window overflow controls](../production-guides/run-multi-stage-engine-in-production.md#join-and-window-overflow-controls).
+
 ### I get the following error when running a query, what does it mean?
 
 ```json

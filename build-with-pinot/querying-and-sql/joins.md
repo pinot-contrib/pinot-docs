@@ -1,17 +1,16 @@
 ---
 description: >-
-  Pinot supports JOINs, including left, right, full, semi, anti, lateral, and
-  equi JOINs. Use JOINs to connect two table to generate a unified view, based
-  on a related column between the tables.
+  Apache Pinot's multi-stage engine supports distributed SQL joins, including
+  FULL OUTER JOIN. See examples of inner, outer, cross, semi, anti, and ASOF joins.
 ---
 
 # JOINs
 
-This page explains the syntax used to write join. In order to get a more in deep knowledge of how joins work it is recommended to read [Optimizing joins](multi-stage-query/optimizing-joins.md) and also [this blog](https://startree.ai/resources/query-time-joins-in-apache-pinot-1-0) from Star Tree.
+Use the [multi-stage engine (MSE)](sse-vs-mse.md#how-to-enable-mse) to join two fact tables, such as orders and payments, or a fact table and a dimension table, such as orders and customers. For a list of supported joins, see the [SQL reference](sql-reference.md#joins-mse-only).
 
-{% hint style="info" %}
-**Important:** To query using JOINs, you must [use Pinot's multi-stage engine (MSE).](../../build-with-pinot/querying-and-sql/sse-vs-mse.md)
-{% endhint %}
+For an equality join, Pinot can [partition both inputs by the join keys](multi-stage-query/join-strategies/query-time-partition-join-strategy.md) at query time. You can run the join without colocating the tables or building a star-tree index.
+
+See [Optimizing joins](multi-stage-query/optimizing-joins.md) for ways to reduce data movement and memory use, and [Query-time joins in Apache Pinot 1.0](https://startree.ai/resources/query-time-joins-in-apache-pinot-1-0/) for background.
 
 ## INNER JOIN
 
@@ -78,18 +77,27 @@ ON table1.matching_column = table2.matching_column;
 
 ## FULL JOIN
 
-A full join returns all values from both relations, appending NULL values on the side that does not have a match. It is also referred to as a full outer join.
+`FULL JOIN` and `FULL OUTER JOIN` are equivalent. Pinot returns every matching pair and keeps unmatched rows from both inputs, filling in `NULL` for the missing side. Pinot added full joins in [0.12.0](../../reference/releases/0.12.0.md#new-join-semantics-support).
 
-### **Syntax:**
+For example, reconcile orders and payments by order ID. Order 1 has no payment, order 2 has a matching payment, and the payment for order 3 has no matching order.
 
 {% code overflow="wrap" %}
 ```sql
-SELECT table1.column1,table1.column2,table2.column1,....
-FROM table1 
-FULL JOIN table2
-ON table1.matching_column = table2.matching_column;
+SET useMultistageEngine = true;
+
+SELECT o.order_id, p.order_id AS payment_order_id
+FROM (VALUES (1), (2)) AS o(order_id)
+FULL OUTER JOIN (VALUES (2), (3)) AS p(order_id)
+  ON o.order_id = p.order_id
+ORDER BY COALESCE(o.order_id, p.order_id);
 ```
 {% endcode %}
+
+| order_id | payment_order_id |
+| --- | --- |
+| 1 | `NULL` |
+| 2 | 2 |
+| `NULL` | 3 |
 
 ## CROSS JOIN
 
