@@ -358,7 +358,7 @@ For multi-value (MV) columns the following invariants cannot be maintained after
 We will work on removing the second invariant in the future.
 {% endhint %}
 
-Examples of queries which will fail after disabling the forward index for an example column, `columnA`, can be found below:
+The examples below show which queries need a forward index on `columnA` and which can use other indexes.
 
 ### Select
 
@@ -416,12 +416,14 @@ FROM myTable
 
 ### Distinct
 
-Forward index disabled columns cannot be present in the `SELECT DISTINCT` clause.
+In single-stage query execution on builds that include [Apache Pinot #20561](https://github.com/apache/pinot/pull/20561), `SELECT DISTINCT` on one column can work without a forward index. If the dictionary alone cannot answer the query, Pinot can use the column's dictionary and inverted index, provided the query allows use of that index. This path does not require `useIndexBasedDistinctOperator=true`.
 
-```
+```sql
 SELECT DISTINCT columnA
 FROM myTable
 ```
+
+This exception does not extend to ordinary projections or multi-column `DISTINCT` queries.
 
 ### Range Queries
 

@@ -302,6 +302,8 @@ The threshold bounds only the combined server-level table. Each segment can stil
 | **jsonIndexDistinctSkipMissingPath** | Only applies to `JsonIndexDistinctOperator`. When `true`, Pinot skips missing-path handling for index-based `SELECT DISTINCT jsonExtractIndex(...)`: it does not add the 4-arg default, does not add `NULL` when null handling is enabled, and does not throw `Illegal Json Path` when some matching docs do not contain the extracted path. The result contains only values returned by the JSON index lookup. Requires `useIndexBasedDistinctOperator=true`. | `false` (use the 4-arg default when present; otherwise add `NULL` with null handling enabled, or throw `Illegal Json Path`) |
 | **invertedIndexDistinctCostRatio** | Overrides the cost heuristic for `InvertedIndexDistinctOperator`. Pinot chooses the bitmap inverted-index path when `dictionaryCardinality * costRatio <= filteredDocCount`. Set this option to `0` to force the bitmap inverted-index path whenever the filter matches at least one row. Requires `useIndexBasedDistinctOperator=true`. | `null/empty` (use the built-in cardinality-based heuristic) |
 
+On builds that include [Apache Pinot #20561](https://github.com/apache/pinot/pull/20561), the [single-column inverted-index fallback for a disabled forward index](../../indexing/forward-index.md#distinct) does not require `useIndexBasedDistinctOperator`. The cost ratio does not apply to that fallback, because there is no forward index to scan. JSON-index DISTINCT still requires the option.
+
 ### DISTINCT Early-Termination (Single-Stage Execution)
 
 | Key | Description | Default Behavior |
