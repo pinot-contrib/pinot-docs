@@ -1,43 +1,39 @@
 ---
-description: Understand the differences between the single-stage engine (SSE) and multi-stage engine (MSE) and when to use each.
+description: >-
+  Apache Pinot supports distributed SQL joins, including FULL OUTER JOIN, with
+  the multi-stage engine. Learn when to use each query engine.
 ---
 
 # Query Engines (SSE vs MSE)
 
-Pinot ships two supported query engines. The **single-stage engine (SSE)** uses a scatter-gather model and is the default for simple analytic queries. The **multi-stage engine (MSE)** supports distributed joins, window functions, subqueries, set operations, and many advanced SQL operations, including `GROUPING SETS`, `ROLLUP`, `CUBE`, `GROUPING()`, and `GROUPING_ID()`.
+**Apache Pinot supports distributed SQL joins** through its **multi-stage engine (MSE)**. Supported [join types](joins.md) include `INNER JOIN`, `LEFT JOIN`, `RIGHT JOIN`, and [`FULL OUTER JOIN`](joins.md#full-join).
 
-SSE is the default because it has lower overhead for the most common Pinot workloads; that default does not imply that MSE is experimental. MSE is Pinot's supported engine for queries that require relational operators beyond simple scatter-gather execution.
-
-{% hint style="info" %}
-**Timeline:** MSE was first introduced as an experimental feature (the "v2 query engine") in Pinot 0.11.0 and became production-ready in Pinot 1.0.0. Subsequent releases added null handling (1.1.0), performance improvements, and features such as [Lite Mode](multi-stage-query/multistage-lite-mode.md) (1.4.0). You may still see references to "v1" and "v2" in configuration properties such as `useMultistageEngine`.
-{% endhint %}
+The **single-stage engine (SSE)** is the default for simple queries. It has lower overhead for filtering, grouping, and aggregating data from a single table.
 
 ## Quick decision
 
 | If your query needs… | Use | Why |
 | --- | --- | --- |
-| Basic filtering, projection, aggregation | SSE | Lowest overhead; simple scatter-gather model |
-| `GROUP BY GROUPING SETS`, `ROLLUP`, `CUBE`, `GROUPING()`, or `GROUPING_ID()` | SSE or MSE | Supported by both engines; use MSE when the query also needs multi-stage features |
-| [SQL joins](joins.md) | MSE | Supports distributed joins, including [`FULL OUTER JOIN`](joins.md#full-join), between fact and dimension tables or two fact tables |
-| Window functions | MSE | Window functions require multi-stage execution |
-| Colocated or partitioned joins | MSE | Pinot can [partition inputs at query time](multi-stage-query/join-strategies/query-time-partition-join-strategy.md) or use [colocation](multi-stage-query/join-strategies/colocated-join-strategy.md) to reduce data movement |
-| Complex operator trees or advanced SQL | MSE | Built for distributed query planning |
+| SQL joins | MSE | MSE can join two fact tables or a fact table and a dimension table at query time |
+| Window functions, subqueries, or set operations | MSE | MSE distributes work across multiple stages |
+| Filtering, projection, or aggregation on one table | SSE | SSE handles these operations with lower overhead |
+| `GROUPING SETS`, `ROLLUP`, `CUBE`, `GROUPING()`, or `GROUPING_ID()` | SSE or MSE | Choose MSE if the query also needs joins or other multi-stage features |
+
+## Joins and data movement
+
+MSE can use existing indexes and [segment pruning](../../operate-pinot/tuning/segment-pruning.md) when reading each table. For an equality join, Pinot can [partition the inputs at query time](multi-stage-query/join-strategies/query-time-partition-join-strategy.md).
+
+If both tables are partitioned the same way on the join key and matching partitions reside on the same servers, a [colocated join](multi-stage-query/join-strategies/colocated-join-strategy.md) can avoid shuffling either input across the network.
+
+For an outer join, moving a filter from `WHERE` to `ON` can change which unmatched rows appear in the result. See [Optimizing joins](multi-stage-query/optimizing-joins.md) for guidance on filtering and [Join strategies](multi-stage-query/join-strategies/README.md) for data distribution options.
 
 ## Single-stage engine (SSE)
 
-The single-stage engine uses a scatter-gather execution model. The broker receives a query, fans it out to the relevant servers, each server processes its local segments, and the broker merges the partial results.
+The broker sends the query to the relevant servers. Each server processes its local segments, and the broker merges the partial results.
 
 ![](<../../.gitbook/assets/Multi-Stage-Pinot-Query-Engine-v1 (2).png>)
 
 *Single-stage query engine (SSE)*
-
-**Choose SSE when:**
-
-- The query is a plain scatter-gather read over one or more tables
-- You only need functions available in both engines
-- You want the lowest conceptual and operational overhead
-
-SSE is the default fit for the most common Pinot workloads: filter, project, group, and aggregate.
 
 ### Grouping sets
 
@@ -51,33 +47,15 @@ can return an error or incorrect result.
 
 ## Multi-stage engine (MSE)
 
-The multi-stage engine decouples the data exchange layer from the query engine layer. It breaks queries into multiple sub-plans ("stages") that run across different sets of servers.
+MSE has been production-ready since Pinot 1.0.0. [Enable MSE](#how-to-enable-mse) for queries that use joins, window functions, subqueries, or set operations.
 
 ![](<../../.gitbook/assets/Multi-Stage-Query-Engine-2 (2).png>)
 
 *Multi-stage query execution model*
 
-**Choose MSE when:**
-
-- You need `JOIN`, window functions, subqueries, or grouping sets with other multi-stage features
-- You need distributed query execution with intermediate stages
-- You are running complex ANSI SQL
-
-**Workloads better served by SSE or external query engines:**
-
-- Large-scale, long-running queries that scan entire datasets — MSE executes in-memory without spill-to-disk, so very large intermediate result sets can exceed available memory
-- Heavy ETL-style joins across many tables — consider an external engine such as Trino or Spark for batch-oriented workloads
-- Simple scatter-gather queries (filter, aggregate, top-K) — SSE handles these with lower overhead
-
 ### How queries are processed
 
-Pinot breaks the query into stages connected in a tree structure:
-
-1. **Leaf stages** — read from tables and send data to the next stage
-2. **Intermediate stages** — process data (e.g., perform joins) and pass results along
-3. **Root stage** — sends final results to the client
-
-Each stage is assigned a parallelism level, and multiple servers execute that stage in parallel.
+MSE divides the query into [stages](multi-stage-query/understanding-stages.md). [Leaf stages](multi-stage-query/operator-types/leaf.md) read data from local segments. Intermediate stages perform operations such as joins and aggregations. The broker returns the final results.
 
 ### Null handling
 
@@ -125,7 +103,7 @@ The function index uses an engine column to indicate availability:
 
 ## Running MSE in production
 
-For operational guidance on resource planning, guardrails, and known limitations when running MSE in production, see [Run the Multi-Stage Engine in Production](../../operate-pinot/production-guides/run-multi-stage-engine-in-production.md).
+For memory limits, resource planning, and workload isolation, see [Run the Multi-Stage Engine in Production](../../operate-pinot/production-guides/run-multi-stage-engine-in-production.md). For queries with small, bounded inputs, see [MSE Lite Mode](multi-stage-query/multistage-lite-mode.md).
 
 {% embed url="https://www.youtube.com/watch?v=wbo_vPVIBkA" fullWidth="false" %}
 Apache Pinot 1.0 Multi-Stage Query Engine overview
