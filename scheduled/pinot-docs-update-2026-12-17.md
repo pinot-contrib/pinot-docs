@@ -26,3 +26,12 @@ The paginated GitHub inventory matched all 99 first-parent merges after `2026-12
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
 
 Shared checkpoint: `2026-12-07T22:19:47Z` (unchanged because #1244 is pending). Slack: delivered.
+
+## 03:30 UTC — hourly check
+
+The paginated GitHub inventory matched all 100 first-parent merges after `2026-12-07T22:19:47Z`. One merge was new to the ledger.
+
+- Skipped [Apache Pinot #20587](https://github.com/apache/pinot/pull/20587): updates the controller UI's Vite development dependency and lockfile only. No Pinot user-facing contract changed.
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z` (unchanged because #1244 is pending). Slack: not sent; no new docs PRs.

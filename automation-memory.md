@@ -838,3 +838,4 @@
 - 2026-12-17T00:26:15.398Z — Skipped upstream PR #20588 (release metadata only; 1.6.1 docs already current). Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: not sent.
 - 2026-12-17T01:27:45.645Z — No new upstream merges. Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: not sent.
 - 2026-12-17T02:31:16.312Z — Created and merged docs PR #1286 for upstream #20581; posted the upstream link. Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: delivered.
+- 2026-12-17T03:30:47.424Z — Skipped upstream PR #20587 (controller UI build dependency only). Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: not sent.
