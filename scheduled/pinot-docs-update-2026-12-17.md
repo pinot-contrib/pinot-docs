@@ -158,3 +158,12 @@ No new upstream merges. The paginated GitHub inventory matched all 102 first-par
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
 
 Shared checkpoint: `2026-12-07T22:19:47Z` (unchanged because #1244 is pending). Slack: not sent; no new docs PRs.
+
+## 19:05 UTC — hourly check
+
+The paginated GitHub inventory matched all 103 first-parent merges after `2026-12-07T22:19:47Z`. One merge was new to the ledger.
+
+- [Apache Pinot #20474](https://github.com/apache/pinot/pull/20474) → [Docs #1287](https://github.com/pinot-contrib/pinot-docs/pull/1287): Documented shared index-handler configuration inputs and the read-only forward-index config map for custom plugins. Local validation passed. All four hosted checks passed; the PR was squash-merged and the [upstream link was posted](https://github.com/apache/pinot/pull/20474#issuecomment-7817526648).
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z` (unchanged because #1244 is pending). Slack: delivered.
