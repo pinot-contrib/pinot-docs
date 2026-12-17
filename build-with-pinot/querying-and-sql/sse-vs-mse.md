@@ -21,6 +21,8 @@ SSE is the default because it has lower overhead for the most common Pinot workl
 | [SQL joins](joins.md) | MSE | Supports distributed joins, including [`FULL OUTER JOIN`](joins.md#full-join), between fact and dimension tables or two fact tables |
 | Window functions | MSE | Window functions require multi-stage execution |
 | Colocated or partitioned joins | MSE | Pinot can [partition inputs at query time](multi-stage-query/join-strategies/query-time-partition-join-strategy.md) or use [colocation](multi-stage-query/join-strategies/colocated-join-strategy.md) to reduce data movement |
+| Fact-to-dimension enrichment | MSE | A [lookup join](multi-stage-query/join-strategies/lookup-join-strategy.md) against a [dimension table](../ingestion/batch-ingestion/dim-table.md) runs without shuffling the fact table |
+| Joins, subqueries, or window functions at high QPS over bounded data | MSE with [Lite Mode](multi-stage-query/multistage-lite-mode.md) | Scatter-gather execution with a cap on rows per leaf stage |
 | Complex operator trees or advanced SQL | MSE | Built for distributed query planning |
 
 ## Single-stage engine (SSE)
@@ -65,19 +67,70 @@ The multi-stage engine decouples the data exchange layer from the query engine l
 
 **Workloads better served by SSE or external query engines:**
 
-- Large-scale, long-running queries that scan entire datasets — MSE executes in-memory without spill-to-disk, so very large intermediate result sets can exceed available memory
-- Heavy ETL-style joins across many tables — consider an external engine such as Trino or Spark for batch-oriented workloads
-- Simple scatter-gather queries (filter, aggregate, top-K) — SSE handles these with lower overhead
+- Simple scatter-gather queries (filter, aggregate, top-K): SSE handles these with lower overhead.
+- Large-scale, long-running queries that scan entire datasets without selective filters: MSE keeps intermediate results in memory (see [Memory model](#memory-model)).
+- Heavy ETL-style joins across many large tables: consider an external engine such as Trino or Spark for batch-oriented workloads.
 
 ### How queries are processed
 
-Pinot breaks the query into stages connected in a tree structure:
+Pinot breaks the query into [stages](multi-stage-query/understanding-stages.md) connected in a tree structure:
 
-1. **Leaf stages** — read from tables and send data to the next stage
-2. **Intermediate stages** — process data (e.g., perform joins) and pass results along
-3. **Root stage** — sends final results to the client
+1. **Leaf stages**: run on the servers that host the table's segments. They scan, filter, project, and partially aggregate data, then send the results to the next stage.
+2. **Intermediate stages**: process data received from other stages, for example joins, final aggregations, window functions, and sorts.
+3. **Root stage**: runs on the broker and returns final results to the client.
 
-Each stage is assigned a parallelism level, and multiple servers execute that stage in parallel.
+Each stage is assigned a parallelism level, and multiple workers execute that stage in parallel.
+
+### What MSE keeps from the single-stage engine
+
+MSE does not replace Pinot's segment-level execution; it builds on it. A leaf stage is executed by a [leaf operator](multi-stage-query/operator-types/leaf.md) that compiles the leaf part of the plan into a single-stage query and runs it on the server's segments. As a result:
+
+- **Indexes apply in the leaf stage.** Filters, projections, and aggregations pushed down to the leaf stage can use the same indexes and optimizations as SSE, including inverted, sorted, and range indexes. Filters that are *not* pushed down are evaluated in intermediate stages, which have no access to segments or indexes. See [how to know if indexes are used](multi-stage-query/operator-types/filter.md#how-to-know-if-indexes-are-used).
+- **Segment pruning applies in the leaf stage.** Servers prune segments as they do for SSE. Brokers also prune segments and servers before dispatching leaf stages when [broker pruning](query-execution-controls/query-options.md#broker-pruning) is enabled, which is the default. This includes the inputs of [colocated joins](multi-stage-query/join-strategies/colocated-join-strategy.md). See [Segment Pruning](../../operate-pinot/tuning/segment-pruning.md).
+- **Write join queries so filters reach the leaf stage.** Filter each table before joining, project only the columns you need, and check the plan with [`EXPLAIN PLAN FOR`](multi-stage-query/explain-plan-1.md). A filter that appears above a `PinotLogicalExchange` in the plan was not pushed down. See [Optimizing Joins](multi-stage-query/optimizing-joins.md).
+
+### Joins and data movement
+
+Moving rows between servers is what makes a join more expensive than a single-table query. Pinot offers several [join strategies](multi-stage-query/join-strategies/README.md). Choose one based on how your tables are laid out:
+
+| Strategy | Shuffle | When it applies | How to use it |
+| --- | --- | --- | --- |
+| [Lookup join](multi-stage-query/join-strategies/lookup-join-strategy.md) | None | The right side is a [dimension table](../ingestion/batch-ingestion/dim-table.md) replicated to every server | `joinOptions(join_strategy='lookup')` hint |
+| [Colocated join](multi-stage-query/join-strategies/colocated-join-strategy.md) | None | Both tables are partitioned on the join key with the same partition function and their partitions are colocated | Opt-in by broker config or query option |
+| [Query-time partition join](multi-stage-query/join-strategies/query-time-partition-join-strategy.md) | Both sides, by join key: about `count(left) + count(right)` rows | Equi-joins between tables without compatible partitioning | Chosen by the planner |
+| [Random + broadcast join](multi-stage-query/join-strategies/random-+-broadcast-join-strategy.md) | Right side copied to every worker: up to `count(left) + count(right) × workers` rows | Joins without an equality condition, or when the right side is much smaller than the left | Chosen by the planner when no partitioned strategy applies; can be requested with `joinOptions(join_strategy='dynamic_broadcast')` or distribution hints |
+
+For low-latency joins on large fact tables, design the tables so a lookup or colocated join applies. Strategies that shuffle data scale out, but they add network transfer and memory use in proportion to the rows that cross the network. Always filter before the join.
+
+### Latency and concurrency
+
+MSE has more per-query overhead than SSE: the broker plans the query, dispatches stages to workers, and stages exchange data through in-memory or gRPC mailboxes. The overhead depends on the query shape:
+
+- Queries with no shuffle, such as lookup joins, colocated joins, and single-table queries, stay closest to SSE latency.
+- Queries that shuffle data pay for the transfer of every row that crosses the network. Their latency grows with the size of the filtered inputs.
+- For high-QPS workloads that need MSE features over bounded data, [Lite Mode](multi-stage-query/multistage-lite-mode.md) runs MSE in a scatter-gather style and caps the rows that each leaf stage returns.
+
+Measure each query's latency with [stage stats](multi-stage-query/understanding-stage-stats.md) before you put it into production. Use [workload isolation](../../operate-pinot/production-guides/run-multi-stage-engine-in-production.md#workload-isolation) so heavy joins don't compete with latency-sensitive traffic.
+
+### Memory model
+
+MSE keeps intermediate data in memory and does not spill to disk. This includes join hash tables and the data waiting in mailboxes. A query whose intermediate results do not fit in memory fails instead of slowing down. Pinot provides guardrails so that such a query fails quickly and predictably instead of affecting the rest of the cluster:
+
+- `maxRowsInJoin` caps the size of a join's hash table and its output. The default is 1,048,576 rows. With the default `joinOverflowMode=THROW`, a query that exceeds the cap fails. With `BREAK`, it returns partial results and reports that the limit was reached. See [join hints](multi-stage-query/operator-types/hash_join.md#hints).
+- Query timeouts, thread limits, quotas, and workload isolation bound the resources that any single query can use.
+
+Size joins so that the build side of each hash join (the right input) is the smaller, filtered relation. For guardrail settings and capacity guidance, see [Run the Multi-Stage Engine in Production](../../operate-pinot/production-guides/run-multi-stage-engine-in-production.md).
+
+### Choosing a join approach
+
+Pinot supports several ways to combine data from more than one table. Choose based on query shape and freshness requirements:
+
+| Approach | Use when |
+| --- | --- |
+| Denormalize at ingestion, for example with a stream processor | The same enrichment is needed on every query and the joined attributes rarely change |
+| [Lookup join](multi-stage-query/join-strategies/lookup-join-strategy.md) with a dimension table | You enrich a fact table with attributes from a small dimension table that changes independently |
+| MSE join with a [colocated](multi-stage-query/join-strategies/colocated-join-strategy.md) or [partitioned](multi-stage-query/join-strategies/query-time-partition-join-strategy.md) strategy | You run interactive joins between fact tables, or between fact tables and large dimension tables, with selective filters |
+| External engine such as Trino or Spark | You run batch or ETL-style joins that scan most of several large tables |
 
 ### Null handling
 
