@@ -192,3 +192,13 @@ No new upstream merges. The paginated GitHub inventory matched all 104 first-par
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
 
 Shared checkpoint: `2026-12-07T22:19:47Z` (unchanged because #1244 is pending). Slack: not sent; no new docs PRs.
+
+## 23:05 UTC — hourly check
+
+The paginated GitHub inventory matched all 105 first-parent merges after `2026-12-07T22:19:47Z`. One merge was new to the ledger.
+
+- [Apache Pinot #20561](https://github.com/apache/pinot/pull/20561) → [Docs #1289](https://github.com/pinot-contrib/pinot-docs/pull/1289): Documented single-column DISTINCT on a dictionary-encoded column with an inverted index and no forward index. Local validation passed. All four hosted checks passed; the PR was squash-merged and the [upstream link was posted](https://github.com/apache/pinot/pull/20561#issuecomment-7824064364).
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z` (unchanged because #1244 is pending). Slack: delivered.
