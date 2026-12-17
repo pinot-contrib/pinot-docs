@@ -283,18 +283,18 @@
       "creation_slack_status": "delivered"
     },
     "20445": {
-        "decision": "not_relevant",
-        "merged_at": "2026-12-12T20:12:04Z",
-        "upstream_merge_sha": "1b0c5ed81225c9cb4375e8cf82c72f56a6fe1980",
-        "upstream_url": "https://github.com/apache/pinot/pull/20445",
-        "note": "Batches Kafka producer sends in KafkaPartitionSubsetChaosIntegrationTest only. No runtime Kafka ingestion behavior or configuration changed."
+      "decision": "not_relevant",
+      "merged_at": "2026-12-12T20:12:04Z",
+      "upstream_merge_sha": "1b0c5ed81225c9cb4375e8cf82c72f56a6fe1980",
+      "upstream_url": "https://github.com/apache/pinot/pull/20445",
+      "note": "Batches Kafka producer sends in KafkaPartitionSubsetChaosIntegrationTest only. No runtime Kafka ingestion behavior or configuration changed."
     },
     "20543": {
-        "decision": "not_relevant",
-        "merged_at": "2026-12-12T03:50:56Z",
-        "upstream_merge_sha": "d5df0951ad5d90d71f64e82c07fcb1da6d30e4b7",
-        "upstream_url": "https://github.com/apache/pinot/pull/20543",
-        "note": "Fixes a test compilation failure by updating the segment builder used in GroupByWithoutOrderByQueriesTest. No production behavior or public contract changed."
+      "decision": "not_relevant",
+      "merged_at": "2026-12-12T03:50:56Z",
+      "upstream_merge_sha": "d5df0951ad5d90d71f64e82c07fcb1da6d30e4b7",
+      "upstream_url": "https://github.com/apache/pinot/pull/20543",
+      "note": "Fixes a test compilation failure by updating the segment builder used in GroupByWithoutOrderByQueriesTest. No production behavior or public contract changed."
     },
     "20366": {
       "decision": "docs_created",
@@ -3764,21 +3764,21 @@
   "last_run_result": "partial",
   "last_run_id": "codex-hourly-20261217T002615Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-17T00:26:26Z",
-    "released_at": "2026-12-17T00:27:29Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261217T012745Z",
+    "status": "held",
+    "acquired_at": "2026-12-17T01:28:36Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-17T01:43:36Z",
     "prev_holder": "codex-hourly-20261217T002615Z"
   },
   "last_run_summary": "Skipped upstream PR #20588 (release metadata only; 1.6.1 docs already current). Docs PR #1244 remains pending.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-17T00:26:26Z",
-    "released_at": "2026-12-17T00:27:29Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261217T012745Z",
+    "status": "held",
+    "acquired_at": "2026-12-17T01:28:36Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-17T01:43:36Z",
     "prev_holder": "codex-hourly-20261217T002615Z"
   },
   "recent_runs": [
