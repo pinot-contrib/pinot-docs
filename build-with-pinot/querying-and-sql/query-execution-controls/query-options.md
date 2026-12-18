@@ -74,6 +74,24 @@ When a row-level security filter applies, Pinot always restricts the rows before
 
 During a rolling upgrade, wait until all servers that can receive the query support `STREAMING` before selecting it. Older servers reject this value.
 
+## Dictionary evaluation for expression filters
+
+On builds that include [Apache Pinot #20464](https://github.com/apache/pinot/pull/20464), a server can evaluate an eligible filter expression once per dictionary value instead of once per candidate row. Opt in for one query:
+
+```sql
+SET expressionDictFilterMode = 'auto';
+SELECT COUNT(*) FROM events WHERE BITAND(flags, 33) = 0;
+```
+
+The expression must use one single-value column with a dictionary-encoded forward index in an immutable segment. Functions must be deterministic and return null for null input. Pinot falls back to row-by-row evaluation for ineligible expressions or segments, including consuming segments and segments subject to a row-level security filter. In `auto` mode, Pinot can also keep row-by-row evaluation when another predicate in the same AND leaves few candidate rows.
+
+| Query option | Behavior | Default |
+| --- | --- | --- |
+| `expressionDictFilterMode` | `off` evaluates per row; `auto` chooses the filter path when eligible. For diagnostics, `inverted` prefers an available inverted index and keeps the sorted path on sorted columns; `scan` scans dictionary IDs instead of using a sorted or inverted index when matching rows must be read. | Server setting, normally `off` |
+| `expressionDictSizeThreshold` | Maximum number of dictionary values per segment eligible for this optimization. `0` disables dictionary evaluation. | Server setting, normally `10000` |
+
+Explicit query options override the corresponding [server defaults](../../../reference/configuration-reference/server.md#server-configuration-properties).
+
 ## When to reach for options
 
 Use query options when you want to change behavior without changing table configuration.
