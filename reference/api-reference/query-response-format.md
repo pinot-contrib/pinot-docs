@@ -18,6 +18,10 @@ Standard broker query responses include a `resultTable` with:
 
 Cursor-backed responses still use the same `resultTable` shape, but the `rows` array contains only the current page.
 
+### Query exceptions
+
+Check the response's `exceptions` array even when `resultTable.rows` is present. In single-stage queries on builds that include [Apache Pinot #19982](https://github.com/apache/pinot/pull/19982), query error code `428` (`DataTableDeserializationError`) means the broker could not decode a server response. The broker reports the error without waiting for that server to time out. Rows from other servers may still be present, so do not treat the result as complete. To investigate, correlate the query with the broker logs for the affected server.
+
 ## Cursor Fields
 
 When a query is submitted with `getCursor=true`, Pinot adds cursor metadata around the normal broker response:
