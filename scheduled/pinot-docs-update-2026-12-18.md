@@ -166,3 +166,9 @@ No new upstream merges. The paginated GitHub inventory matched all 119 first-par
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) was rebased on the current docs branch and updated to clarify the required multi-stage logical-table grants. Local validation and all four hosted checks passed on the refreshed head; the PR was squash-merged and the [upstream link was posted](https://github.com/apache/pinot/pull/20456#issuecomment-7847991572).
 
 Shared checkpoint: `2026-12-18T15:45:37Z`. Slack: not sent; no new docs PRs.
+
+## 18:17 UTC — hourly check
+
+The paginated GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-18T15:45:37Z`. No docs follow-ups are pending.
+
+Shared checkpoint: `2026-12-18T15:45:37Z`. Slack: not sent; no new docs PRs.
