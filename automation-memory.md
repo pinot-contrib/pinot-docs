@@ -876,3 +876,4 @@
 - 2026-12-18T14:21:43.023Z — Skipped upstream PRs #20621 and #20624 (dependency-only POM bumps). Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: not sent.
 - 2026-12-18T15:25:13.977Z — No new upstream merges. Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: not sent.
 - 2026-12-18T16:23:14.408Z — Created docs PR #1298 for upstream #20405. Merged and posted the upstream link. Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: delivered.
+- 2026-12-18T17:18:45.304Z — Merged previously blocked docs PR #1244 and verified the upstream comment; advanced the shared checkpoint to 2026-12-18T15:45:37Z. Slack: not sent.

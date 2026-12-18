@@ -158,3 +158,11 @@ The paginated GitHub inventory matched all 119 first-parent merges after `2026-1
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
 
 Shared checkpoint: `2026-12-07T22:19:47Z` (unchanged because #1244 is pending). Slack: delivered.
+
+## 17:18 UTC — hourly check
+
+No new upstream merges. The paginated GitHub inventory matched all 119 first-parent merges after `2026-12-07T22:19:47Z`, and each has an existing ledger entry.
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) was rebased on the current docs branch and updated to clarify the required multi-stage logical-table grants. Local validation and all four hosted checks passed on the refreshed head; the PR was squash-merged and the [upstream link was posted](https://github.com/apache/pinot/pull/20456#issuecomment-7847991572).
+
+Shared checkpoint: `2026-12-18T15:45:37Z`. Slack: not sent; no new docs PRs.
