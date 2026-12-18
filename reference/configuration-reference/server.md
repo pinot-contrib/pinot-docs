@@ -34,6 +34,8 @@ By default, Pinot still uses NIO `ByteBuffer` for buffers up to `Integer.MAX_VAL
 
 ## Server configuration properties
 
+On builds that include [Apache Pinot #20620](https://github.com/apache/pinot/pull/20620), the legacy HTTPS segment uploader uses the [JVM default trust store](https://docs.oracle.com/en/java/javase/21/security/java-secure-socket-extension-jsse-reference-guide.html) when server certificate verification is enabled and no CA file is configured. An explicit CA file takes precedence. If your controller uses a private CA, make sure that CA is in the JVM trust store before upgrading, or set `pinot.server.segment.uploader.https.ssl.server.ca-cert` to its certificate file. Component-wide TLS settings are unchanged.
+
 `server.conf` can have the following properties
 
 | Property                                                                  | Default                                                                                                                              | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
