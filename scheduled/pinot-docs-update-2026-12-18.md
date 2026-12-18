@@ -77,3 +77,16 @@ The paginated GitHub inventory matched all 108 first-parent merges after `2026-1
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
 
 Shared checkpoint: `2026-12-07T22:19:47Z` (unchanged because #1244 is pending). Slack: delivered.
+
+## 09:18 UTC — hourly check
+
+The paginated GitHub inventory matched all 112 first-parent merges after `2026-12-07T22:19:47Z`. Four merges were new to the ledger.
+
+- [Apache Pinot #20517](https://github.com/apache/pinot/pull/20517) → [Docs #1292](https://github.com/pinot-contrib/pinot-docs/pull/1292): Documented the REJECTED_REPLICATED_LEAF outcome and when stages above a replicated scan can still be shared. Local validation passed. All four hosted checks passed; the PR was squash-merged and the [upstream link posted](https://github.com/apache/pinot/pull/20517#issuecomment-7836102447).
+- Skipped [Apache Pinot #20516](https://github.com/apache/pinot/pull/20516): Test-only change: makes a query-statistics test independent of timing. No runtime behavior changed.
+- [Apache Pinot #20514](https://github.com/apache/pinot/pull/20514) → [Docs #1293](https://github.com/pinot-contrib/pinot-docs/pull/1293): Documented how streaming multi-stage GROUP BY reports leaf group flags and partial results. Local validation passed. All four hosted checks passed; the PR was squash-merged and the [upstream link posted](https://github.com/apache/pinot/pull/20514#issuecomment-7836111280).
+- Skipped [Apache Pinot #20360](https://github.com/apache/pinot/pull/20360): Internal multi-stage projection optimization: uses lazy row views instead of copying. No query option, SQL syntax, or operator procedure changed.
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z` (unchanged because #1244 is pending). Slack: delivered.

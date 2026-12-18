@@ -868,3 +868,4 @@
 - 2026-12-18T06:11:36.673Z — No new upstream merges. Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: not sent.
 - 2026-12-18T07:15:07.318Z — Skipped upstream PR #20617 (internal tier-index configuration caching). Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: not sent.
 - 2026-12-18T08:14:38.385Z — Created docs PR #1291 for upstream #20614. Merged and posted the upstream link. Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: delivered.
+- 2026-12-18T09:18:08.613Z — Created #1292 and #1293; merged #1292 and #1293. Skipped #20516 and #20360. Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: delivered.
