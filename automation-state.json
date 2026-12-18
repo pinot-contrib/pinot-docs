@@ -6,12 +6,12 @@
   "bootstrapped_from_migrated_checkpoint": true,
   "bootstrap_run_utc": "2026-10-27T00:20:00Z",
   "most_recent_completed_pair": {
-    "upstream_pr": 20514,
-    "upstream_url": "https://github.com/apache/pinot/pull/20514",
-    "docs_pr": 1293,
-    "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1293",
+    "upstream_pr": 20515,
+    "upstream_url": "https://github.com/apache/pinot/pull/20515",
+    "docs_pr": 1295,
+    "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1295",
     "decision": "docs_created",
-    "note": "Documented how streaming multi-stage GROUP BY reports leaf group flags and partial results."
+    "note": "Documented leaf-stage group-limit errors, hint precedence, and how to raise the leaf's cap."
   },
   "processed_prs": {
     "20588": {
@@ -3920,28 +3920,58 @@
       "docs_merged_at": "2026-12-18T09:20:18Z",
       "docs_merge_sha": "af7a5ab6d56957ef32676af5d9d9bc14531ba1f2",
       "upstream_comment": "https://github.com/apache/pinot/pull/20517#issuecomment-7836102447"
+    },
+    "20245": {
+      "merged_at": "2026-12-18T09:18:48Z",
+      "upstream_merge_sha": "5f9929daea1b6299209786a7d069b5f7c0b2e5c4",
+      "upstream_url": "https://github.com/apache/pinot/pull/20245",
+      "decision": "docs_created",
+      "note": "Documented the bundled scale-factor 0.01 data and multi-stage sample queries in the TPC-H quickstart.",
+      "docs_pr": 1294,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1294",
+      "docs_head_sha": "95813a572ed0262ef864ead808881bd5c997c3ad",
+      "creation_run_id": "codex-hourly-20261218T102309Z",
+      "creation_slack_status": "delivered",
+      "docs_merged_at": "2026-12-18T10:25:05Z",
+      "docs_merge_sha": "ed672b7a3b97f15c418bcdd16266891140217ecb",
+      "upstream_comment": "https://github.com/apache/pinot/pull/20245#issuecomment-7837609582"
+    },
+    "20515": {
+      "merged_at": "2026-12-18T09:51:53Z",
+      "upstream_merge_sha": "0a15486234b9195a3172366693b8fe102ca2dcdc",
+      "upstream_url": "https://github.com/apache/pinot/pull/20515",
+      "decision": "docs_created",
+      "note": "Documented leaf-stage group-limit errors, hint precedence, and how to raise the leaf's cap.",
+      "docs_pr": 1295,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1295",
+      "docs_head_sha": "ead362f980199938b662c22834f52abe2afada3e",
+      "creation_run_id": "codex-hourly-20261218T102309Z",
+      "creation_slack_status": "delivered",
+      "docs_merged_at": "2026-12-18T10:25:15Z",
+      "docs_merge_sha": "4107d2ff26c9bf38d3d3cf4f46787fe435ffb8c7",
+      "upstream_comment": "https://github.com/apache/pinot/pull/20515#issuecomment-7837613233"
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
   "last_run_result": "partial",
-  "last_run_id": "codex-hourly-20261218T091808Z",
+  "last_run_id": "codex-hourly-20261218T102309Z",
   "lock": {
-    "holder": "codex-hourly-20261218T102309Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-18T10:23:16Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-18T10:38:16Z",
-    "prev_holder": "codex-hourly-20261218T091808Z"
+    "released_at": "2026-12-18T10:25:24Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261218T102309Z"
   },
-  "last_run_summary": "Created #1292 and #1293; merged #1292 and #1293. Skipped #20516 and #20360. Docs PR #1244 remains pending.",
+  "last_run_summary": "Created #1294 and #1295; merged #1294 and #1295. Docs PR #1244 remains pending.",
   "run_history_note": "",
   "lease": {
-    "holder": "codex-hourly-20261218T102309Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-18T10:23:16Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-18T10:38:16Z",
-    "prev_holder": "codex-hourly-20261218T091808Z"
+    "released_at": "2026-12-18T10:25:24Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261218T102309Z"
   },
   "recent_runs": [
     {
@@ -11134,9 +11164,32 @@
       ],
       "checkpoint": "2026-12-07T22:19:47Z",
       "slack_status": "delivered"
+    },
+    {
+      "run_id": "codex-hourly-20261218T102309Z",
+      "started_utc": "2026-12-18T10:23:09.892Z",
+      "finished_utc": "2026-12-18T10:25:24Z",
+      "result": "partial",
+      "new_prs": [
+        20245,
+        20515
+      ],
+      "docs_prs_created": [
+        1294,
+        1295
+      ],
+      "docs_prs_merged": [
+        1294,
+        1295
+      ],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "delivered"
     }
   ],
-  "last_run_note": "Reconciled 112 upstream merges; checkpoint 2026-12-07T22:19:47Z. Slack: delivered.",
+  "last_run_note": "Reconciled 114 upstream merges; checkpoint 2026-12-07T22:19:47Z. Slack: delivered.",
   "run_log": [
     {
       "run_id": "run-20261107T100112Z-opus48-875",
@@ -18516,6 +18569,29 @@
       "docs_prs_merged": [
         1292,
         1293
+      ],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "delivered"
+    },
+    {
+      "run_id": "codex-hourly-20261218T102309Z",
+      "started_utc": "2026-12-18T10:23:09.892Z",
+      "finished_utc": "2026-12-18T10:25:24Z",
+      "result": "partial",
+      "new_prs": [
+        20245,
+        20515
+      ],
+      "docs_prs_created": [
+        1294,
+        1295
+      ],
+      "docs_prs_merged": [
+        1294,
+        1295
       ],
       "pending_docs_prs": [
         1244
@@ -25944,26 +26020,47 @@
       ],
       "checkpoint": "2026-12-07T22:19:47Z",
       "slack_status": "delivered"
+    },
+    {
+      "run_id": "codex-hourly-20261218T102309Z",
+      "started_utc": "2026-12-18T10:23:09.892Z",
+      "finished_utc": "2026-12-18T10:25:24Z",
+      "result": "partial",
+      "new_prs": [
+        20245,
+        20515
+      ],
+      "docs_prs_created": [
+        1294,
+        1295
+      ],
+      "docs_prs_merged": [
+        1294,
+        1295
+      ],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "delivered"
     }
   ],
   "last_run": {
-    "run_id": "codex-hourly-20261218T091808Z",
-    "started_utc": "2026-12-18T09:18:08.613Z",
-    "finished_utc": "2026-12-18T09:21:23Z",
+    "run_id": "codex-hourly-20261218T102309Z",
+    "started_utc": "2026-12-18T10:23:09.892Z",
+    "finished_utc": "2026-12-18T10:25:24Z",
     "result": "partial",
     "new_prs": [
-      20517,
-      20516,
-      20514,
-      20360
+      20245,
+      20515
     ],
     "docs_prs_created": [
-      1292,
-      1293
+      1294,
+      1295
     ],
     "docs_prs_merged": [
-      1292,
-      1293
+      1294,
+      1295
     ],
     "pending_docs_prs": [
       1244

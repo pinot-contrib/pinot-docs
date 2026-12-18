@@ -90,3 +90,14 @@ The paginated GitHub inventory matched all 112 first-parent merges after `2026-1
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
 
 Shared checkpoint: `2026-12-07T22:19:47Z` (unchanged because #1244 is pending). Slack: delivered.
+
+## 10:23 UTC — hourly check
+
+The paginated GitHub inventory matched all 114 first-parent merges after `2026-12-07T22:19:47Z`. Two merges were new to the ledger.
+
+- [Apache Pinot #20245](https://github.com/apache/pinot/pull/20245) → [Docs #1294](https://github.com/pinot-contrib/pinot-docs/pull/1294): Documented the bundled scale-factor 0.01 data and multi-stage sample queries in the TPC-H quickstart. Local validation passed. All four hosted checks passed; the PR was squash-merged and the [upstream link posted](https://github.com/apache/pinot/pull/20245#issuecomment-7837609582).
+- [Apache Pinot #20515](https://github.com/apache/pinot/pull/20515) → [Docs #1295](https://github.com/pinot-contrib/pinot-docs/pull/1295): Documented leaf-stage group-limit errors, hint precedence, and how to raise the leaf's cap. Local validation passed. All four hosted checks passed; the PR was squash-merged and the [upstream link posted](https://github.com/apache/pinot/pull/20515#issuecomment-7837613233).
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z` (unchanged because #1244 is pending). Slack: delivered.
