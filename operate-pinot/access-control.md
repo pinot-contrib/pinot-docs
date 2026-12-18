@@ -8,12 +8,14 @@ The access control factory can be configured in the broker configs by setting th
 
 ## Querying logical tables
 
-A [logical table](../basics/components/table/logical-table.md) is authorized against its underlying physical tables, not against the logical table name. To query a logical table, the principal must have `READ` access to **every** physical table referenced by the logical table configuration; access to only some of them (or to the logical table name itself) is not sufficient. This applies to both the broker query endpoint and the controller `/sql` endpoint (including the query console).
+A [logical-table](../basics/components/table/logical-table.md) query requires `READ` access to **every** backing physical table. This applies to both the broker query endpoint and the controller `/sql` endpoint (including the query console). On builds that include [Apache Pinot #20456](https://github.com/apache/pinot/pull/20456), the multi-stage broker also checks `READ` access on the logical table itself.
 
-For example, if the logical table `orders` maps to the physical tables `ordersUS_OFFLINE`, `ordersEU_OFFLINE`, and `ordersAPAC_OFFLINE`, a Basic Auth principal must be granted all three physical tables to query `orders`:
+When row-level security is enabled, the multi-stage broker rejects a logical-table query if the requesting principal has row filters on any backing physical table. It can apply a row policy defined on the logical table itself, but that policy does not replace the required grants. Use broker-local `EXPLAIN` for a multi-stage logical table with an applicable row policy.
+
+For example, if the logical table `orders` maps to `ordersUS_OFFLINE`, `ordersEU_OFFLINE`, and `ordersAPAC_OFFLINE`, grant all three physical tables to the Basic Auth principal. Include `orders` for multi-stage queries:
 
 ```properties
-pinot.broker.access.control.principals.alice.tables=ordersUS_OFFLINE,ordersEU_OFFLINE,ordersAPAC_OFFLINE
+pinot.broker.access.control.principals.alice.tables=orders,ordersUS_OFFLINE,ordersEU_OFFLINE,ordersAPAC_OFFLINE
 ```
 
 ## Row-Level Security (RLS)
