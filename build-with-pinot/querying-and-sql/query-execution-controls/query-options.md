@@ -253,6 +253,8 @@ LIMIT 100000;
 
 In this example, the query will flush partial group-by results every time the number of accumulated groups reaches 5000, preventing unbounded memory growth. This is especially useful for queries where the GROUP BY cardinality is unknown or very high.
 
+The flush threshold does not replace the per-segment group cap, `numGroupsLimit`. On builds that include [Apache Pinot #20514](https://github.com/apache/pinot/pull/20514), a streaming leaf reports group-limit, warning, and trimming flags raised by its segments. If a segment hits the hard cap and Pinot returns rows, the broker marks the response with `numGroupsLimitReached=true` and `partialResult=true`. A warning alone does not mark the result partial.
+
 During a rolling upgrade, do not combine a positive flush threshold with `is_partitioned_by_group_by_keys` or `is_leaf_return_final_result` until all servers include the final-result fallback. Set `streamingGroupByFlushThreshold = 0` for those queries while older servers remain in the cluster.
 
 ### Multi-Stage Engine DISTINCT Streaming
