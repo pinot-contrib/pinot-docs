@@ -129,3 +129,14 @@ The paginated GitHub inventory matched all 116 first-parent merges after `2026-1
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
 
 Shared checkpoint: `2026-12-07T22:19:47Z` (unchanged because #1244 is pending). Slack: delivered.
+
+## 14:21 UTC — hourly check
+
+The paginated GitHub inventory matched all 118 first-parent merges after `2026-12-07T22:19:47Z`. Two merges were new to the ledger.
+
+- Skipped [Apache Pinot #20621](https://github.com/apache/pinot/pull/20621): Bumps the Maven Animal Sniffer annotations version only. No Pinot configuration, API, or operator workflow changed.
+- Skipped [Apache Pinot #20624](https://github.com/apache/pinot/pull/20624): Bumps the Maven Plexus Classworlds version only. No Pinot configuration, API, or operator workflow changed.
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z` (unchanged because #1244 is pending). Slack: not sent; no new docs PRs.
