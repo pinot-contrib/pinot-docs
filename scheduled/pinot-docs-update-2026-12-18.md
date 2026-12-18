@@ -119,3 +119,13 @@ No new upstream merges. The paginated GitHub inventory matched all 115 first-par
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
 
 Shared checkpoint: `2026-12-07T22:19:47Z` (unchanged because #1244 is pending). Slack: not sent; no new docs PRs.
+
+## 13:25 UTC — hourly check
+
+The paginated GitHub inventory matched all 116 first-parent merges after `2026-12-07T22:19:47Z`. One merge was new to the ledger.
+
+- [Apache Pinot #20464](https://github.com/apache/pinot/pull/20464) → [Docs #1297](https://github.com/pinot-contrib/pinot-docs/pull/1297): Documented the default-off dictionary expression filter modes, eligibility, and query and server settings. Local validation passed. All four hosted checks passed; the PR was squash-merged and the [upstream link was posted](https://github.com/apache/pinot/pull/20464#issuecomment-7841744523).
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z` (unchanged because #1244 is pending). Slack: delivered.

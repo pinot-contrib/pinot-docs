@@ -872,3 +872,4 @@
 - 2026-12-18T10:23:09.892Z — Created #1294 and #1295; merged #1294 and #1295. Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: delivered.
 - 2026-12-18T11:25:40.864Z — Created docs PR #1296 for upstream #20149. Merged and posted the upstream link. Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: delivered.
 - 2026-12-18T12:25:41.980Z — No new upstream merges. Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: not sent.
+- 2026-12-18T13:25:12.454Z — Created docs PR #1297 for upstream #20464. Merged and posted the upstream link. Docs PR #1244 remains pending. Checkpoint `2026-12-07T22:19:47Z`. Slack: delivered.
