@@ -105,15 +105,14 @@ In `auto` mode, detecting equivalent stages makes them candidates for spooling. 
 
 Two stages are considered equivalent if they:
 
-* Have the same operators
-  * This means that they have to project the same columns, apply the same filters, and perform the same aggregations, etc
+* Have equivalent operators, such as matching filters or aggregations. Output columns normally need to match, except for eligible projections described below.
 * Their children's stages are equivalent.
 * Have different parents.
   * These two stages that are direct children of the same join or union are not equivalent.
 
 These conditions are applied after most Pinot logical optimizations are done. This means that even if two stages are equivalent in the SQL sentence, they may not be equivalent in the final plan. This is very common when using `WITH` expressions, which are just syntactic sugar and are expanded into the main query before optimizations are applied.
 
-Two Pinot optimizations can easily disable the stage-level spooling: Filter and Projection pushdown.
+Filter and projection pushdown can change which stages are eligible to share.
 
 Filter pushdown is an optimization that pushes the filter deeper into the execution plan. For example, imagine a query like:
 
@@ -152,7 +151,9 @@ ON t2.col3 = t3.col3
 
 As you can see, in the query, both usages of the WITH expression have been expanded, and the WHERE filter has been pushed down into the first one. This makes both subqueries different, so stage-level spooling will not be applied.
 
-The same thing happens with projection pushdown, an optimization that pushes the projection down into the execution plan. This means that if you use a WITH expression twice in the same query but each time select different columns, the stages will not be equivalent.
+Projection pushdown can give two reads of the same table different output columns. On builds that include [Apache Pinot #20405](https://github.com/apache/pinot/pull/20405), eligible stages that produce the same rows can still share a spool. For example, two stages that scan `(a, b)` and `(a, c)` can share a scan of `(a, b, c)`; the shared stage sends each receiver only the columns it needs. This works with hash, broadcast, or random distribution when the exchange is not pre-partitioned. Different filters, or a replicated leaf that would need more than one receiver, still prevent sharing.
+
+The default multi-stage planner enables sharing across different output columns only when all servers advertise support for per-receiver projections. During a rolling upgrade, a broker that sees an older server only shares stages with matching output columns in the same order. There is no separate setting: the existing spool mode still applies.
 
 Pinot decides to give higher priority to these optimizations than to stage-level spooling for several reasons. The main one is that these optimizations are more common and have a bigger impact on query performance. If you find use cases where you think stage-level spooling should have higher priority, please report them as a GitHub issue.
 
