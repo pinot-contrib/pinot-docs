@@ -3860,21 +3860,21 @@
   "last_run_result": "partial",
   "last_run_id": "codex-hourly-20261218T040934Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-18T04:09:41Z",
-    "released_at": "2026-12-18T04:11:15Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261218T050905Z",
+    "status": "held",
+    "acquired_at": "2026-12-18T05:09:09Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-18T05:24:09Z",
     "prev_holder": "codex-hourly-20261218T040934Z"
   },
   "last_run_summary": "Created docs PR #1290 for upstream #19982. Merged and posted the upstream link. Docs PR #1244 remains pending.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-18T04:09:41Z",
-    "released_at": "2026-12-18T04:11:15Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261218T050905Z",
+    "status": "held",
+    "acquired_at": "2026-12-18T05:09:09Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-18T05:24:09Z",
     "prev_holder": "codex-hourly-20261218T040934Z"
   },
   "recent_runs": [
