@@ -678,12 +678,14 @@ pinot-admin QuickStart -type NULL_HANDLING
 
 ## TPC-H
 
-This example loads the 8 TPC-H benchmark tables (customer, lineitem, nation, orders, part, partsupp, region, supplier) for multi-stage query testing. The command:
+This example loads the eight TPC-H tables (customer, lineitem, nation, orders, part, partsupp, region, and supplier) for multi-stage query testing. The command:
 
 * Starts Apache Zookeeper, Pinot Controller, Pinot Broker, and Pinot Server.
 * Creates all 8 TPC-H tables
 * Launches data ingestion jobs to build segments for each table and pushes them to the Pinot Controller.
-* Issues sample TPC-H benchmark queries using the multi-stage query engine
+* Runs sample queries using the multi-stage query engine.
+
+Builds that include [Apache Pinot #20245](https://github.com/apache/pinot/pull/20245) load the bundled scale-factor 0.01 dataset and run Pinot's rewrites of Q1, Q3, Q5, and Q10 after ingestion. See the [TPC-H query files](https://github.com/apache/pinot/tree/5f9929daea1b6299209786a7d069b5f7c0b2e5c4/pinot-tools/src/main/resources/examples/batch/tpch/queries) for all 22 queries and their multi-stage rewrites. The quickstart is a functional example, not a TPC-H benchmark.
 
 {% tabs %}
 {% tab title="Docker" %}
