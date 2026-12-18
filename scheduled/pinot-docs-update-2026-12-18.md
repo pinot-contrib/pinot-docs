@@ -57,3 +57,13 @@ No new upstream merges. The paginated GitHub inventory matched all 106 first-par
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
 
 Shared checkpoint: `2026-12-07T22:19:47Z` (unchanged because #1244 is pending). Slack: not sent; no new docs PRs.
+
+## 07:15 UTC — hourly check
+
+The paginated GitHub inventory matched all 107 first-parent merges after `2026-12-07T22:19:47Z`. One merge was new to the ledger.
+
+- Skipped [Apache Pinot #20617](https://github.com/apache/pinot/pull/20617): internal tier-index configuration caching. No new settings or operator steps; the read-only custom index-handler contract is already documented in [docs #1287](https://github.com/pinot-contrib/pinot-docs/pull/1287).
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z` (unchanged because #1244 is pending). Slack: not sent; no new docs PRs.
