@@ -3867,21 +3867,21 @@
   "last_run_result": "partial",
   "last_run_id": "codex-hourly-20261218T071507Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-18T07:15:13Z",
-    "released_at": "2026-12-18T07:15:38Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261218T081438Z",
+    "status": "held",
+    "acquired_at": "2026-12-18T08:14:44Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-18T08:29:44Z",
     "prev_holder": "codex-hourly-20261218T071507Z"
   },
   "last_run_summary": "Skipped upstream PR #20617 (internal tier-index configuration caching). Docs PR #1244 remains pending.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-18T07:15:13Z",
-    "released_at": "2026-12-18T07:15:38Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261218T081438Z",
+    "status": "held",
+    "acquired_at": "2026-12-18T08:14:44Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-18T08:29:44Z",
     "prev_holder": "codex-hourly-20261218T071507Z"
   },
   "recent_runs": [
