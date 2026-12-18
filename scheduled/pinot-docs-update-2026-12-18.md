@@ -31,3 +31,13 @@ No new upstream merges. The paginated GitHub inventory matched all 105 first-par
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
 
 Shared checkpoint: `2026-12-07T22:19:47Z` (unchanged because #1244 is pending). Slack: not sent; no new docs PRs.
+
+## 04:09 UTC — hourly check
+
+The paginated GitHub inventory matched all 106 first-parent merges after `2026-12-07T22:19:47Z`. One merge was new to the ledger.
+
+- [Apache Pinot #19982](https://github.com/apache/pinot/pull/19982) → [Docs #1290](https://github.com/pinot-contrib/pinot-docs/pull/1290): Documented single-stage query error 428 and why clients should treat accompanying rows as potentially incomplete. Local validation passed. All four hosted checks passed; the PR was squash-merged and the [upstream link was posted](https://github.com/apache/pinot/pull/19982#issuecomment-7829882759).
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z` (unchanged because #1244 is pending). Slack: delivered.
