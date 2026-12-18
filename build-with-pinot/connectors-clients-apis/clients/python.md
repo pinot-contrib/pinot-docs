@@ -199,3 +199,23 @@ Sending SQL: "SELECT OriginCityName, sum(Cancelled) AS sum_cancelled FROM "airli
 [('Chicago, IL', 178.0), ('Atlanta, GA', 111.0), ('New York, NY', 65.0), ('Houston, TX', 62.0), ('Denver, CO', 49.0)]
 ```
 
+
+## Translating SQL for Pinot with sqlglot
+
+[sqlglot-pinot](https://github.com/hashroute3/sqlglot-pinot) is a community-maintained dialect plugin for the [sqlglot](https://github.com/tobymao/sqlglot) SQL parser and transpiler. It rewrites SQL written for other engines, such as Trino, Postgres, MySQL or BigQuery, into SQL that Pinot's multi-stage engine accepts. It can also parse Pinot SQL and generate it back unchanged. It is not part of Apache Pinot.
+
+```
+pip install sqlglot-pinot
+```
+
+```python
+import sqlglot
+
+sqlglot.transpile(
+    "SELECT team, STDDEV(runs), APPROX_PERCENTILE(runs, 0.9) FROM games "
+    "WHERE ts >= CURRENT_TIMESTAMP - INTERVAL '7' DAY GROUP BY team",
+    read="trino",
+    write="pinot",
+)
+# ["SELECT team, STDDEV_SAMP(runs), PERCENTILETDIGEST(runs, 90) FROM games WHERE ts >= NOW() - INTERVAL '7' DAY GROUP BY team"]
+```
