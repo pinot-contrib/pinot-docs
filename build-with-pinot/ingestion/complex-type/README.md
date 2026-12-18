@@ -209,6 +209,8 @@ For typed sparse keys with numeric storage, Pinot uses the same conversion as th
 
 A key that is absent from a document returns its type's default null value and is marked null when null handling is enabled. The same rule applies when a key is absent from an entire segment: Pinot uses the key's declared type and `defaultNullValue` from `childFieldSpecs`, or a single-value `STRING` field with the standard default when the key is undeclared. With null handling enabled, the lookup returns `NULL`, `IS NULL` matches every document, and value predicates do not match nulls. With null handling disabled, projections and predicates see the configured or type-specific default value instead. For example, if an absent declared `STRING` key has `"defaultNullValue": "N/A"`, `attributes['key'] = 'N/A'` matches every document in that segment.
 
+On builds that include [Apache Pinot #20605](https://github.com/apache/pinot/pull/20605), a numeric cast such as `CAST(attributes['customerId'] AS INT)` uses the numeric type's default null value for an absent undeclared key when null handling is disabled. Pinot does not try to parse the missing string placeholder as a number. A declared default is still converted to the target type; with null handling enabled, the missing key remains `NULL`.
+
 Notes:
 
 * `OPEN_STRUCT` is a field-level index for single-value `OPEN_STRUCT` columns.
