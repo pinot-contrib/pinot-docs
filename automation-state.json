@@ -6,12 +6,12 @@
   "bootstrapped_from_migrated_checkpoint": true,
   "bootstrap_run_utc": "2026-10-27T00:20:00Z",
   "most_recent_completed_pair": {
-    "upstream_pr": 20515,
-    "upstream_url": "https://github.com/apache/pinot/pull/20515",
-    "docs_pr": 1295,
-    "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1295",
+    "upstream_pr": 20149,
+    "upstream_url": "https://github.com/apache/pinot/pull/20149",
+    "docs_pr": 1296,
+    "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1296",
     "decision": "docs_created",
-    "note": "Documented leaf-stage group-limit errors, hint precedence, and how to raise the leaf's cap."
+    "note": "The main migration was already documented in docs #1210. Corrected the stale JFR stop-dump filename and fallback location against the final source."
   },
   "processed_prs": {
     "20588": {
@@ -3950,28 +3950,43 @@
       "docs_merged_at": "2026-12-18T10:25:15Z",
       "docs_merge_sha": "4107d2ff26c9bf38d3d3cf4f46787fe435ffb8c7",
       "upstream_comment": "https://github.com/apache/pinot/pull/20515#issuecomment-7837613233"
+    },
+    "20149": {
+      "decision": "docs_created",
+      "merged_at": "2026-12-18T10:29:28Z",
+      "upstream_merge_sha": "1455610e1dbe1a430880588a1d7a6546621dce3d",
+      "upstream_url": "https://github.com/apache/pinot/pull/20149",
+      "note": "The main migration was already documented in docs #1210. Corrected the stale JFR stop-dump filename and fallback location against the final source.",
+      "docs_pr": 1296,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1296",
+      "docs_head_sha": "b39c800074885c4cc372c7b8796c797b958760b2",
+      "creation_run_id": "codex-hourly-20261218T112540Z",
+      "creation_slack_status": "delivered",
+      "docs_merged_at": "2026-12-18T11:27:37Z",
+      "docs_merge_sha": "38d6cc16007e017c5e5a8ab5ff94187dd8ca5aa0",
+      "upstream_comment": "https://github.com/apache/pinot/pull/20149#issuecomment-7839004261"
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
   "last_run_result": "partial",
-  "last_run_id": "codex-hourly-20261218T102309Z",
+  "last_run_id": "codex-hourly-20261218T112540Z",
   "lock": {
-    "holder": "codex-hourly-20261218T112540Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-18T11:25:46Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-18T11:40:46Z",
-    "prev_holder": "codex-hourly-20261218T102309Z"
+    "released_at": "2026-12-18T11:27:43Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261218T112540Z"
   },
-  "last_run_summary": "Created #1294 and #1295; merged #1294 and #1295. Docs PR #1244 remains pending.",
+  "last_run_summary": "Created docs PR #1296 for upstream #20149. Merged and posted the upstream link. Docs PR #1244 remains pending.",
   "run_history_note": "",
   "lease": {
-    "holder": "codex-hourly-20261218T112540Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-18T11:25:46Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-18T11:40:46Z",
-    "prev_holder": "codex-hourly-20261218T102309Z"
+    "released_at": "2026-12-18T11:27:43Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261218T112540Z"
   },
   "recent_runs": [
     {
@@ -11187,9 +11202,29 @@
       ],
       "checkpoint": "2026-12-07T22:19:47Z",
       "slack_status": "delivered"
+    },
+    {
+      "run_id": "codex-hourly-20261218T112540Z",
+      "started_utc": "2026-12-18T11:25:40.864Z",
+      "finished_utc": "2026-12-18T11:27:43Z",
+      "result": "partial",
+      "new_prs": [
+        20149
+      ],
+      "docs_prs_created": [
+        1296
+      ],
+      "docs_prs_merged": [
+        1296
+      ],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "delivered"
     }
   ],
-  "last_run_note": "Reconciled 114 upstream merges; checkpoint 2026-12-07T22:19:47Z. Slack: delivered.",
+  "last_run_note": "Reconciled 115 upstream merges; checkpoint 2026-12-07T22:19:47Z. Slack: delivered.",
   "run_log": [
     {
       "run_id": "run-20261107T100112Z-opus48-875",
@@ -18592,6 +18627,26 @@
       "docs_prs_merged": [
         1294,
         1295
+      ],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "delivered"
+    },
+    {
+      "run_id": "codex-hourly-20261218T112540Z",
+      "started_utc": "2026-12-18T11:25:40.864Z",
+      "finished_utc": "2026-12-18T11:27:43Z",
+      "result": "partial",
+      "new_prs": [
+        20149
+      ],
+      "docs_prs_created": [
+        1296
+      ],
+      "docs_prs_merged": [
+        1296
       ],
       "pending_docs_prs": [
         1244
@@ -26043,24 +26098,41 @@
       ],
       "checkpoint": "2026-12-07T22:19:47Z",
       "slack_status": "delivered"
+    },
+    {
+      "run_id": "codex-hourly-20261218T112540Z",
+      "started_utc": "2026-12-18T11:25:40.864Z",
+      "finished_utc": "2026-12-18T11:27:43Z",
+      "result": "partial",
+      "new_prs": [
+        20149
+      ],
+      "docs_prs_created": [
+        1296
+      ],
+      "docs_prs_merged": [
+        1296
+      ],
+      "pending_docs_prs": [
+        1244
+      ],
+      "checkpoint": "2026-12-07T22:19:47Z",
+      "slack_status": "delivered"
     }
   ],
   "last_run": {
-    "run_id": "codex-hourly-20261218T102309Z",
-    "started_utc": "2026-12-18T10:23:09.892Z",
-    "finished_utc": "2026-12-18T10:25:24Z",
+    "run_id": "codex-hourly-20261218T112540Z",
+    "started_utc": "2026-12-18T11:25:40.864Z",
+    "finished_utc": "2026-12-18T11:27:43Z",
     "result": "partial",
     "new_prs": [
-      20245,
-      20515
+      20149
     ],
     "docs_prs_created": [
-      1294,
-      1295
+      1296
     ],
     "docs_prs_merged": [
-      1294,
-      1295
+      1296
     ],
     "pending_docs_prs": [
       1244

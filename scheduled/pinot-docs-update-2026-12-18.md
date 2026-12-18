@@ -101,3 +101,13 @@ The paginated GitHub inventory matched all 114 first-parent merges after `2026-1
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
 
 Shared checkpoint: `2026-12-07T22:19:47Z` (unchanged because #1244 is pending). Slack: delivered.
+
+## 11:25 UTC — hourly check
+
+The paginated GitHub inventory matched all 115 first-parent merges after `2026-12-07T22:19:47Z`. One merge was new to the ledger.
+
+- [Apache Pinot #20149](https://github.com/apache/pinot/pull/20149) → [Docs #1296](https://github.com/pinot-contrib/pinot-docs/pull/1296): The main migration was already documented in docs #1210. Corrected the stale JFR stop-dump filename and fallback location against the final source. Local validation passed. All four hosted checks passed; the PR was squash-merged and the [upstream link was posted](https://github.com/apache/pinot/pull/20149#issuecomment-7839004261).
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z` (unchanged because #1244 is pending). Slack: delivered.
