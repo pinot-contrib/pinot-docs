@@ -146,6 +146,8 @@ For ingestion, use canonical UUID strings. Pinot also accepts `java.util.UUID` v
 
 For an upsert or dedup table with a UUID primary key, producers must send canonical lowercase RFC 4122 strings. This keeps equivalent UUID values on the same Kafka partition so Pinot can apply deduplication correctly.
 
+In the row-based ingestion path on builds that include [Apache Pinot #20614](https://github.com/apache/pinot/pull/20614), Pinot applies the same check when the record reader wraps the UUID string in a single-element value. A noncanonical string triggers a transformation error. With `ingestionConfig.continueOnError=true`, the transformer instead sets the value to null and marks the row as incomplete. Normalize the key to lowercase dashed text before publishing it.
+
 Query results render `UUID` values, including multi-value UUID columns, as canonical lowercase RFC 4122 strings. This applies to JSON and Arrow responses from `SELECT`, `GROUP BY`, `DISTINCT`, and join queries.
 
 Both the single-stage and multi-stage query engines support UUID literals and predicates. The multi-stage planner carries UUID literals through the existing 16-byte binary request encoding, while group-by, join, and dynamic-filter execution uses the UUID column's stored `BYTES` representation.
