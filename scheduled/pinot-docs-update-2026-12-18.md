@@ -148,3 +148,13 @@ No new upstream merges. The paginated GitHub inventory matched all 118 first-par
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
 
 Shared checkpoint: `2026-12-07T22:19:47Z` (unchanged because #1244 is pending). Slack: not sent; no new docs PRs.
+
+## 16:23 UTC — hourly check
+
+The paginated GitHub inventory matched all 119 first-parent merges after `2026-12-07T22:19:47Z`. One merge was new to the ledger.
+
+- [Apache Pinot #20405](https://github.com/apache/pinot/pull/20405) → [Docs #1298](https://github.com/pinot-contrib/pinot-docs/pull/1298): Documented column projections for shared spools, eligibility, and the mixed-version fallback. Local validation passed. All four hosted checks passed; the PR was squash-merged and the [upstream link was posted](https://github.com/apache/pinot/pull/20405#issuecomment-7846495524).
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z` (unchanged because #1244 is pending). Slack: delivered.
