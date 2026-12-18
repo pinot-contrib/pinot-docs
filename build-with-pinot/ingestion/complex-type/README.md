@@ -187,6 +187,8 @@ GROUP BY attributes['customerId']
 
 The multi-stage engine also supports `OPEN_STRUCT`. Use a literal key on a column reference, such as `attributes['customerId']`. A key supplied by another column or a lookup on a computed object, such as a `CASE` result, is not supported. Selecting the whole column returns the object as JSON text.
 
+On builds that include [Apache Pinot #20606](https://github.com/apache/pinot/pull/20606), multi-stage queries can pass the whole `OPEN_STRUCT` column directly to [`JSON_EXTRACT_SCALAR`](../../../functions/json/jsonextractscalar.md), for example `JSON_EXTRACT_SCALAR(attributes, '$.device.os', 'STRING', 'unknown')`. The standard function works in both leaf and later stages. The `_FAST`, `_FIRST_MATCH`, and `_FORY` variants still require leaf execution. A plain `MAP` column is not accepted as the JSON document.
+
 In multi-stage queries, the key's declaration in `childFieldSpecs` determines its SQL type. Undeclared keys are exposed as `VARCHAR`, even if a segment stores them as numbers. For example, ordering an undeclared key whose values are `2` and `10` sorts `'10'` before `'2'`. Declare a numeric child field, or explicitly cast the key, when you need numeric ordering or aggregation.
 
 For a materialized key, Pinot reads the generated child column and can use its dictionary, inverted, range, or other configured index. Per-key index filtering supports equality and inequality, `IN`, `NOT IN`, ranges, `IS NULL`, and `IS NOT NULL`. `EXPLAIN PLAN` reports `delegateTo:per_key_index` when the filter uses this path.
