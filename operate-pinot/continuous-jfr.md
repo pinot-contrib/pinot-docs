@@ -83,7 +83,7 @@ Older versions also read `pinot.jfr.directory`, `pinot.jfr.dumpPath`, `pinot.jfr
 
 - Each Pinot component (Controller, Broker, Server, Minion) runs its own recording. Components that run in the same JVM, for example in a quickstart, run one recording each, with the same name.
 - Reacts to `pinot.jfr.*` config updates at runtime, through the `jdk.jfr` API.
-- When Pinot stops a recording (for example `enabled=false`, or `instanceRegex` no longer matches), it first saves the recording to `<name>-<timestamp>.jfr` in the run directory of the repository. Each component keeps only its last saved recording.
+- When Pinot stops a running recording (for example, `enabled=false` or `instanceRegex` no longer matches), it saves `<name>-<instanceId>-<timestamp>.jfr` before closing it. Pinot writes the file to the JVM's repository run directory if one exists, otherwise to `dumppath` if configured, or to the JVM's working directory. Each component keeps only its last saved recording.
 - When the component stops while the JVM shuts down, Pinot leaves the recording to the JVM, so that `dumpOnExit` still works.
 - If the JVM starts with `-XX:StartFlightRecording`, Pinot ignores the `pinot.jfr.*` cluster configs and logs a warning, because the JVM flags own the recording.
 
@@ -145,7 +145,7 @@ Share only relevant chunks for triage.
 
 - **Crash** (for example `-XX:+CrashOnOutOfMemoryError`): the JVM writes `hs_err_pid<pid>.jfr` to `dumppath`. Read it directly.
 - **Kill** (`SIGKILL`, a container OOM kill): there is no dump. The newest chunk of the run directory is not complete, and `jfr` cannot read it. Put the other chunks in a directory, then run `jfr assemble <directory> <file.jfr>`.
-- **Stop through the cluster config**: read the `<name>-<timestamp>.jfr` file that Pinot saved in the run directory.
+- **Stop through the cluster config**: look for `<name>-<instanceId>-<timestamp>.jfr` in the repository run directory, configured dump path, or JVM working directory, as described above.
 
 ## Common pitfalls
 
