@@ -879,3 +879,4 @@
 - 2026-12-18T17:18:45.304Z — Merged previously blocked docs PR #1244 and verified the upstream comment; advanced the shared checkpoint to 2026-12-18T15:45:37Z. Slack: not sent.
 - 2026-12-18T18:17:16.073Z — No new upstream merges and no pending docs PRs. Checkpoint `2026-12-18T15:45:37Z`. Slack: not sent.
 - 2026-12-18T19:14:46.721Z — No new upstream merges and no pending docs PRs. Checkpoint `2026-12-18T15:45:37Z`. Slack: not sent.
+- 2026-12-18T20:16:47.267Z — Created docs PR #1299 for upstream #20606. Merged and verified the upstream link. Checkpoint `2026-12-18T19:44:46Z`. Slack: delivered.
