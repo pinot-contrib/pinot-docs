@@ -198,3 +198,13 @@ Shared checkpoint: `2026-12-18T19:44:46Z`. Slack: not sent; no new docs PRs.
 The paginated GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-18T19:44:46Z`. No docs follow-ups are pending.
 
 Shared checkpoint: `2026-12-18T19:44:46Z`. Slack: not sent; no new docs PRs.
+
+## 23:17 UTC — hourly check
+
+The paginated GitHub inventory and first-parent history matched three new upstream merges after `2026-12-18T19:44:46Z`. No previously pending docs PRs.
+
+- [Apache Pinot #20622](https://github.com/apache/pinot/pull/20622): Skipped. AWS SDK BOM version bump only (2.60.4 to 2.61.0); no Pinot user-facing configuration, API, or workflow change.
+- [Apache Pinot #20620](https://github.com/apache/pinot/pull/20620) → [Docs #1300](https://github.com/pinot-contrib/pinot-docs/pull/1300): Explain the JVM trust store default and the explicit private CA setting for the legacy HTTPS segment uploader. Local validation passed. All four hosted checks passed; the PR was squash-merged and the [upstream link verified](https://github.com/apache/pinot/pull/20620#issuecomment-7856175693).
+- [Apache Pinot #20605](https://github.com/apache/pinot/pull/20605) → [Docs #1301](https://github.com/pinot-contrib/pinot-docs/pull/1301): Explain how a numeric cast handles absent keys with null handling on or off, and how declared defaults are preserved. Local validation passed. All four hosted checks passed; the PR was squash-merged and the [upstream link verified](https://github.com/apache/pinot/pull/20605#issuecomment-7856183737).
+
+Shared checkpoint: `2026-12-18T23:17:44Z`. Slack: delivered.
