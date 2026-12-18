@@ -30,6 +30,8 @@ Use the stage stats visualizer or `EXPLAIN IMPLEMENTATION PLAN FOR` to see the q
 
 To see the planner's decisions, add `SET spoolsFeedback = true;` before the query. The response includes `responseMetadata.spools` with the selected `mode` and a `substitutions` array. Each entry identifies the affected stages, reports its `outcome`, and includes a `reason` when available. At the broker level, the `SPOOLS_APPLIED` and `SPOOLS_REJECTED_BY_GUARD` meters count applied substitutions and those rejected by the deadlock check.
 
+On builds that include [Apache Pinot #20517](https://github.com/apache/pinot/pull/20517), `REJECTED_REPLICATED_LEAF` means the candidate shared stage scans a table marked `is_replicated='true'`. That leaf uses the worker assignment of its receiver, so Pinot keeps separate leaf stages rather than sharing one across receivers. Stages above the replicated leaf can still be shared when the leaf keeps a single receiver. This restriction applies in both `auto` and `on` modes.
+
 ### Is this feature limited to WITH expressions? [](#q4-is-this-feature-limited-to-with-expressions)
 
 No, it works for any query with equivalent stages, no matter how they are written.
