@@ -67,3 +67,13 @@ The paginated GitHub inventory matched all 107 first-parent merges after `2026-1
 - [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
 
 Shared checkpoint: `2026-12-07T22:19:47Z` (unchanged because #1244 is pending). Slack: not sent; no new docs PRs.
+
+## 08:14 UTC — hourly check
+
+The paginated GitHub inventory matched all 108 first-parent merges after `2026-12-07T22:19:47Z`. One merge was new to the ledger.
+
+- [Apache Pinot #20614](https://github.com/apache/pinot/pull/20614) → [Docs #1291](https://github.com/pinot-contrib/pinot-docs/pull/1291): Documented canonical UUID primary-key validation for wrapped record-reader values and the continueOnError behavior. Local validation passed. All four hosted checks passed; the PR was squash-merged and the [upstream link was posted](https://github.com/apache/pinot/pull/20614#issuecomment-7834660262).
+
+- [Docs #1244](https://github.com/pinot-contrib/pinot-docs/pull/1244) remains open at its recorded head. Docs validation passed; both GitBook checks still report a duplicate revision.
+
+Shared checkpoint: `2026-12-07T22:19:47Z` (unchanged because #1244 is pending). Slack: delivered.
