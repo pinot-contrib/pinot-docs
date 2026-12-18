@@ -6,6 +6,8 @@ description: This section contains reference documentation for the STDDEVSAMP fu
 
 Returns the sample standard deviation of values in a group as `Double`. This is the square root of the sample variance (using Bessel's correction).
 
+From Apache Pinot 1.7.0, `STDDEV` is an alias for `STDDEV_SAMP` ([#20414](https://github.com/apache/pinot/pull/20414)), as in PostgreSQL, Trino and Calcite. MySQL's `STDDEV` is the population standard deviation, so use [`STDDEV_POP`](stddevpop.md) for that.
+
 ## Signature
 
 > STDDEVSAMP(colName)
