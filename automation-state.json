@@ -4000,21 +4000,21 @@
   "last_run_result": "partial",
   "last_run_id": "codex-hourly-20261218T142143Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-18T14:21:48Z",
-    "released_at": "2026-12-18T14:22:18Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261218T152513Z",
+    "status": "held",
+    "acquired_at": "2026-12-18T15:25:20Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-18T15:40:20Z",
     "prev_holder": "codex-hourly-20261218T142143Z"
   },
   "last_run_summary": "Skipped upstream PRs #20621 and #20624 (dependency-only POM bumps). Docs PR #1244 remains pending.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-18T14:21:48Z",
-    "released_at": "2026-12-18T14:22:18Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261218T152513Z",
+    "status": "held",
+    "acquired_at": "2026-12-18T15:25:20Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-18T15:40:20Z",
     "prev_holder": "codex-hourly-20261218T142143Z"
   },
   "recent_runs": [
