@@ -186,3 +186,9 @@ The paginated GitHub inventory and first-parent history matched one new upstream
 - [Apache Pinot #20606](https://github.com/apache/pinot/pull/20606) → [Docs #1299](https://github.com/pinot-contrib/pinot-docs/pull/1299): Documented single-column OPEN_STRUCT inputs to JSON_EXTRACT_SCALAR in multi-stage queries and which variants require leaf execution. Local validation passed. All four hosted checks passed; the PR was squash-merged and the [upstream link posted](https://github.com/apache/pinot/pull/20606#issuecomment-7852228993).
 
 Shared checkpoint: `2026-12-18T19:44:46Z`. Slack: delivered.
+
+## 21:12 UTC — hourly check
+
+The paginated GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-18T19:44:46Z`. No docs follow-ups are pending.
+
+Shared checkpoint: `2026-12-18T19:44:46Z`. Slack: not sent; no new docs PRs.
