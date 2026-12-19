@@ -4107,21 +4107,21 @@
   "last_run_result": "complete",
   "last_run_id": "codex-hourly-20261219T012612Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-19T01:26:55Z",
-    "released_at": "2026-12-19T01:30:16Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261219T022728Z",
+    "status": "held",
+    "acquired_at": "2026-12-19T02:28:11Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-19T02:43:11Z",
     "prev_holder": "codex-hourly-20261219T012612Z"
   },
   "last_run_summary": "Created docs PRs #1302 and #1303; merged #1302 and #1303. Verified both upstream links. Checkpoint `2026-12-19T00:59:52Z`. Slack: delivered.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-19T01:26:55Z",
-    "released_at": "2026-12-19T01:30:16Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261219T022728Z",
+    "status": "held",
+    "acquired_at": "2026-12-19T02:28:11Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-19T02:43:11Z",
     "prev_holder": "codex-hourly-20261219T012612Z"
   },
   "recent_runs": [
