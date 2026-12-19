@@ -397,6 +397,8 @@ Once the text index is enabled on one or more columns through a [table configura
 
 Text index is supported for both offline and real-time segments.
 
+On builds that include [Apache Pinot #20628](https://github.com/apache/pinot/pull/20628), if Lucene rejects a document because an analyzed term exceeds 32,766 bytes, Pinot keeps the row but writes no text for that document in the affected index. Text terms from that document do not match, but a match-all query (`*:*`) still includes the row. The limit is per analyzed term, not per input string. This applies to both per-column and per-segment Lucene text indexes. During an immutable segment build or rebuild, Pinot logs a warning and continues regardless of `continueOnError`; unrelated indexing failures are not handled this way.
+
 ### Text parsing and tokenization
 
 The original text document (denoted by a value in the column that has text index enabled) is parsed, tokenized and individual "indexable" terms are extracted. These terms are inserted into the index.
