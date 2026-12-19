@@ -16,3 +16,12 @@ The paginated GitHub inventory and first-parent history matched two new upstream
 - [Apache Pinot #20626](https://github.com/apache/pinot/pull/20626) → [Docs #1303](https://github.com/pinot-contrib/pinot-docs/pull/1303): Explain how complex-type ingestion resolves source names, and document the associated Thrift and CLP input behavior changes. Local validation and four hosted checks passed. Squash-merged and [verified the upstream link](https://github.com/apache/pinot/pull/20626#issuecomment-7858377726).
 
 Shared checkpoint: `2026-12-19T00:59:52Z`. Slack: delivered.
+
+## 02:27 UTC — hourly check
+
+The paginated GitHub inventory and first-parent history matched two new upstream merges after `2026-12-19T00:59:52Z`. No previously pending docs PRs.
+
+- [Apache Pinot #20487](https://github.com/apache/pinot/pull/20487) → [Docs #1304](https://github.com/pinot-contrib/pinot-docs/pull/1304): Explain the explicit GetZnode permission for trusted operators using either file-based or ZooKeeper-managed controller Basic Auth. Local validation and four hosted checks passed. Squash-merged and [verified the upstream link](https://github.com/apache/pinot/pull/20487#issuecomment-7859295317).
+- [Apache Pinot #20628](https://github.com/apache/pinot/pull/20628) → [Docs #1305](https://github.com/pinot-contrib/pinot-docs/pull/1305): Explain what happens to the row and its search matches when Lucene rejects a document because a term exceeds its byte limit. Local validation and four hosted checks passed. Squash-merged and [verified the upstream link](https://github.com/apache/pinot/pull/20628#issuecomment-7859289736).
+
+Shared checkpoint: `2026-12-19T02:23:17Z`. Slack: delivered.

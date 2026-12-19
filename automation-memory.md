@@ -885,3 +885,4 @@
 - 2026-12-18T23:17:42.853Z — Created docs PRs #1300 and #1301; merged #1300 and #1301. Skipped upstream #20622 (dependency-only). Verified both upstream links. Checkpoint `2026-12-18T23:17:44Z`. Slack: delivered.
 - 2026-12-19T00:22:43.145Z — Skipped upstream #20623 (dependency-only POM bump). No docs follow-ups pending. Checkpoint `2026-12-18T23:28:22Z`. Slack: not sent.
 - 2026-12-19T01:26:12.309Z — Created docs PRs #1302 and #1303; merged #1302 and #1303. Verified both upstream links. Checkpoint `2026-12-19T00:59:52Z`. Slack: delivered.
+- 2026-12-19T02:27:28.941Z — Created docs PRs #1304 and #1305; merged #1304 and #1305. Verified both upstream links. Checkpoint `2026-12-19T02:23:17Z`. Slack: delivered.
