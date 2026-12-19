@@ -25,3 +25,9 @@ The paginated GitHub inventory and first-parent history matched two new upstream
 - [Apache Pinot #20628](https://github.com/apache/pinot/pull/20628) → [Docs #1305](https://github.com/pinot-contrib/pinot-docs/pull/1305): Explain what happens to the row and its search matches when Lucene rejects a document because a term exceeds its byte limit. Local validation and four hosted checks passed. Squash-merged and [verified the upstream link](https://github.com/apache/pinot/pull/20628#issuecomment-7859289736).
 
 Shared checkpoint: `2026-12-19T02:23:17Z`. Slack: delivered.
+
+## 03:30 UTC — hourly check
+
+The paginated GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-19T02:23:17Z`. No docs follow-ups are pending.
+
+Shared checkpoint: `2026-12-19T02:23:17Z`. Slack: not sent; no new docs PRs.
