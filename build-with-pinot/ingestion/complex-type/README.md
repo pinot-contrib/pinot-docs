@@ -257,6 +257,10 @@ Note that:
   * `ALL`- Converts the array of primitive values to JSON string.
   * `NONE`- Does not do any conversion.
 
+On builds that include [Apache Pinot #20626](https://github.com/apache/pinot/pull/20626), Pinot reads the matching source fields during streaming ingestion and file-based segment generation. With delimiter `_`, a flat field named `order_id` keeps its name, and `{"ship_to": {"city": "Paris"}}` supplies `ship_to_city`. If `prefixesToRename` maps `input` to `order`, `inputId` supplies `orderId`. Pinot renames each field at most once. If both the original and renamed fields have values, the row fails or is marked incomplete when `continueOnError` is enabled.
+
+Avoid names that collide after flattening. For example, with delimiter `_`, both `{"a": {"b_c": 1}}` and `{"a_b": {"c": 2}}` produce `a_b_c` if present in the same record. In this case Pinot keeps the value from the shorter key (`a`), so `a_b_c` is `1`.
+
 You can find the full specifications of the table config [here](https://github.com/apache/pinot/blob/master/pinot-tools/src/main/resources/examples/stream/meetupRsvpComplexType/meetupRsvpComplexType_realtime_table_config.json) and the table schema [here](https://github.com/apache/pinot/blob/master/pinot-tools/src/main/resources/examples/stream/meetupRsvpComplexType/meetupRsvpComplexType_schema.json).
 
 You can then query the table with primitive values using the following SQL query:

@@ -155,6 +155,8 @@ configs:
 Thrift requires the generated class using `.thrift` file to parse the data. The `.class` file should be available in the Pinot's `classpath`. You can put the files in the `lib/` folder of Pinot distribution directory.
 {% endhint %}
 
+On builds that include [Apache Pinot #20626](https://github.com/apache/pinot/pull/20626), the Thrift reader treats an unset optional primitive field as null instead of returning the Thrift type's default (for example, `0` for `i32`). Pinot's normal ingestion null handling then applies.
+
 ### Parquet
 
 ```
