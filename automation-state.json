@@ -4077,21 +4077,21 @@
   "last_run_result": "complete",
   "last_run_id": "codex-hourly-20261219T002243Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-19T00:23:50Z",
-    "released_at": "2026-12-19T00:24:41Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261219T012612Z",
+    "status": "held",
+    "acquired_at": "2026-12-19T01:26:55Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-19T01:41:55Z",
     "prev_holder": "codex-hourly-20261219T002243Z"
   },
   "last_run_summary": "Skipped upstream #20623 (dependency-only POM bump). No docs follow-ups pending. Checkpoint `2026-12-18T23:28:22Z`. Slack: not sent.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-19T00:23:50Z",
-    "released_at": "2026-12-19T00:24:41Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261219T012612Z",
+    "status": "held",
+    "acquired_at": "2026-12-19T01:26:55Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-19T01:41:55Z",
     "prev_holder": "codex-hourly-20261219T002243Z"
   },
   "recent_runs": [
