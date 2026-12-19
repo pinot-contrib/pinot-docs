@@ -38,6 +38,10 @@ Each entry in `sourceFieldConfigs` has the following shape:
 
 Pinot validates `sourceFieldConfigs` per phase. The same source field can appear once with `preComplexTypeTransform: true` and once with `preComplexTypeTransform: false`, but it cannot appear twice in the same phase.
 
+For upsert and dedup tables, follow the [UUID primary-key requirements](schema.md#uuid) when a source field feeds a `UUID` primary-key column. In row-based ingestion on builds that include [Apache Pinot #20627](https://github.com/apache/pinot/pull/20627), `UUID` and `UUID_ARRAY` source conversions check for canonical lowercase UUID text before converting it to bytes. This also applies when complex-type processing renames the field or unnests the array into the key column. A noncanonical element fails conversion of the whole array. With `continueOnError: true`, Pinot sets the affected field to null and marks the record incomplete instead of throwing a conversion error.
+
+Use `UUID` or `UUID_ARRAY` for text input. `BYTES` and `BYTES_ARRAY` source conversions do not accept string input for UUID primary keys.
+
 ### Example
 
 ```json
