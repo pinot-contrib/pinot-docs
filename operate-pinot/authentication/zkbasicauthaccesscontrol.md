@@ -50,6 +50,8 @@ With the factory configured in step 1, internal components, external users, and 
 
 The controller applies each user's CRUD permissions to cluster-level endpoints as well as table-specific endpoints. An explicit permission list is restrictive; an empty permission list retains legacy wildcard access. Invalid credentials return HTTP `401`, while an authenticated user without the required permission receives HTTP `403`. Before upgrading controllers, follow the [segment-uploader rolling upgrade requirement](basic-auth-access-control.md#controller-authentication-and-authorization).
 
+On builds that include [Apache Pinot #20487](https://github.com/apache/pinot/pull/20487), raw ZooKeeper reads require a [separate controller action grant](basic-auth-access-control.md#controller-authentication-and-authorization). For a trusted operator who needs those reads, add `GetZnode` to the user's `fineGrainedPermissions` list in the user configuration. Keep the existing CRUD permissions; the action grant does not replace `READ` access or the unrestricted table scope requirement.
+
 **5. Enable ACL enforcement on the Broker**
 
 ```
