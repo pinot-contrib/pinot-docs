@@ -85,6 +85,7 @@ Assuming the user wants to encode `message` and `logPath` as in the example, the
 
 * `stream.kafka.decoder.prop.fieldsForClpEncoding` is a comma-separated list of names for fields that should be encoded with CLP.
 * `stream.kafka.decoder.prop.removeProcessedFields` is optional. When set to `true`, Pinot removes the original input field after writing the derived CLP columns (`<field>_logtype`, `<field>_dictionaryVars`, `<field>_encodedVars`). The default is `false`, which keeps the original field alongside the derived columns.
+* On builds that include [Apache Pinot #20626](https://github.com/apache/pinot/pull/20626), `stream.kafka.decoder.prop.topicNameDestinationColumn` fills the configured column with the Kafka topic name only when the message has no value for that column. The derived CLP columns take precedence over message fields with the same name.
 * We use [variable-length dictionaries](../../../reference/configuration-reference/table.md#table-index-config) for the logtype and dictionary variables since their length can vary significantly.
 
 ### Schema
