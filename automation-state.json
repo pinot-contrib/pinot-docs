@@ -4137,21 +4137,21 @@
   "last_run_result": "complete",
   "last_run_id": "codex-hourly-20261220T094030Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-20T09:41:13Z",
-    "released_at": "2026-12-20T09:41:45Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261220T103600Z",
+    "status": "held",
+    "acquired_at": "2026-12-20T10:36:43Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-20T10:51:43Z",
     "prev_holder": "codex-hourly-20261220T094030Z"
   },
   "last_run_summary": "No new upstream merges and no pending docs PRs.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-20T09:41:13Z",
-    "released_at": "2026-12-20T09:41:45Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261220T103600Z",
+    "status": "held",
+    "acquired_at": "2026-12-20T10:36:43Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-20T10:51:43Z",
     "prev_holder": "codex-hourly-20261220T094030Z"
   },
   "recent_runs": [
