@@ -483,6 +483,8 @@ $ curl -X POST "{controllerHost}/tables/{tableName}/pauseConsumption?batchSize=5
 
 `batchSize` limits how many consuming segments Pinot commits in one batch. `batchStatusCheckIntervalSec` and `batchStatusCheckTimeoutSec` control how often and how long the controller waits for each batch to finish before moving on or failing the pause request.
 
+When you resume a table that ingests from multiple topics without specifying a new offset, Pinot checks each partition's saved offset against the earliest offset still available for that partition. Pinot resumes from the saved offset if the stream still retains it, even when the topic is configured to start new partitions at `largest`. If the saved offset has expired, Pinot reports stream data loss and resumes from the earliest offset still available.
+
 When a `Pause` request is issued, the controller instructs the real-time servers hosting your table to commit their consuming segments immediately. However, the commit process may take some time to complete. Note that `Pause` and `Resume` requests are async. An `OK` response means that instructions for pausing or resuming has been successfully sent to the real-time server. If you want to know if the consumption has actually stopped or resumed, issue a pause status request.
 
 ```bash
