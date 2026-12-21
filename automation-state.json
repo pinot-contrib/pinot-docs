@@ -4188,6 +4188,18 @@
       "upstream_merge_sha": "f7a4432c8da8143c6e823f8f90a998c379be2441",
       "upstream_url": "https://github.com/apache/pinot/pull/20648",
       "note": "Google Cloud libraries BOM version bump in pom.xml only; no documented Pinot configuration or user action changed."
+    },
+    "20518": {
+      "decision": "pending_docs_checks",
+      "merged_at": "2026-12-21T14:02:42Z",
+      "upstream_merge_sha": "e45646218ff23c0ed91adf16d725d86e6e19475f",
+      "upstream_url": "https://github.com/apache/pinot/pull/20518",
+      "note": "Explain how thrown multi-stage leaf failures appear in query responses, including hybrid table diagnostics.",
+      "docs_pr": 1308,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1308",
+      "docs_head_sha": "6a4d5083d9e4a0525dc832ca56ac80009fb5d34a",
+      "creation_run_id": "codex-hourly-20261221T141022Z",
+      "creation_slack_status": "pending"
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
