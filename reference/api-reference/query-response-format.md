@@ -22,6 +22,8 @@ Cursor-backed responses still use the same `resultTable` shape, but the `rows` a
 
 Check the response's `exceptions` array even when `resultTable.rows` is present. In single-stage queries on builds that include [Apache Pinot #19982](https://github.com/apache/pinot/pull/19982), query error code `428` (`DataTableDeserializationError`) means the broker could not decode a server response. The broker reports the error without waiting for that server to time out. Rows from other servers may still be present, so do not treat the result as complete. To investigate, correlate the query with the broker logs for the affected server.
 
+In multi-stage queries on builds that include [Apache Pinot #20518](https://github.com/apache/pinot/pull/20518), an unexpected failure while a server reads or processes table data at the leaf stage fails the query instead of returning a successful empty or partial result. If the OFFLINE or REALTIME side of a hybrid table throws, Pinot reports the failure in `exceptions` and cancels the other side's work on that leaf. For an unexpected hybrid-side failure, error code `450` (`InternalError`) includes the physical table name in the message. An explicit termination, such as query cancellation, keeps its own error code.
+
 ## Cursor Fields
 
 When a query is submitted with `getCursor=true`, Pinot adds cursor metadata around the normal broker response:
