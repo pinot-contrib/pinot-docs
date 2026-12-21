@@ -78,3 +78,13 @@ Shared checkpoint: `2026-12-21T08:16:27Z`. Slack: not sent; no new docs PRs.
 The paginated GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-21T08:16:27Z`. No docs follow-ups are pending.
 
 Shared checkpoint: `2026-12-21T08:16:27Z`. Slack: not sent; no new docs PRs.
+
+## 13:12 UTC — hourly check
+
+GitHub's merged PR inventory matched the first-parent history. All three merges updated dependency versions in `pom.xml` only:
+
+- [Apache Pinot #20642](https://github.com/apache/pinot/pull/20642): Reactor Netty bump; no docs follow-up.
+- [Apache Pinot #20644](https://github.com/apache/pinot/pull/20644): AWS SDK BOM bump; no docs follow-up.
+- [Apache Pinot #20648](https://github.com/apache/pinot/pull/20648): Google Cloud libraries BOM bump; no docs follow-up.
+
+Shared checkpoint advanced from `2026-12-21T08:16:27Z` to `2026-12-21T12:37:22Z`. No pending docs follow-ups. Slack: not sent; no new docs PRs.

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "description": "Durable state for the pinot-docs automation (routine rt_r0leJefO3D). Contains NO secrets (no tokens, no webhook). Checkpoint + processed-PR ledger only.",
-  "last_processed_merged_at": "2026-12-21T08:16:27Z",
-  "last_successful_run": "2026-12-21T12:09:14Z",
+  "last_processed_merged_at": "2026-12-21T12:37:22Z",
+  "last_successful_run": "2026-12-21T13:13:59Z",
   "bootstrapped_from_migrated_checkpoint": true,
   "bootstrap_run_utc": "2026-10-27T00:20:00Z",
   "most_recent_completed_pair": {
@@ -4167,28 +4167,49 @@
       "docs_merged_at": "2026-12-21T09:12:59Z",
       "docs_merge_sha": "91b4f04d387ae34d03b142fd5c6c5f3ed4f8b299",
       "upstream_comment": "https://github.com/apache/pinot/pull/20525#issuecomment-7907247145"
+    },
+    "20642": {
+      "decision": "skipped",
+      "merged_at": "2026-12-21T12:35:57Z",
+      "upstream_merge_sha": "05c2b35abaea1be1f86f0d94bea82392aec6dcbe",
+      "upstream_url": "https://github.com/apache/pinot/pull/20642",
+      "note": "Reactor Netty version bump in pom.xml only; no documented Pinot configuration or user action changed."
+    },
+    "20644": {
+      "decision": "skipped",
+      "merged_at": "2026-12-21T12:36:39Z",
+      "upstream_merge_sha": "9e7eaf6ea1416a35fae0ccc949349d86662e8fe0",
+      "upstream_url": "https://github.com/apache/pinot/pull/20644",
+      "note": "AWS SDK BOM version bump in pom.xml only; no documented Pinot configuration or user action changed."
+    },
+    "20648": {
+      "decision": "skipped",
+      "merged_at": "2026-12-21T12:37:22Z",
+      "upstream_merge_sha": "f7a4432c8da8143c6e823f8f90a998c379be2441",
+      "upstream_url": "https://github.com/apache/pinot/pull/20648",
+      "note": "Google Cloud libraries BOM version bump in pom.xml only; no documented Pinot configuration or user action changed."
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
   "last_run_result": "complete",
-  "last_run_id": "codex-hourly-20261221T120820Z",
+  "last_run_id": "codex-hourly-20261221T131252Z",
   "lock": {
-    "holder": "codex-hourly-20261221T131252Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-21T13:13:12Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-21T13:33:12Z",
-    "prev_holder": "codex-hourly-20261221T120820Z"
+    "released_at": "2026-12-21T13:13:59Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261221T131252Z"
   },
-  "last_run_summary": "No new upstream merges and no pending docs PRs.",
+  "last_run_summary": "Reviewed three dependency-only merges; none needed a docs follow-up.",
   "run_history_note": "",
   "lease": {
-    "holder": "codex-hourly-20261221T131252Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-21T13:13:12Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-21T13:33:12Z",
-    "prev_holder": "codex-hourly-20261221T120820Z"
+    "released_at": "2026-12-21T13:13:59Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261221T131252Z"
   },
   "recent_runs": [
     {
@@ -12375,9 +12396,25 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-21T08:16:27Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261221T131252Z",
+      "started_utc": "2026-12-21T13:12:52.072Z",
+      "finished_utc": "2026-12-21T13:13:59Z",
+      "result": "complete",
+      "new_prs": [
+        20642,
+        20644,
+        20648
+      ],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-21T12:37:22Z",
+      "slack_status": "not_sent_no_new_docs_prs"
     }
   ],
-  "last_run_note": "No upstream merges after checkpoint 2026-12-21T08:16:27Z. No docs PRs pending. Slack: not sent.",
+  "last_run_note": "Reviewed three dependency-only merges; none needed a docs follow-up.",
   "run_log": [
     {
       "run_id": "run-20261107T100112Z-opus48-875",
@@ -20756,6 +20793,22 @@
       "docs_prs_merged": [],
       "pending_docs_prs": [],
       "checkpoint": "2026-12-21T08:16:27Z",
+      "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261221T131252Z",
+      "started_utc": "2026-12-21T13:12:52.072Z",
+      "finished_utc": "2026-12-21T13:13:59Z",
+      "result": "complete",
+      "new_prs": [
+        20642,
+        20644,
+        20648
+      ],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-21T12:37:22Z",
       "slack_status": "not_sent_no_new_docs_prs"
     }
   ],
@@ -29173,18 +29226,38 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-21T08:16:27Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261221T131252Z",
+      "started_utc": "2026-12-21T13:12:52.072Z",
+      "finished_utc": "2026-12-21T13:13:59Z",
+      "result": "complete",
+      "new_prs": [
+        20642,
+        20644,
+        20648
+      ],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-21T12:37:22Z",
+      "slack_status": "not_sent_no_new_docs_prs"
     }
   ],
   "last_run": {
-    "run_id": "codex-hourly-20261221T120820Z",
-    "started_utc": "2026-12-21T12:08:20.707Z",
-    "finished_utc": "2026-12-21T12:09:14Z",
+    "run_id": "codex-hourly-20261221T131252Z",
+    "started_utc": "2026-12-21T13:12:52.072Z",
+    "finished_utc": "2026-12-21T13:13:59Z",
     "result": "complete",
-    "new_prs": [],
+    "new_prs": [
+      20642,
+      20644,
+      20648
+    ],
     "docs_prs_created": [],
     "docs_prs_merged": [],
     "pending_docs_prs": [],
-    "checkpoint": "2026-12-21T08:16:27Z",
+    "checkpoint": "2026-12-21T12:37:22Z",
     "slack_status": "not_sent_no_new_docs_prs"
   }
 }
