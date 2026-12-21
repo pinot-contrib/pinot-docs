@@ -1475,7 +1475,13 @@
       "decision": "docs_created",
       "docs_pr": 1148,
       "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1148",
-      "merged_at": "2026-10-26T23:24:33Z"
+      "merged_at": "2026-10-26T23:24:33Z",
+      "upstream_merge_sha": "19dec509431436925b33d7b981fe489c02cb7f17",
+      "upstream_url": "https://github.com/apache/pinot/pull/19862",
+      "docs_head_sha": "29813a53eb178da343a161c4f194087c86be40e0",
+      "docs_merged_at": "2026-10-27T00:12:51Z",
+      "docs_merge_sha": "b73cb1bca2f52ebc7c4b472e984189ceced98779",
+      "upstream_comment": "https://github.com/apache/pinot/pull/19862#issuecomment-6430420263"
     },
     "19873": {
       "decision": "not_relevant",
@@ -4131,6 +4137,18 @@
       "docs_merged_at": "2026-12-19T02:30:10Z",
       "docs_merge_sha": "a82414baec05026eaace7e7569f7af3f319c9851",
       "upstream_comment": "https://github.com/apache/pinot/pull/20628#issuecomment-7859289736"
+    },
+    "20574": {
+      "decision": "pending_docs_checks",
+      "merged_at": "2026-12-21T04:57:28Z",
+      "upstream_merge_sha": "2a14a57d2f1946d74f0c721dce23c80257e335d3",
+      "upstream_url": "https://github.com/apache/pinot/pull/20574",
+      "note": "Explain how multi-topic resume preserves saved offsets and handles expired offsets.",
+      "docs_pr": 1306,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1306",
+      "docs_head_sha": "de55bb3992b2b8747db58a9d512df025ae2a4d8b",
+      "creation_run_id": "codex-hourly-20261221T051915Z",
+      "creation_slack_status": "pending"
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
