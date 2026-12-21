@@ -4152,6 +4152,18 @@
       "docs_merged_at": "2026-12-21T05:22:43Z",
       "docs_merge_sha": "f2c1cf3f1c1e113bd93eb31d4e7cee543ddf9ea1",
       "upstream_comment": "https://github.com/apache/pinot/pull/20574#issuecomment-7902495128"
+    },
+    "20525": {
+      "decision": "pending_docs_checks",
+      "merged_at": "2026-12-21T08:16:27Z",
+      "upstream_merge_sha": "3b786c0d55006d9d7e0d2f8e59f8fa4ad49a21bc",
+      "upstream_url": "https://github.com/apache/pinot/pull/20525",
+      "note": "Document the schema column-name modes and controller validation without claiming query-engine alias support.",
+      "docs_pr": 1307,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1307",
+      "docs_head_sha": "e2253e0ecd1f070b3b2f4149e4483115c7866a5d",
+      "creation_run_id": "codex-hourly-20261221T090919Z",
+      "creation_slack_status": "pending"
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
