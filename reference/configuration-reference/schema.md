@@ -28,10 +28,25 @@ Use a schema to define the column names, data types, null-handling behavior, and
 | `description` | - | omitted | Optional human-readable description of the schema. |
 | `tags` | - | omitted | Optional list of tags for categorizing the schema. |
 | `enableColumnBasedNullHandling` | 1.1.0 | `false` | When `true`, enables column-based null handling. When `false`, Pinot uses table-based null handling. See [Null value support](../../build-with-pinot/querying-and-sql/null-value-support.md). |
+| `columnNameMode` | - | `NAME` | Optional policy for column aliases. See [Column name modes](#column-name-modes). |
 | `dimensionFieldSpecs` | - | `[]` | Dimension-column definitions. See [DimensionFieldSpecs](#dimensionfieldspecs). |
 | `metricFieldSpecs` | - | `[]` | Metric-column definitions. See [MetricFieldSpecs](#metricfieldspecs). |
 | `dateTimeFieldSpecs` | - | `[]` | Time-column definitions. A schema can define multiple time columns. New schema submissions must use `dateTimeFieldSpecs`; controller REST validation rejects the deprecated `TimeFieldSpec` (`fieldType=TIME`). See [DateTimeFieldSpecs](#datetimefieldspecs). |
 | `complexFieldSpecs` | - | `[]` | Complex-column definitions. Pinot currently supports `MAP` and `OPEN_STRUCT` through this section. See [ComplexFieldSpecs](#complexfieldspecs). |
+
+### Column name modes
+
+[Apache Pinot #20525](https://github.com/apache/pinot/pull/20525) adds the schema setting and controller validation. That change alone does not enable either query engine to resolve column aliases.
+
+| Mode | Names the controller validates for alias resolution |
+| --- | --- |
+| `NAME` | The default. Adds no alias validation. |
+| `NAME_AND_ALIASES` | Every column's physical name and every alias. |
+| `ALIASES_OVERRIDE` | The aliases of columns that have them, and the physical names of columns without aliases. |
+
+In either alias mode, a name cannot refer to two different columns. The controller uses the cluster's `enable.case.insensitive` setting when checking for duplicates. Aliases cannot be blank or match virtual column names such as `$docId`, even with different casing. The controller treats updates that remove a previously valid name or make it refer to a different column as backward incompatible.
+
+Changing the mode does not rename columns stored in segments or change the physical names used in table and index configuration. Use schema JSON for non-default modes: `SHOW CREATE TABLE` cannot represent them.
 
 ## Example Schema
 
