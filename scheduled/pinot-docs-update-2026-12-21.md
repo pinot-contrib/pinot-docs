@@ -94,3 +94,9 @@ Shared checkpoint advanced from `2026-12-21T08:16:27Z` to `2026-12-21T12:37:22Z`
 [Apache Pinot #20518](https://github.com/apache/pinot/pull/20518) → [docs #1308](https://github.com/pinot-contrib/pinot-docs/pull/1308), squash-merged after docs validation and both GitBook checks passed on the exact PR head. [Upstream comment](https://github.com/apache/pinot/pull/20518#issuecomment-7914861740). The query response reference now covers thrown multi-stage leaf failures, including hybrid-table diagnostics.
 
 Shared checkpoint advanced from `2026-12-21T12:37:22Z` to `2026-12-21T14:02:42Z`. Slack summary: delivered.
+
+## 15:12 UTC — hourly check
+
+The paginated GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-21T14:02:42Z`. No docs follow-ups are pending.
+
+Shared checkpoint: `2026-12-21T14:02:42Z`. Slack: not sent; no new docs PRs.
