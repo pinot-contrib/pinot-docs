@@ -36,3 +36,9 @@ Shared checkpoint: `2026-12-19T02:23:17Z`. Slack: not sent; no new docs PRs.
 - Reconciled the earlier [#19862](https://github.com/apache/pinot/pull/19862) ledger entry against the already merged [docs #1148](https://github.com/pinot-contrib/pinot-docs/pull/1148) and its existing upstream comment. No duplicate write.
 
 Shared checkpoint advanced from `2026-12-19T02:23:17Z` to `2026-12-21T04:57:28Z`. Slack summary: delivered.
+
+## 06:15 UTC — hourly check
+
+The paginated GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-21T04:57:28Z`. No docs follow-ups are pending.
+
+Shared checkpoint: `2026-12-21T04:57:28Z`. Slack: not sent; no new docs PRs.
