@@ -4158,21 +4158,21 @@
   "last_run_result": "complete",
   "last_run_id": "codex-hourly-20261221T051915Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-21T05:19:50Z",
-    "released_at": "2026-12-21T05:23:28Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261221T061516Z",
+    "status": "held",
+    "acquired_at": "2026-12-21T06:15:37Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-21T06:35:37Z",
     "prev_holder": "codex-hourly-20261221T051915Z"
   },
   "last_run_summary": "Merged docs #1306 for Apache Pinot #20574 and linked it upstream. Verified the historical #19862 follow-up without duplicating it.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-21T05:19:50Z",
-    "released_at": "2026-12-21T05:23:28Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261221T061516Z",
+    "status": "held",
+    "acquired_at": "2026-12-21T06:15:37Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-21T06:35:37Z",
     "prev_holder": "codex-hourly-20261221T051915Z"
   },
   "recent_runs": [
