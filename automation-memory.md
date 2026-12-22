@@ -967,3 +967,4 @@
 - 2026-12-22T09:39:06.798Z — Reviewed #20580; the new Java helper does not change existing Pinot behavior or the documented plugin contract. Checkpoint `2026-12-22T09:04:38Z`. Slack: not sent.
 - 2026-12-22T10:43:08.125Z — No new upstream merges and no pending docs PRs. Checkpoint `2026-12-22T09:04:38Z`. Slack: not sent.
 - 2026-12-22T11:45:38.779Z — No new upstream merges and no pending docs PRs. Checkpoint `2026-12-22T09:04:38Z`. Slack: not sent.
+- 2026-12-22T12:42:08.997Z — No new upstream merges and no pending docs PRs. Checkpoint `2026-12-22T09:04:38Z`. Slack: not sent.
