@@ -4203,6 +4203,25 @@
       "docs_merged_at": "2026-12-21T14:12:27Z",
       "docs_merge_sha": "d1085679b00c8b1e6a1008ec3e8375f19e1aecca",
       "upstream_comment": "https://github.com/apache/pinot/pull/20518#issuecomment-7914861740"
+    },
+    "20572": {
+      "decision": "pending_docs_checks",
+      "merged_at": "2026-12-22T02:57:11Z",
+      "upstream_merge_sha": "3d6b7b85bbe5b5945fed496180c00305ef1a2f27",
+      "upstream_url": "https://github.com/apache/pinot/pull/20572",
+      "note": "Explain automatic mailbox channel refresh after a pod restart and which DNS settings to check.",
+      "docs_pr": 1309,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1309",
+      "docs_head_sha": "828feae245b9243561cce5411ef19495c69baa66",
+      "creation_run_id": "codex-hourly-20261222T032632Z",
+      "creation_slack_status": "pending"
+    },
+    "20619": {
+      "decision": "skipped",
+      "merged_at": "2026-12-22T02:57:34Z",
+      "upstream_merge_sha": "6279c864cad47958590028d3cbf9e751f8c223a0",
+      "upstream_url": "https://github.com/apache/pinot/pull/20619",
+      "note": "Internal leaf-request builder now preserves a reusable input query for custom callers; built-in SQL queries and documented APIs and settings are unchanged."
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
