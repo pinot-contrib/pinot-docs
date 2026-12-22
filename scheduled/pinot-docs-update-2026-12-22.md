@@ -78,3 +78,13 @@ Shared checkpoint: `2026-12-22T09:04:38Z`. Slack: not sent; no new docs PRs.
 The paginated GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-22T09:04:38Z`. No docs follow-ups are pending.
 
 Shared checkpoint: `2026-12-22T09:04:38Z`. Slack: not sent; no new docs PRs.
+
+## 13:38 UTC — hourly check
+
+GitHub's merged PR inventory matched first-parent history. The three merges changed only dependency versions in `pom.xml`:
+
+- [Apache Pinot #20654](https://github.com/apache/pinot/pull/20654): AWS SDK BOM bump; no docs follow-up.
+- [Apache Pinot #20655](https://github.com/apache/pinot/pull/20655): Protobuf BOM bump; no docs follow-up.
+- [Apache Pinot #20656](https://github.com/apache/pinot/pull/20656): RoaringBitmap bump; no docs follow-up.
+
+Shared checkpoint advanced from `2026-12-22T09:04:38Z` to `2026-12-22T13:08:20Z`. No pending docs follow-ups. Slack: not sent; no new docs PRs.

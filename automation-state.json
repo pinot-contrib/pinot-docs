@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "description": "Durable state for the pinot-docs automation (routine rt_r0leJefO3D). Contains NO secrets (no tokens, no webhook). Checkpoint + processed-PR ledger only.",
-  "last_processed_merged_at": "2026-12-22T09:04:38Z",
-  "last_successful_run": "2026-12-22T12:42:34Z",
+  "last_processed_merged_at": "2026-12-22T13:08:20Z",
+  "last_successful_run": "2026-12-22T13:39:26Z",
   "bootstrapped_from_migrated_checkpoint": true,
   "bootstrap_run_utc": "2026-10-27T00:20:00Z",
   "most_recent_completed_pair": {
@@ -4247,28 +4247,49 @@
       "upstream_merge_sha": "0a348d659a9efe171885bafe279ea3bd53a0a6c1",
       "upstream_url": "https://github.com/apache/pinot/pull/20580",
       "note": "Adds a Java helper for tools to copy a loaded immutable segment; no production caller, operator-facing endpoint, configuration change, or new SegmentDirectory plugin requirement."
+    },
+    "20654": {
+      "decision": "skipped",
+      "merged_at": "2026-12-22T13:07:17Z",
+      "upstream_merge_sha": "fe6f1f383779aef1523ec9fea513f9c49ae17bf0",
+      "upstream_url": "https://github.com/apache/pinot/pull/20654",
+      "note": "AWS SDK BOM version bump in pom.xml only; no documented Pinot configuration or user action changed."
+    },
+    "20655": {
+      "decision": "skipped",
+      "merged_at": "2026-12-22T13:07:47Z",
+      "upstream_merge_sha": "c12bf8fb67a1d2540809a1992800efd96fc9a185",
+      "upstream_url": "https://github.com/apache/pinot/pull/20655",
+      "note": "Protobuf BOM version bump in pom.xml only; no documented Pinot configuration or user action changed."
+    },
+    "20656": {
+      "decision": "skipped",
+      "merged_at": "2026-12-22T13:08:20Z",
+      "upstream_merge_sha": "e94df878db83b6b1e8bd42ac9d0bd495f36839de",
+      "upstream_url": "https://github.com/apache/pinot/pull/20656",
+      "note": "RoaringBitmap version bump in pom.xml only; no documented Pinot configuration or user action changed."
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
   "last_run_result": "complete",
-  "last_run_id": "codex-hourly-20261222T124208Z",
+  "last_run_id": "codex-hourly-20261222T133810Z",
   "lock": {
-    "holder": "codex-hourly-20261222T133810Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-22T13:38:40Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-22T13:58:40Z",
-    "prev_holder": "codex-hourly-20261222T124208Z"
+    "released_at": "2026-12-22T13:39:26Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261222T133810Z"
   },
-  "last_run_summary": "No new upstream merges and no pending docs PRs.",
+  "last_run_summary": "Reviewed three dependency-only merges; none needed a docs follow-up.",
   "run_history_note": "",
   "lease": {
-    "holder": "codex-hourly-20261222T133810Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-22T13:38:40Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-22T13:58:40Z",
-    "prev_holder": "codex-hourly-20261222T124208Z"
+    "released_at": "2026-12-22T13:39:26Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261222T133810Z"
   },
   "recent_runs": [
     {
@@ -12768,9 +12789,25 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-22T09:04:38Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261222T133810Z",
+      "started_utc": "2026-12-22T13:38:10.087Z",
+      "finished_utc": "2026-12-22T13:39:26Z",
+      "result": "complete",
+      "new_prs": [
+        20654,
+        20655,
+        20656
+      ],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-22T13:08:20Z",
+      "slack_status": "not_sent_no_new_docs_prs"
     }
   ],
-  "last_run_note": "No upstream merges after checkpoint 2026-12-22T09:04:38Z. No docs PRs pending. Slack: not sent.",
+  "last_run_note": "Reviewed three dependency-only merges; none needed a docs follow-up.",
   "run_log": [
     {
       "run_id": "run-20261107T100112Z-opus48-875",
@@ -21462,6 +21499,22 @@
       "docs_prs_merged": [],
       "pending_docs_prs": [],
       "checkpoint": "2026-12-22T09:04:38Z",
+      "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261222T133810Z",
+      "started_utc": "2026-12-22T13:38:10.087Z",
+      "finished_utc": "2026-12-22T13:39:26Z",
+      "result": "complete",
+      "new_prs": [
+        20654,
+        20655,
+        20656
+      ],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-22T13:08:20Z",
       "slack_status": "not_sent_no_new_docs_prs"
     }
   ],
@@ -30192,18 +30245,38 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-22T09:04:38Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261222T133810Z",
+      "started_utc": "2026-12-22T13:38:10.087Z",
+      "finished_utc": "2026-12-22T13:39:26Z",
+      "result": "complete",
+      "new_prs": [
+        20654,
+        20655,
+        20656
+      ],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-22T13:08:20Z",
+      "slack_status": "not_sent_no_new_docs_prs"
     }
   ],
   "last_run": {
-    "run_id": "codex-hourly-20261222T124208Z",
-    "started_utc": "2026-12-22T12:42:08.997Z",
-    "finished_utc": "2026-12-22T12:42:34Z",
+    "run_id": "codex-hourly-20261222T133810Z",
+    "started_utc": "2026-12-22T13:38:10.087Z",
+    "finished_utc": "2026-12-22T13:39:26Z",
     "result": "complete",
-    "new_prs": [],
+    "new_prs": [
+      20654,
+      20655,
+      20656
+    ],
     "docs_prs_created": [],
     "docs_prs_merged": [],
     "pending_docs_prs": [],
-    "checkpoint": "2026-12-22T09:04:38Z",
+    "checkpoint": "2026-12-22T13:08:20Z",
     "slack_status": "not_sent_no_new_docs_prs"
   }
 }
