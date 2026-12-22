@@ -60,3 +60,9 @@ Shared checkpoint: `2026-12-22T06:17:21Z`. Slack: not sent; no new docs PRs.
 GitHub's merged PR inventory matched the first-parent history. [Apache Pinot #20580](https://github.com/apache/pinot/pull/20580): Adds a Java helper for tools to copy a loaded immutable segment; no production caller, operator-facing endpoint, configuration change, or new SegmentDirectory plugin requirement. No docs follow-up.
 
 Shared checkpoint advanced from `2026-12-22T06:17:21Z` to `2026-12-22T09:04:38Z`. No pending docs follow-ups. Slack: not sent; no new docs PRs.
+
+## 10:43 UTC — hourly check
+
+The paginated GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-22T09:04:38Z`. No docs follow-ups are pending.
+
+Shared checkpoint: `2026-12-22T09:04:38Z`. Slack: not sent; no new docs PRs.

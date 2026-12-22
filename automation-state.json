@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "Durable state for the pinot-docs automation (routine rt_r0leJefO3D). Contains NO secrets (no tokens, no webhook). Checkpoint + processed-PR ledger only.",
   "last_processed_merged_at": "2026-12-22T09:04:38Z",
-  "last_successful_run": "2026-12-22T09:40:18Z",
+  "last_successful_run": "2026-12-22T10:44:33Z",
   "bootstrapped_from_migrated_checkpoint": true,
   "bootstrap_run_utc": "2026-10-27T00:20:00Z",
   "most_recent_completed_pair": {
@@ -4251,24 +4251,24 @@
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
   "last_run_result": "complete",
-  "last_run_id": "codex-hourly-20261222T093906Z",
+  "last_run_id": "codex-hourly-20261222T104308Z",
   "lock": {
-    "holder": "codex-hourly-20261222T104308Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-22T10:43:54Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-22T11:03:54Z",
-    "prev_holder": "codex-hourly-20261222T093906Z"
+    "released_at": "2026-12-22T10:44:33Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261222T104308Z"
   },
-  "last_run_summary": "Reviewed #20580; the new Java helper does not change existing Pinot behavior or the documented plugin contract.",
+  "last_run_summary": "No new upstream merges and no pending docs PRs.",
   "run_history_note": "",
   "lease": {
-    "holder": "codex-hourly-20261222T104308Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-22T10:43:54Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-22T11:03:54Z",
-    "prev_holder": "codex-hourly-20261222T093906Z"
+    "released_at": "2026-12-22T10:44:33Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261222T104308Z"
   },
   "recent_runs": [
     {
@@ -12732,9 +12732,21 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-22T09:04:38Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261222T104308Z",
+      "started_utc": "2026-12-22T10:43:08.125Z",
+      "finished_utc": "2026-12-22T10:44:33Z",
+      "result": "complete",
+      "new_prs": [],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-22T09:04:38Z",
+      "slack_status": "not_sent_no_new_docs_prs"
     }
   ],
-  "last_run_note": "Reviewed #20580; the new Java helper does not change existing Pinot behavior or the documented plugin contract.",
+  "last_run_note": "No upstream merges after checkpoint 2026-12-22T09:04:38Z. No docs PRs pending. Slack: not sent.",
   "run_log": [
     {
       "run_id": "run-20261107T100112Z-opus48-875",
@@ -21386,6 +21398,18 @@
       "new_prs": [
         20580
       ],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-22T09:04:38Z",
+      "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261222T104308Z",
+      "started_utc": "2026-12-22T10:43:08.125Z",
+      "finished_utc": "2026-12-22T10:44:33Z",
+      "result": "complete",
+      "new_prs": [],
       "docs_prs_created": [],
       "docs_prs_merged": [],
       "pending_docs_prs": [],
@@ -30084,16 +30108,26 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-22T09:04:38Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261222T104308Z",
+      "started_utc": "2026-12-22T10:43:08.125Z",
+      "finished_utc": "2026-12-22T10:44:33Z",
+      "result": "complete",
+      "new_prs": [],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-22T09:04:38Z",
+      "slack_status": "not_sent_no_new_docs_prs"
     }
   ],
   "last_run": {
-    "run_id": "codex-hourly-20261222T093906Z",
-    "started_utc": "2026-12-22T09:39:06.798Z",
-    "finished_utc": "2026-12-22T09:40:18Z",
+    "run_id": "codex-hourly-20261222T104308Z",
+    "started_utc": "2026-12-22T10:43:08.125Z",
+    "finished_utc": "2026-12-22T10:44:33Z",
     "result": "complete",
-    "new_prs": [
-      20580
-    ],
+    "new_prs": [],
     "docs_prs_created": [],
     "docs_prs_merged": [],
     "pending_docs_prs": [],
