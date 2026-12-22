@@ -4231,21 +4231,21 @@
   "last_run_result": "complete",
   "last_run_id": "codex-hourly-20261222T032632Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-22T03:26:54Z",
-    "released_at": "2026-12-22T03:29:23Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261222T042732Z",
+    "status": "held",
+    "acquired_at": "2026-12-22T04:27:52Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-22T04:47:52Z",
     "prev_holder": "codex-hourly-20261222T032632Z"
   },
   "last_run_summary": "Merged docs #1309 for Apache Pinot #20572 and linked it upstream. Skipped the internal leaf-request fix in #20619.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-22T03:26:54Z",
-    "released_at": "2026-12-22T03:29:23Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261222T042732Z",
+    "status": "held",
+    "acquired_at": "2026-12-22T04:27:52Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-22T04:47:52Z",
     "prev_holder": "codex-hourly-20261222T032632Z"
   },
   "recent_runs": [
