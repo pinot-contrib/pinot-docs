@@ -4225,6 +4225,18 @@
       "upstream_merge_sha": "6279c864cad47958590028d3cbf9e751f8c223a0",
       "upstream_url": "https://github.com/apache/pinot/pull/20619",
       "note": "Internal leaf-request builder now preserves a reusable input query for custom callers; built-in SQL queries and documented APIs and settings are unchanged."
+    },
+    "20526": {
+      "decision": "pending_docs_checks",
+      "merged_at": "2026-12-22T06:17:21Z",
+      "upstream_merge_sha": "b688c2b3b63812b0ce8551383dcb4bbf2cedceff",
+      "upstream_url": "https://github.com/apache/pinot/pull/20526",
+      "note": "Explain single-stage column alias resolution, result names, and query paths that still reject alias modes.",
+      "docs_pr": 1310,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1310",
+      "docs_head_sha": "bd5896b418293ecb72e0f8bfabbb68c58a92fd4a",
+      "creation_run_id": "codex-hourly-20261222T062804Z",
+      "creation_slack_status": "pending"
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
