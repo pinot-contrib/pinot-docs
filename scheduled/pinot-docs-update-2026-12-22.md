@@ -88,3 +88,9 @@ GitHub's merged PR inventory matched first-parent history. The three merges chan
 - [Apache Pinot #20656](https://github.com/apache/pinot/pull/20656): RoaringBitmap bump; no docs follow-up.
 
 Shared checkpoint advanced from `2026-12-22T09:04:38Z` to `2026-12-22T13:08:20Z`. No pending docs follow-ups. Slack: not sent; no new docs PRs.
+
+## 14:43 UTC — hourly check
+
+The paginated GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-22T13:08:20Z`. No docs follow-ups are pending.
+
+Shared checkpoint: `2026-12-22T13:08:20Z`. Slack: not sent; no new docs PRs.
