@@ -42,3 +42,9 @@ Shared checkpoint: `2026-12-22T02:57:34Z`. Slack: not sent; no new docs PRs.
 [Apache Pinot #20526](https://github.com/apache/pinot/pull/20526) → [docs #1310](https://github.com/pinot-contrib/pinot-docs/pull/1310), squash-merged after docs validation and both GitBook checks passed on the exact PR head. [Upstream comment](https://github.com/apache/pinot/pull/20526#issuecomment-7939813371). The schema reference covers single-stage column alias resolution, result names, and current query limitations.
 
 Shared checkpoint advanced from `2026-12-22T02:57:34Z` to `2026-12-22T06:17:21Z`. Slack summary: delivered.
+
+## 07:29 UTC — hourly check
+
+The paginated GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-22T06:17:21Z`. No docs follow-ups are pending.
+
+Shared checkpoint: `2026-12-22T06:17:21Z`. Slack: not sent; no new docs PRs.
