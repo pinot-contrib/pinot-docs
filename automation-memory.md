@@ -958,3 +958,4 @@
 - 2026-12-22T00:18:00.414Z — No new upstream merges and no pending docs PRs. Checkpoint `2026-12-21T14:02:42Z`. Slack: not sent.
 - 2026-12-22T01:21:01.205Z — No new upstream merges and no pending docs PRs. Checkpoint `2026-12-21T14:02:42Z`. Slack: not sent.
 - 2026-12-22T02:22:31.387Z — No new upstream merges and no pending docs PRs. Checkpoint `2026-12-21T14:02:42Z`. Slack: not sent.
+- 2026-12-22T03:26:32.326Z — Merged docs #1309 for Apache Pinot #20572 and linked it upstream. Skipped the internal leaf-request fix in #20619. Checkpoint `2026-12-22T02:57:34Z`. Slack: delivered.

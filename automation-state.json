@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "description": "Durable state for the pinot-docs automation (routine rt_r0leJefO3D). Contains NO secrets (no tokens, no webhook). Checkpoint + processed-PR ledger only.",
-  "last_processed_merged_at": "2026-12-21T14:02:42Z",
-  "last_successful_run": "2026-12-22T02:24:06Z",
+  "last_processed_merged_at": "2026-12-22T02:57:34Z",
+  "last_successful_run": "2026-12-22T03:29:23Z",
   "bootstrapped_from_migrated_checkpoint": true,
   "bootstrap_run_utc": "2026-10-27T00:20:00Z",
   "most_recent_completed_pair": {
-    "upstream_pr": 20518,
-    "upstream_url": "https://github.com/apache/pinot/pull/20518",
-    "docs_pr": 1308,
-    "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1308",
+    "upstream_pr": 20572,
+    "upstream_url": "https://github.com/apache/pinot/pull/20572",
+    "docs_pr": 1309,
+    "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1309",
     "decision": "docs_created",
-    "note": "Explain how thrown multi-stage leaf failures appear in query responses, including hybrid table diagnostics."
+    "note": "Explain automatic mailbox channel refresh after a pod restart and which DNS settings to check."
   },
   "processed_prs": {
     "20588": {
@@ -4205,7 +4205,7 @@
       "upstream_comment": "https://github.com/apache/pinot/pull/20518#issuecomment-7914861740"
     },
     "20572": {
-      "decision": "pending_docs_checks",
+      "decision": "docs_created",
       "merged_at": "2026-12-22T02:57:11Z",
       "upstream_merge_sha": "3d6b7b85bbe5b5945fed496180c00305ef1a2f27",
       "upstream_url": "https://github.com/apache/pinot/pull/20572",
@@ -4214,7 +4214,10 @@
       "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1309",
       "docs_head_sha": "828feae245b9243561cce5411ef19495c69baa66",
       "creation_run_id": "codex-hourly-20261222T032632Z",
-      "creation_slack_status": "pending"
+      "creation_slack_status": "delivered",
+      "docs_merged_at": "2026-12-22T03:28:40Z",
+      "docs_merge_sha": "0a9cc3004d1cc56ad3872620f08f4edde92855b3",
+      "upstream_comment": "https://github.com/apache/pinot/pull/20572#issuecomment-7935743016"
     },
     "20619": {
       "decision": "skipped",
@@ -4226,24 +4229,24 @@
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
   "last_run_result": "complete",
-  "last_run_id": "codex-hourly-20261222T022231Z",
+  "last_run_id": "codex-hourly-20261222T032632Z",
   "lock": {
-    "holder": "codex-hourly-20261222T032632Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-22T03:26:54Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-22T03:46:54Z",
-    "prev_holder": "codex-hourly-20261222T022231Z"
+    "released_at": "2026-12-22T03:29:23Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261222T032632Z"
   },
-  "last_run_summary": "No new upstream merges and no pending docs PRs.",
+  "last_run_summary": "Merged docs #1309 for Apache Pinot #20572 and linked it upstream. Skipped the internal leaf-request fix in #20619.",
   "run_history_note": "",
   "lease": {
-    "holder": "codex-hourly-20261222T032632Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-22T03:26:54Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-22T03:46:54Z",
-    "prev_holder": "codex-hourly-20261222T022231Z"
+    "released_at": "2026-12-22T03:29:23Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261222T032632Z"
   },
   "recent_runs": [
     {
@@ -12608,9 +12611,28 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-21T14:02:42Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261222T032632Z",
+      "started_utc": "2026-12-22T03:26:32.326Z",
+      "finished_utc": "2026-12-22T03:29:23Z",
+      "result": "complete",
+      "new_prs": [
+        20572,
+        20619
+      ],
+      "docs_prs_created": [
+        1309
+      ],
+      "docs_prs_merged": [
+        1309
+      ],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-22T02:57:34Z",
+      "slack_status": "delivered"
     }
   ],
-  "last_run_note": "No new upstream merges and no pending docs PRs.",
+  "last_run_note": "Merged docs #1309 for Apache Pinot #20572 and linked it upstream. Skipped the internal leaf-request fix in #20619.",
   "run_log": [
     {
       "run_id": "run-20261107T100112Z-opus48-875",
@@ -21168,6 +21190,25 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-21T14:02:42Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261222T032632Z",
+      "started_utc": "2026-12-22T03:26:32.326Z",
+      "finished_utc": "2026-12-22T03:29:23Z",
+      "result": "complete",
+      "new_prs": [
+        20572,
+        20619
+      ],
+      "docs_prs_created": [
+        1309
+      ],
+      "docs_prs_merged": [
+        1309
+      ],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-22T02:57:34Z",
+      "slack_status": "delivered"
     }
   ],
   "run_history": [
@@ -29762,18 +29803,44 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-21T14:02:42Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261222T032632Z",
+      "started_utc": "2026-12-22T03:26:32.326Z",
+      "finished_utc": "2026-12-22T03:29:23Z",
+      "result": "complete",
+      "new_prs": [
+        20572,
+        20619
+      ],
+      "docs_prs_created": [
+        1309
+      ],
+      "docs_prs_merged": [
+        1309
+      ],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-22T02:57:34Z",
+      "slack_status": "delivered"
     }
   ],
   "last_run": {
-    "run_id": "codex-hourly-20261222T022231Z",
-    "started_utc": "2026-12-22T02:22:31.387Z",
-    "finished_utc": "2026-12-22T02:24:06Z",
+    "run_id": "codex-hourly-20261222T032632Z",
+    "started_utc": "2026-12-22T03:26:32.326Z",
+    "finished_utc": "2026-12-22T03:29:23Z",
     "result": "complete",
-    "new_prs": [],
-    "docs_prs_created": [],
-    "docs_prs_merged": [],
+    "new_prs": [
+      20572,
+      20619
+    ],
+    "docs_prs_created": [
+      1309
+    ],
+    "docs_prs_merged": [
+      1309
+    ],
     "pending_docs_prs": [],
-    "checkpoint": "2026-12-21T14:02:42Z",
-    "slack_status": "not_sent_no_new_docs_prs"
+    "checkpoint": "2026-12-22T02:57:34Z",
+    "slack_status": "delivered"
   }
 }

@@ -17,3 +17,10 @@ Shared checkpoint: `2026-12-21T14:02:42Z`. Slack: not sent; no new docs PRs.
 The paginated GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-21T14:02:42Z`. No docs follow-ups are pending.
 
 Shared checkpoint: `2026-12-21T14:02:42Z`. Slack: not sent; no new docs PRs.
+
+## 03:26 UTC — hourly check
+
+- [Apache Pinot #20572](https://github.com/apache/pinot/pull/20572) → [docs #1309](https://github.com/pinot-contrib/pinot-docs/pull/1309), squash-merged after docs validation and both GitBook checks passed on the exact PR head. [Upstream comment](https://github.com/apache/pinot/pull/20572#issuecomment-7935743016). The guide explains reconnect behavior and DNS troubleshooting after pod restarts.
+- [Apache Pinot #20619](https://github.com/apache/pinot/pull/20619): Internal leaf-request builder now preserves a reusable input query for custom callers; built-in SQL queries and documented APIs and settings are unchanged. No docs follow-up.
+
+Shared checkpoint advanced from `2026-12-21T14:02:42Z` to `2026-12-22T02:57:34Z`. Slack summary: delivered.
