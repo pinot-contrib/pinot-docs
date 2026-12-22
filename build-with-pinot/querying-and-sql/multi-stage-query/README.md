@@ -33,3 +33,9 @@ Keep the defaults during a mixed-version rollout: older mailbox servers enforce 
 Leave room between the server permit and client interval for scheduling jitter. Short timeouts can mistake a long garbage-collection pause for a failed peer and terminate healthy in-flight queries. Prefer lowering the interval before reducing the timeout.
 
 `too_many_pings` or `GOAWAY(ENHANCE_YOUR_CALM)` indicates rejected pings: check every peer's permitted interval and idle-ping policy, and restore compatible client settings. `UNAVAILABLE: Keepalive failed` against a healthy peer can indicate an overly short timeout.
+
+### Reconnecting after a pod restart
+
+On builds that include [Apache Pinot #20572](https://github.com/apache/pinot/pull/20572), a mailbox sender refreshes an idle or failed gRPC channel before opening a new stream. This lets it resolve the peer's hostname again when a broker or server pod restarts with a new IP but keeps the same hostname and fixed mailbox port (`pinot.query.runner.port`).
+
+If multi-stage queries still time out after a broker restart, check that the sender resolves the broker's pod hostname to its new IP. For custom Kubernetes headless Services that provide broker pod DNS, set `publishNotReadyAddresses: true` so the record can be published before the pod is ready. The Pinot Helm chart already sets this on the broker headless Service. Stale DNS answers or JVM DNS caches can still delay recovery. Refreshing the channel does not retry a failed query.
