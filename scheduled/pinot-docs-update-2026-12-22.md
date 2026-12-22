@@ -24,3 +24,9 @@ Shared checkpoint: `2026-12-21T14:02:42Z`. Slack: not sent; no new docs PRs.
 - [Apache Pinot #20619](https://github.com/apache/pinot/pull/20619): Internal leaf-request builder now preserves a reusable input query for custom callers; built-in SQL queries and documented APIs and settings are unchanged. No docs follow-up.
 
 Shared checkpoint advanced from `2026-12-21T14:02:42Z` to `2026-12-22T02:57:34Z`. Slack summary: delivered.
+
+## 04:27 UTC — hourly check
+
+The paginated GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-22T02:57:34Z`. No docs follow-ups are pending.
+
+Shared checkpoint: `2026-12-22T02:57:34Z`. Slack: not sent; no new docs PRs.
