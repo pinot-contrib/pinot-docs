@@ -36,17 +36,21 @@ Use a schema to define the column names, data types, null-handling behavior, and
 
 ### Column name modes
 
-[Apache Pinot #20525](https://github.com/apache/pinot/pull/20525) adds the schema setting and controller validation. That change alone does not enable either query engine to resolve column aliases.
+[Apache Pinot #20525](https://github.com/apache/pinot/pull/20525) adds the schema setting and controller validation. Builds that also include [Apache Pinot #20526](https://github.com/apache/pinot/pull/20526) resolve column aliases in the single-stage query engine.
 
-| Mode | Names the controller validates for alias resolution |
-| --- | --- |
-| `NAME` | The default. Adds no alias validation. |
-| `NAME_AND_ALIASES` | Every column's physical name and every alias. |
-| `ALIASES_OVERRIDE` | The aliases of columns that have them, and the physical names of columns without aliases. |
+| Mode | Names single-stage queries can use | Column name in `SELECT *` |
+| --- | --- | --- |
+| `NAME` (default) | Physical names only. Pinot does not validate or resolve aliases. | Physical name |
+| `NAME_AND_ALIASES` | Physical names and aliases. | Physical name |
+| `ALIASES_OVERRIDE` | Aliases for columns that have them; physical names for other columns. An alias replaces the physical name in queries. | First alias, or the physical name if the column has no aliases |
 
 In either alias mode, a name cannot refer to two different columns. The controller uses the cluster's `enable.case.insensitive` setting when checking for duplicates. Aliases cannot be blank or match virtual column names such as `$docId`, even with different casing. The controller treats updates that remove a previously valid name or make it refer to a different column as backward incompatible.
 
 Changing the mode does not rename columns stored in segments or change the physical names used in table and index configuration. Use schema JSON for non-default modes: `SHOW CREATE TABLE` cannot represent them.
+
+For example, with `columnNameMode` set to `ALIASES_OVERRIDE` and a field named `fare` with `"aliases": ["ticketPrice"]`, use `SELECT ticketPrice FROM flights`. Unless you give it an explicit SQL output alias, the result column uses the spelling from the schema.
+
+On builds with single-stage alias support only, the multi-stage and time-series engines reject tables in either alias mode. In the single-stage engine, these modes do not support nested `GAPFILL` queries, `IN_PARTITIONED_SUBQUERY`, or using an alias-mode table as a `lookup()` dimension table. Materialized-view rewriting is skipped, so queries run on the base table.
 
 ## Example Schema
 
