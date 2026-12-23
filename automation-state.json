@@ -4296,6 +4296,18 @@
       "docs_merged_at": "2026-12-23T04:52:47Z",
       "docs_merge_sha": "ccb1f896525b7a8e7a4ec842f71bc2c764217b46",
       "upstream_comment": "https://github.com/apache/pinot/pull/20537#issuecomment-7979921349"
+    },
+    "20563": {
+      "decision": "pending_docs_checks",
+      "merged_at": "2026-12-23T05:55:52Z",
+      "upstream_merge_sha": "38b15d8c6dbcfed1799aa561773a13786cd9dc97",
+      "upstream_url": "https://github.com/apache/pinot/pull/20563",
+      "note": "Update column-name modes for multi-stage SQL, result headings, GROUP BY precedence, and physical-name options.",
+      "docs_pr": 1312,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1312",
+      "docs_head_sha": "085fd87e803e1a259fc0c5074d9096d3fae258b2",
+      "creation_run_id": "codex-hourly-20261223T065253Z",
+      "creation_slack_status": "pending"
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
