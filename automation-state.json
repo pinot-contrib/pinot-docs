@@ -4354,21 +4354,21 @@
   "last_run_result": "complete",
   "last_run_id": "codex-hourly-20261223T095038Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-23T09:51:23Z",
-    "released_at": "2026-12-23T09:54:59Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261223T105209Z",
+    "status": "held",
+    "acquired_at": "2026-12-23T10:52:36Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-23T11:12:36Z",
     "prev_holder": "codex-hourly-20261223T095038Z"
   },
   "last_run_summary": "Merged docs #1313 (database-aware page cache warmup) and #1314 (user edit permissions), linked both upstream, and recorded the diagnostic-only skip for #20631.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-23T09:51:23Z",
-    "released_at": "2026-12-23T09:54:59Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261223T105209Z",
+    "status": "held",
+    "acquired_at": "2026-12-23T10:52:36Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-23T11:12:36Z",
     "prev_holder": "codex-hourly-20261223T095038Z"
   },
   "recent_runs": [
