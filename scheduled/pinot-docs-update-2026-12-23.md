@@ -80,3 +80,9 @@ Shared checkpoint advanced from `2026-12-23T09:06:18Z` to `2026-12-23T11:37:47Z`
 The paginated GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-23T11:37:47Z`. No docs follow-ups are pending.
 
 Shared checkpoint: `2026-12-23T11:37:47Z`. Slack: not sent; no new docs PRs.
+
+## 13:49 UTC — hourly check
+
+The paginated GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-23T11:37:47Z`. No docs follow-ups are pending.
+
+Shared checkpoint: `2026-12-23T11:37:47Z`. Slack: not sent; no new docs PRs.
