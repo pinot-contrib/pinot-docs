@@ -12,7 +12,7 @@ Do not configure `UpsertCompactionTask` when `upsertConfig.metadataTTL` is great
 
 The Upsert Compaction Task selects completed segments for compaction based on the provided task configuration and generates a replacement segment for each segment that meets the selection criteria.
 
-However, if a completed segment only contains older records, then it is immediately deleted and no compaction task is generated.
+If a completed segment has no valid records, the controller can delete it directly without scheduling a compaction task. The [replica checks](#replica-agreement) still apply.
 
 The Upsert Compaction Task uses the Minion Task Framework, and therefore consists of Generator and Executor classes.
 
@@ -20,10 +20,25 @@ The Upsert Compaction Task uses the Minion Task Framework, and therefore consist
   * Retrieves segment metadata for the table’s completed segments.
   * Retrieves validDocIds from the servers hosting the completed segments.
   * Processes validDocIds to determine which segments to compact or delete.
-  * Generates a task for every completed segment.
+  * Generates tasks for completed segments that meet the compaction criteria.
 * **UpsertCompactionTaskExecutor**: Invoked by a Pinot Minion.
   * Retrieves validDocIds for the segment specified in the task config.
   * Uses a `CompactedRecordReader` to generate a new segment with only the valid records.
+
+### Replica agreement
+
+Both `UpsertCompactionTask` and `UpsertCompactMergeTask` use the `validDocIdsValidationMode` task setting:
+
+| Mode | Before scheduling a rewrite | Before rewriting on the minion |
+| ---- | --------------------------- | ------------------------------- |
+| `STRICT` (default) | All ONLINE replicas must respond, pass health and checksum checks, and report the same valid-document count. | All ONLINE replicas must pass the checks and agree on the actual valid document IDs. |
+| `EXECUTOR_ONLY` | The controller can schedule from one healthy replica with a matching checksum and at least one valid document. | Same checks as `STRICT`. |
+
+In both modes, the controller deletes a segment only after the replica checks confirm zero valid documents and every server assigned to the segment in Helix's ideal state has responded. Servers explicitly assigned `OFFLINE` are excluded from this response requirement. If a required server is unavailable, the controller keeps the segment and can reconsider it on a later run.
+
+Remove `validDocIdsConsensusMode` from task configs when upgrading. It no longer changes behavior. The controller logs a warning for old values other than `EQUAL`, including `UNSAFE` and `MOST_VALID_DOCS`.
+
+The controller meter `UpsertCompactMergeSegmentsSkipped` counts segments that fail replica checks in either task's generator, including segments that `EXECUTOR_ONLY` still schedules and empty segments that the controller keeps because an assigned server did not respond. Segments with no replica responses do not reach the check.
 
 ### Configuration
 

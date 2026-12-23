@@ -75,7 +75,7 @@ The task uses a **continuous time-based selection** approach:
 The task uses a safe two-phase approach for segment management:
 
 1. **Phase 1**: Upload new merged segments without immediately deleting the original segments
-2. **Phase 2**: Post one segment commit cycle when validDocIDSnapshot is updated, identify original segments with `validDocIDCount = 0` and delete them
+2. **Phase 2**: After the valid document ID snapshot updates, delete original segments with zero valid documents that pass the [replica checks](upsert-compaction-task.md#replica-agreement).
 
 This approach leverages ZooKeeper metadata and snapshot-enabled commit cycles to safely clean up old segments while avoiding data inconsistencies.
 
