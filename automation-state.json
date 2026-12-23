@@ -4384,6 +4384,20 @@
       "docs_merged_at": "2026-12-23T15:58:25Z",
       "docs_merge_sha": "faf75fd1e87ecff36d76ac398e5aeff7304f96a0",
       "upstream_comment": "https://github.com/apache/pinot/pull/20641#issuecomment-7999271148"
+    },
+    "20658": {
+      "decision": "pending_docs_checks",
+      "merged_at": "2026-12-23T21:33:45Z",
+      "upstream_merge_sha": "936056c31ec53b2fb4bfc73e8687776601f0e21f",
+      "upstream_url": "https://github.com/apache/pinot/pull/20658",
+      "note": "Document replica agreement, empty-segment deletion, and upgrade guidance for both upsert compaction tasks.",
+      "docs_pr": 1316,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1316",
+      "docs_head_sha": "0179f524f2639fd64500ea3bf5175e7e0242647a",
+      "creation_run_id": "codex-2026-12-23T21:59:20.776Z",
+      "creation_slack_status": "pending",
+      "docs_merged_at": null,
+      "upstream_comment": null
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
