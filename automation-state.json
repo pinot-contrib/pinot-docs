@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "description": "Durable state for the pinot-docs automation (routine rt_r0leJefO3D). Contains NO secrets (no tokens, no webhook). Checkpoint + processed-PR ledger only.",
-  "last_processed_merged_at": "2026-12-23T05:55:52Z",
-  "last_successful_run": "2026-12-23T08:54:57Z",
+  "last_processed_merged_at": "2026-12-23T09:06:18Z",
+  "last_successful_run": "2026-12-23T09:54:59Z",
   "bootstrapped_from_migrated_checkpoint": true,
   "bootstrap_run_utc": "2026-10-27T00:20:00Z",
   "most_recent_completed_pair": {
-    "upstream_pr": 20563,
-    "upstream_url": "https://github.com/apache/pinot/pull/20563",
-    "docs_pr": 1312,
-    "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1312",
+    "upstream_pr": 20630,
+    "upstream_url": "https://github.com/apache/pinot/pull/20630",
+    "docs_pr": 1314,
+    "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1314",
     "decision": "docs_created",
-    "note": "Update column-name modes for multi-stage SQL, result headings, GROUP BY precedence, and physical-name options."
+    "note": "Explain which permissions the controller UI preserves after an unrelated edit and what to verify after upgrading."
   },
   "processed_prs": {
     "20588": {
@@ -4313,7 +4313,7 @@
       "upstream_comment": "https://github.com/apache/pinot/pull/20563#issuecomment-7982968282"
     },
     "20607": {
-      "decision": "pending_docs_checks",
+      "decision": "docs_created",
       "merged_at": "2026-12-23T09:05:05Z",
       "upstream_merge_sha": "6a80afcf95e212614518bea6ad82f3cf1c2adfb1",
       "upstream_url": "https://github.com/apache/pinot/pull/20607",
@@ -4322,10 +4322,13 @@
       "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1313",
       "docs_head_sha": "b6efe45dd04241420db2c18e7329b2b04839e9e5",
       "creation_run_id": "codex-hourly-20261223T095038Z",
-      "creation_slack_status": "pending"
+      "creation_slack_status": "delivered",
+      "docs_merged_at": "2026-12-23T09:54:02Z",
+      "docs_merge_sha": "0caeb707c179a81fc0cbd89b03a81326f81e8a52",
+      "upstream_comment": "https://github.com/apache/pinot/pull/20607#issuecomment-7987997088"
     },
     "20630": {
-      "decision": "pending_docs_checks",
+      "decision": "docs_created",
       "merged_at": "2026-12-23T09:06:18Z",
       "upstream_merge_sha": "4d6549bebbcde058fc0539271e93a5c2c7cce5c7",
       "upstream_url": "https://github.com/apache/pinot/pull/20630",
@@ -4334,7 +4337,10 @@
       "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1314",
       "docs_head_sha": "1d8e0eaf36b655b4893fbdd7993c131ff1f4e9ed",
       "creation_run_id": "codex-hourly-20261223T095038Z",
-      "creation_slack_status": "pending"
+      "creation_slack_status": "delivered",
+      "docs_merged_at": "2026-12-23T09:54:13Z",
+      "docs_merge_sha": "fee1f38dea42fc2b0ec565434a6c1c8822836bda",
+      "upstream_comment": "https://github.com/apache/pinot/pull/20630#issuecomment-7988002544"
     },
     "20631": {
       "decision": "skipped",
@@ -4346,24 +4352,24 @@
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
   "last_run_result": "complete",
-  "last_run_id": "codex-hourly-20261223T085425Z",
+  "last_run_id": "codex-hourly-20261223T095038Z",
   "lock": {
-    "holder": "codex-hourly-20261223T095038Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-23T09:51:23Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-23T10:11:23Z",
-    "prev_holder": "codex-hourly-20261223T085425Z"
+    "released_at": "2026-12-23T09:54:59Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261223T095038Z"
   },
-  "last_run_summary": "No new upstream merges and no pending docs PRs.",
+  "last_run_summary": "Merged docs #1313 (database-aware page cache warmup) and #1314 (user edit permissions), linked both upstream, and recorded the diagnostic-only skip for #20631.",
   "run_history_note": "",
   "lease": {
-    "holder": "codex-hourly-20261223T095038Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-23T09:51:23Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-23T10:11:23Z",
-    "prev_holder": "codex-hourly-20261223T085425Z"
+    "released_at": "2026-12-23T09:54:59Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261223T095038Z"
   },
   "recent_runs": [
     {
@@ -13120,9 +13126,31 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-23T05:55:52Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261223T095038Z",
+      "started_utc": "2026-12-23T09:50:38.670Z",
+      "finished_utc": "2026-12-23T09:54:59Z",
+      "result": "complete",
+      "new_prs": [
+        20607,
+        20631,
+        20630
+      ],
+      "docs_prs_created": [
+        1313,
+        1314
+      ],
+      "docs_prs_merged": [
+        1313,
+        1314
+      ],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-23T09:06:18Z",
+      "slack_status": "delivered"
     }
   ],
-  "last_run_note": "No upstream merges after checkpoint 2026-12-23T05:55:52Z. No docs PRs pending. Slack: not sent.",
+  "last_run_note": "Merged docs #1313 (database-aware page cache warmup) and #1314 (user edit permissions), linked both upstream, and recorded the diagnostic-only skip for #20631.",
   "run_log": [
     {
       "run_id": "run-20261107T100112Z-opus48-875",
@@ -22072,6 +22100,28 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-23T05:55:52Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261223T095038Z",
+      "started_utc": "2026-12-23T09:50:38.670Z",
+      "finished_utc": "2026-12-23T09:54:59Z",
+      "result": "complete",
+      "new_prs": [
+        20607,
+        20631,
+        20630
+      ],
+      "docs_prs_created": [
+        1313,
+        1314
+      ],
+      "docs_prs_merged": [
+        1313,
+        1314
+      ],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-23T09:06:18Z",
+      "slack_status": "delivered"
     }
   ],
   "run_history": [
@@ -31058,18 +31108,50 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-23T05:55:52Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261223T095038Z",
+      "started_utc": "2026-12-23T09:50:38.670Z",
+      "finished_utc": "2026-12-23T09:54:59Z",
+      "result": "complete",
+      "new_prs": [
+        20607,
+        20631,
+        20630
+      ],
+      "docs_prs_created": [
+        1313,
+        1314
+      ],
+      "docs_prs_merged": [
+        1313,
+        1314
+      ],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-23T09:06:18Z",
+      "slack_status": "delivered"
     }
   ],
   "last_run": {
-    "run_id": "codex-hourly-20261223T085425Z",
-    "started_utc": "2026-12-23T08:54:25.638Z",
-    "finished_utc": "2026-12-23T08:54:57Z",
+    "run_id": "codex-hourly-20261223T095038Z",
+    "started_utc": "2026-12-23T09:50:38.670Z",
+    "finished_utc": "2026-12-23T09:54:59Z",
     "result": "complete",
-    "new_prs": [],
-    "docs_prs_created": [],
-    "docs_prs_merged": [],
+    "new_prs": [
+      20607,
+      20631,
+      20630
+    ],
+    "docs_prs_created": [
+      1313,
+      1314
+    ],
+    "docs_prs_merged": [
+      1313,
+      1314
+    ],
     "pending_docs_prs": [],
-    "checkpoint": "2026-12-23T05:55:52Z",
-    "slack_status": "not_sent_no_new_docs_prs"
+    "checkpoint": "2026-12-23T09:06:18Z",
+    "slack_status": "delivered"
   }
 }

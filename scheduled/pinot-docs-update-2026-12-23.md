@@ -54,3 +54,11 @@ Shared checkpoint: `2026-12-23T05:55:52Z`. Slack: not sent; no new docs PRs.
 The paginated GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-23T05:55:52Z`. No docs follow-ups are pending.
 
 Shared checkpoint: `2026-12-23T05:55:52Z`. Slack: not sent; no new docs PRs.
+
+## 09:50 UTC — hourly check
+
+- [Apache Pinot #20607](https://github.com/apache/pinot/pull/20607) → [docs #1313](https://github.com/pinot-contrib/pinot-docs/pull/1313), squash-merged after docs and GitBook checks passed on the exact PR head. [Upstream comment](https://github.com/apache/pinot/pull/20607#issuecomment-7987997088). Explain database resolution, saved-query migration, controller access, and restart budgets.
+- [Apache Pinot #20631](https://github.com/apache/pinot/pull/20631): Reports an incompatible virtual column provider type earlier; valid providers and their constructor requirements are unchanged. No docs follow-up.
+- [Apache Pinot #20630](https://github.com/apache/pinot/pull/20630) → [docs #1314](https://github.com/pinot-contrib/pinot-docs/pull/1314), squash-merged after docs and GitBook checks passed on the exact PR head. [Upstream comment](https://github.com/apache/pinot/pull/20630#issuecomment-7988002544). Explain which permissions the controller UI preserves after an unrelated edit and what to verify after upgrading.
+
+Shared checkpoint advanced from `2026-12-23T05:55:52Z` to `2026-12-23T09:06:18Z`. Slack summary: delivered.
