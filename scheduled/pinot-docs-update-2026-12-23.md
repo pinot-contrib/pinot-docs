@@ -95,3 +95,9 @@ The GitHub inventory matched first-parent history.
 - [Apache Pinot #20673](https://github.com/apache/pinot/pull/20673): Tyrus client patch bump only; no documented Pinot setting or operator workflow changed.
 
 Shared checkpoint advanced from `2026-12-23T11:37:47Z` to `2026-12-23T14:37:44Z`. No pending docs follow-ups. Slack: not sent; no new docs PRs.
+
+## 15:56 UTC — hourly check
+
+[Apache Pinot #20641](https://github.com/apache/pinot/pull/20641) → [docs #1315](https://github.com/pinot-contrib/pinot-docs/pull/1315), squash-merged after docs validation and both GitBook checks passed on the exact PR head. [Upstream comment](https://github.com/apache/pinot/pull/20641#issuecomment-7999271148). Covers the leaf per-segment group limit, hint precedence, and the split-leaf optimizer exception.
+
+Shared checkpoint advanced from `2026-12-23T14:37:44Z` to `2026-12-23T14:57:49Z`. Slack summary: delivered.
