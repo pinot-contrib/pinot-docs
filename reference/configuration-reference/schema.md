@@ -36,9 +36,9 @@ Use a schema to define the column names, data types, null-handling behavior, and
 
 ### Column name modes
 
-[Apache Pinot #20525](https://github.com/apache/pinot/pull/20525) adds the schema setting and controller validation. Builds that also include [Apache Pinot #20526](https://github.com/apache/pinot/pull/20526) resolve column aliases in the single-stage query engine.
+[Apache Pinot #20525](https://github.com/apache/pinot/pull/20525) adds the schema setting and controller validation. Alias resolution is available in the single-stage engine on builds that include [Apache Pinot #20526](https://github.com/apache/pinot/pull/20526), and in the multi-stage engine on builds that include [Apache Pinot #20563](https://github.com/apache/pinot/pull/20563). Earlier multi-stage builds with single-stage alias support reject tables in either alias mode.
 
-| Mode | Names single-stage queries can use | Column name in `SELECT *` |
+| Mode | Names queries can use in a supported engine | Column name in `SELECT *` |
 | --- | --- | --- |
 | `NAME` (default) | Physical names only. Pinot does not validate or resolve aliases. | Physical name |
 | `NAME_AND_ALIASES` | Physical names and aliases. | Physical name |
@@ -48,9 +48,11 @@ In either alias mode, a name cannot refer to two different columns. The controll
 
 Changing the mode does not rename columns stored in segments or change the physical names used in table and index configuration. Use schema JSON for non-default modes: `SHOW CREATE TABLE` cannot represent them.
 
-For example, with `columnNameMode` set to `ALIASES_OVERRIDE` and a field named `fare` with `"aliases": ["ticketPrice"]`, use `SELECT ticketPrice FROM flights`. Unless you give it an explicit SQL output alias, the result column uses the spelling from the schema.
+For example, with `columnNameMode` set to `ALIASES_OVERRIDE` and a field named `fare` with `"aliases": ["ticketPrice"]`, use `SELECT ticketPrice FROM flights`. Without an explicit SQL output alias, single-stage queries use the spelling in the schema, and multi-stage queries keep the spelling typed in the query for named columns. Use `AS` to make output names consistent across engines.
 
-On builds with single-stage alias support only, the multi-stage and time-series engines reject tables in either alias mode. In the single-stage engine, these modes do not support nested `GAPFILL` queries, `IN_PARTITIONED_SUBQUERY`, or using an alias-mode table as a `lookup()` dimension table. Materialized-view rewriting is skipped, so queries run on the base table.
+Multi-stage queries use query names in SQL expressions, including joins and subqueries, but use physical column names in the `skipIndexes` query option and the `partition_key` hint. If a `GROUP BY` name matches both an input column and a `SELECT` alias, the multi-stage engine chooses the input column unless `preferSelectAliasInGroupBy=true`; the single-stage engine chooses the select item.
+
+The time-series engine still rejects tables in either alias mode. In the single-stage engine, these modes do not support nested `GAPFILL` queries, `IN_PARTITIONED_SUBQUERY`, or using an alias-mode table as a `lookup()` dimension table. Single-stage materialized-view rewriting is skipped, so those queries run on the base table.
 
 ## Example Schema
 
