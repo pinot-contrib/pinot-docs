@@ -990,3 +990,4 @@
 - 2026-12-23T08:54:25.638Z — No new upstream merges and no pending docs PRs. Checkpoint `2026-12-23T05:55:52Z`. Slack: not sent.
 - 2026-12-23T09:50:38.670Z — Merged docs #1313 (database-aware page cache warmup) and #1314 (user edit permissions), linked both upstream, and recorded the diagnostic-only skip for #20631. Checkpoint `2026-12-23T09:06:18Z`. Slack: delivered.
 - 2026-12-23T10:52:09.297Z — No new upstream merges and no pending docs PRs. Checkpoint `2026-12-23T09:06:18Z`. Slack: not sent.
+- 2026-12-23T11:47:40.309Z — Reviewed #20668; the controller UI dependency bump does not need a docs follow-up. Checkpoint `2026-12-23T11:37:47Z`. Slack: not sent.
