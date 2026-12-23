@@ -199,6 +199,14 @@ Existing readers can still return `MutableRoaringBitmap` through the covariant
 override, but custom JSON index extensions should still be revalidated on every
 upgrade.
 
+### Index reader document limits
+
+On builds that include [Apache Pinot #20537](https://github.com/apache/pinot/pull/20537), index-reader methods that return documents now take `numDocs`, the number of documents the caller counted for that segment. Rebuild custom readers and their callers together against the new SPI. For example, implement `InvertedIndexReader.getDocIds(int dictId, int numDocs)` and pass the count from the query plan, not the segment's current live count.
+
+On consuming segments, exclude document IDs at or above `numDocs` from results, including ranges, scores, and counts. Immutable readers can ignore the bound because the caller counts the whole segment. Immutable-only range indexes and methods already restricted to caller-supplied documents, such as filtered vector search, do not take the new argument. Copy any bitmap you plan to modify unless the reader guarantees a fresh copy.
+
+If you maintain a custom filter operator, change old calls to `BitmapDocIdSet.create(docIds, numDocs)` to `create(docIds)`. The old two-argument call can still compile, but the second argument now counts entries scanned; it does not bound the document IDs.
+
 {% content-ref url="write-custom-plugins/" %}
 [write-custom-plugins](write-custom-plugins/)
 {% endcontent-ref %}
