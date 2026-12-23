@@ -67,6 +67,8 @@ Congratulations! You've successfully enabled authentication on Apache Pinot. Rea
 
 Creating, updating, or deleting ZooKeeper-backed Basic Auth users requires the controller administrator role. An administrator role scoped only to the broker or server does not grant user-management access.
 
+On builds that include [Apache Pinot #20630](https://github.com/apache/pinot/pull/20630), saving a user in the controller UI preserves their existing table exclusions (`excludeTables`) and action grants (`fineGrainedPermissions`) when you change an unrelated field, such as the password. If accounts were edited on older builds, verify their stored exclusions and grants against your intended access policy after upgrading.
+
 See [Authentication with Web UI and API](basic-auth-access-control.md#authentication-with-web-ui-and-api).
 
 ### Minion and ingestion jobs
