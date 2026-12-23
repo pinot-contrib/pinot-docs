@@ -4369,6 +4369,18 @@
       "upstream_merge_sha": "aa8e0d0e527cac68e9039f0bf403c73a99031f89",
       "upstream_url": "https://github.com/apache/pinot/pull/20673",
       "note": "Tyrus client patch bump only; no documented Pinot setting or operator workflow changed."
+    },
+    "20641": {
+      "decision": "pending_docs_checks",
+      "merged_at": "2026-12-23T14:57:49Z",
+      "upstream_merge_sha": "54eafee9c10a5e50f908132b1112f8a2f2299101",
+      "upstream_url": "https://github.com/apache/pinot/pull/20641",
+      "note": "Document per-segment group-cap hint precedence and the split-leaf physical optimizer exception.",
+      "docs_pr": 1315,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1315",
+      "docs_head_sha": "84b15ddcc0279a05fc2e5ca1bdba3e14f3e78c93",
+      "creation_run_id": "codex-hourly-20261223T155613Z",
+      "creation_slack_status": "pending"
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
