@@ -4268,6 +4268,31 @@
       "upstream_merge_sha": "e94df878db83b6b1e8bd42ac9d0bd495f36839de",
       "upstream_url": "https://github.com/apache/pinot/pull/20656",
       "note": "RoaringBitmap version bump in pom.xml only; no documented Pinot configuration or user action changed."
+    },
+    "20536": {
+      "decision": "docs_created",
+      "merged_at": "2026-12-23T04:22:13Z",
+      "upstream_merge_sha": "5c8b66a2890712dc4b189768cee204a9cd7903df",
+      "upstream_url": "https://github.com/apache/pinot/pull/20536",
+      "note": "Reused the already-merged upstream-linked Arrow docs PR; no duplicate was created.",
+      "docs_pr": 1271,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1271",
+      "docs_head_sha": "f9f5381b5ec7a01d08668929075a8866c9030b7f",
+      "docs_merged_at": "2026-12-23T04:22:57Z",
+      "docs_merge_sha": "2a0b2e356bb8d5c6b902deaac70c0ba502b5c63a",
+      "upstream_comment": "https://github.com/apache/pinot/pull/20536#issuecomment-7979911789"
+    },
+    "20537": {
+      "decision": "pending_docs_checks",
+      "merged_at": "2026-12-23T04:32:19Z",
+      "upstream_merge_sha": "84c2f08bc407f9e61e0fae62e9252c50374c1d4e",
+      "upstream_url": "https://github.com/apache/pinot/pull/20537",
+      "note": "Document the numDocs reader contract, custom filter migration, and TEXT_MATCH behavior for not-yet-searchable rows.",
+      "docs_pr": 1311,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1311",
+      "docs_head_sha": "92b852381627dadfa6d9b1abda565bfa9c1ec395",
+      "creation_run_id": "codex-hourly-20261223T045022Z",
+      "creation_slack_status": "pending"
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
