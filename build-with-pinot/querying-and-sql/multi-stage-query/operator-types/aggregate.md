@@ -32,7 +32,9 @@ Default: 100,000
 
 Defines the max number of groups that can be created by the `group by` clause. If the number of groups exceeds this limit, new groups will be ignored and only existing groups updated.&#x20;
 
-This property is applied per operator, which means that if there parallelism is 4 (and therefore there are 4 incarnations of the Aggregate operator), they can pass 4 times the value of this property to the next operator.
+The cap applies per aggregate operator instance at intermediate stages. On builds that include [Apache Pinot #20641](https://github.com/apache/pinot/pull/20641), the hint on a grouped aggregate at the leaf-stage boundary also sets the leaf's per-segment cap. For that aggregate, the hint takes precedence over the `numGroupsLimit` query option, which otherwise takes precedence over the server default. Lowering the hint can drop groups earlier; raising it can increase memory use on leaf servers.
+
+The v2 physical optimizer (`usePhysicalOptimizer=true`) still drops aggregate hints when it creates a split leaf aggregate. For that plan, use the `numGroupsLimit` query option to set the leaf cap.
 
 Example:
 
@@ -156,7 +158,7 @@ Remember that the number of groups is limited by the `num_groups_limit` hint and
 
 Type: Boolean
 
-This stat is set to true when the number of groups exceeds the limit defined by the `num_groups_limit` hint. In that case, the query will not fail but will return partial results, which will be indicated by the global `partialResponse` stat.
+This stat is true when the number of groups exceeds the effective cap. The query returns partial results by default. To fail instead, set `errorOnNumGroupsLimit=true` or use `error_on_num_groups_limit='true'` for the aggregate.
 
 ## Explain attributes
 
