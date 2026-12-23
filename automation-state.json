@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "Durable state for the pinot-docs automation (routine rt_r0leJefO3D). Contains NO secrets (no tokens, no webhook). Checkpoint + processed-PR ledger only.",
   "last_processed_merged_at": "2026-12-23T11:37:47Z",
-  "last_successful_run": "2026-12-23T11:48:52Z",
+  "last_successful_run": "2026-12-23T12:48:09Z",
   "bootstrapped_from_migrated_checkpoint": true,
   "bootstrap_run_utc": "2026-10-27T00:20:00Z",
   "most_recent_completed_pair": {
@@ -4359,24 +4359,24 @@
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
   "last_run_result": "complete",
-  "last_run_id": "codex-hourly-20261223T114740Z",
+  "last_run_id": "codex-hourly-20261223T124641Z",
   "lock": {
-    "holder": "codex-hourly-20261223T124641Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-23T12:47:02Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-23T13:07:02Z",
-    "prev_holder": "codex-hourly-20261223T114740Z"
+    "released_at": "2026-12-23T12:48:09Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261223T124641Z"
   },
-  "last_run_summary": "Reviewed #20668; the controller UI dependency bump does not need a docs follow-up.",
+  "last_run_summary": "No new upstream merges and no pending docs PRs.",
   "run_history_note": "",
   "lease": {
-    "holder": "codex-hourly-20261223T124641Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-23T12:47:02Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-23T13:07:02Z",
-    "prev_holder": "codex-hourly-20261223T114740Z"
+    "released_at": "2026-12-23T12:48:09Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261223T124641Z"
   },
   "recent_runs": [
     {
@@ -13181,9 +13181,21 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-23T11:37:47Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261223T124641Z",
+      "started_utc": "2026-12-23T12:46:41.411Z",
+      "finished_utc": "2026-12-23T12:48:09Z",
+      "result": "complete",
+      "new_prs": [],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-23T11:37:47Z",
+      "slack_status": "not_sent_no_new_docs_prs"
     }
   ],
-  "last_run_note": "Reviewed #20668; the controller UI dependency bump does not need a docs follow-up.",
+  "last_run_note": "No upstream merges after checkpoint 2026-12-23T11:37:47Z. No docs PRs pending. Slack: not sent.",
   "run_log": [
     {
       "run_id": "run-20261107T100112Z-opus48-875",
@@ -22176,6 +22188,18 @@
       "new_prs": [
         20668
       ],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-23T11:37:47Z",
+      "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261223T124641Z",
+      "started_utc": "2026-12-23T12:46:41.411Z",
+      "finished_utc": "2026-12-23T12:48:09Z",
+      "result": "complete",
+      "new_prs": [],
       "docs_prs_created": [],
       "docs_prs_merged": [],
       "pending_docs_prs": [],
@@ -31215,16 +31239,26 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-23T11:37:47Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261223T124641Z",
+      "started_utc": "2026-12-23T12:46:41.411Z",
+      "finished_utc": "2026-12-23T12:48:09Z",
+      "result": "complete",
+      "new_prs": [],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-23T11:37:47Z",
+      "slack_status": "not_sent_no_new_docs_prs"
     }
   ],
   "last_run": {
-    "run_id": "codex-hourly-20261223T114740Z",
-    "started_utc": "2026-12-23T11:47:40.309Z",
-    "finished_utc": "2026-12-23T11:48:52Z",
+    "run_id": "codex-hourly-20261223T124641Z",
+    "started_utc": "2026-12-23T12:46:41.411Z",
+    "finished_utc": "2026-12-23T12:48:09Z",
     "result": "complete",
-    "new_prs": [
-      20668
-    ],
+    "new_prs": [],
     "docs_prs_created": [],
     "docs_prs_merged": [],
     "pending_docs_prs": [],

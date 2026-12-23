@@ -74,3 +74,9 @@ Shared checkpoint: `2026-12-23T09:06:18Z`. Slack: not sent; no new docs PRs.
 The GitHub inventory matched first-parent history. [Apache Pinot #20668](https://github.com/apache/pinot/pull/20668): Axios dependency bump in the controller UI package manifest and lockfile only; no Pinot configuration or operator workflow changed. No docs follow-up.
 
 Shared checkpoint advanced from `2026-12-23T09:06:18Z` to `2026-12-23T11:37:47Z`. No pending docs follow-ups. Slack: not sent; no new docs PRs.
+
+## 12:46 UTC — hourly check
+
+The paginated GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-23T11:37:47Z`. No docs follow-ups are pending.
+
+Shared checkpoint: `2026-12-23T11:37:47Z`. Slack: not sent; no new docs PRs.
