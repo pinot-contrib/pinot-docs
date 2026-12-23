@@ -1000,3 +1000,4 @@
 - 2026-12-23T19:02:18.138Z — No new upstream merges and no pending docs PRs. Checkpoint `2026-12-23T14:57:49Z`. Slack: not sent.
 - 2026-12-23T20:02:19.093Z — No new upstream merges and no pending docs PRs. Checkpoint `2026-12-23T14:57:49Z`. Slack: not sent.
 - 2026-12-23T21:02:19.802Z — No new upstream merges and no pending docs PRs. Checkpoint `2026-12-23T14:57:49Z`. Slack: not sent.
+- 2026-12-23T21:59:20.776Z — Merged docs #1316 for Apache Pinot #20658 (upsert compaction replica agreement) and linked it upstream. Checkpoint `2026-12-23T21:33:45Z`. Slack: delivered.
