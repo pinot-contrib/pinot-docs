@@ -4302,21 +4302,21 @@
   "last_run_result": "complete",
   "last_run_id": "codex-hourly-20261223T045022Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-23T04:50:43Z",
-    "released_at": "2026-12-23T04:53:32Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261223T055423Z",
+    "status": "held",
+    "acquired_at": "2026-12-23T05:54:44Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-23T06:14:44Z",
     "prev_holder": "codex-hourly-20261223T045022Z"
   },
   "last_run_summary": "Reused merged Arrow docs #1271 for Apache Pinot #20536. Merged docs #1311 for #20537 and linked both upstream.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-23T04:50:43Z",
-    "released_at": "2026-12-23T04:53:32Z",
-    "lease_expires_at": null,
+    "holder": "codex-hourly-20261223T055423Z",
+    "status": "held",
+    "acquired_at": "2026-12-23T05:54:44Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-23T06:14:44Z",
     "prev_holder": "codex-hourly-20261223T045022Z"
   },
   "recent_runs": [
