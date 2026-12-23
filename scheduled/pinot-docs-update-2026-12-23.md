@@ -137,3 +137,9 @@ Shared checkpoint: `2026-12-23T14:57:49Z`. Slack: not sent; no new docs PRs.
 [Apache Pinot #20658](https://github.com/apache/pinot/pull/20658) → [docs #1316](https://github.com/pinot-contrib/pinot-docs/pull/1316), squash-merged after exact-head docs validation and both GitBook checks passed. [Upstream comment](https://github.com/apache/pinot/pull/20658#issuecomment-8010539220). Covers replica checks for both upsert compaction tasks, empty-segment deletion, and the ignored legacy setting.
 
 Shared checkpoint advanced from `2026-12-23T14:57:49Z` to `2026-12-23T21:33:45Z`. Slack summary: delivered.
+
+## 23:04 UTC — hourly check
+
+The GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-23T21:33:45Z`. No docs follow-ups are pending.
+
+Shared checkpoint: `2026-12-23T21:33:45Z`. Slack: not sent; no new docs PRs.
