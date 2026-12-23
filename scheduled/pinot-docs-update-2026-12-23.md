@@ -62,3 +62,9 @@ Shared checkpoint: `2026-12-23T05:55:52Z`. Slack: not sent; no new docs PRs.
 - [Apache Pinot #20630](https://github.com/apache/pinot/pull/20630) → [docs #1314](https://github.com/pinot-contrib/pinot-docs/pull/1314), squash-merged after docs and GitBook checks passed on the exact PR head. [Upstream comment](https://github.com/apache/pinot/pull/20630#issuecomment-7988002544). Explain which permissions the controller UI preserves after an unrelated edit and what to verify after upgrading.
 
 Shared checkpoint advanced from `2026-12-23T05:55:52Z` to `2026-12-23T09:06:18Z`. Slack summary: delivered.
+
+## 10:52 UTC — hourly check
+
+The paginated GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-23T09:06:18Z`. No docs follow-ups are pending.
+
+Shared checkpoint: `2026-12-23T09:06:18Z`. Slack: not sent; no new docs PRs.
