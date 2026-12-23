@@ -996,3 +996,4 @@
 - 2026-12-23T14:53:42.767Z — Reviewed #20672 and #20673; both were dependency-only merges and did not need docs follow-ups. Checkpoint `2026-12-23T14:37:44Z`. Slack: not sent.
 - 2026-12-23T15:56:13.958Z — Merged docs #1315 for Apache Pinot #20641 and linked it upstream. Checkpoint `2026-12-23T14:57:49Z`. Slack: delivered.
 - 2026-12-23T16:55:16.501Z — No new upstream merges and no pending docs PRs. Checkpoint `2026-12-23T14:57:49Z`. Slack: not sent.
+- 2026-12-23T17:58:17.532Z — No new upstream merges and no pending docs PRs. Checkpoint `2026-12-23T14:57:49Z`. Slack: not sent.
