@@ -983,3 +983,4 @@
 - 2026-12-23T01:44:20.466Z — No new upstream merges and no pending docs PRs. Checkpoint `2026-12-22T13:08:20Z`. Slack: not sent.
 - 2026-12-23T02:48:21.014Z — No new upstream merges and no pending docs PRs. Checkpoint `2026-12-22T13:08:20Z`. Slack: not sent.
 - 2026-12-23T03:45:51.782Z — No new upstream merges and no pending docs PRs. Checkpoint `2026-12-22T13:08:20Z`. Slack: not sent.
+- 2026-12-23T04:50:22.731Z — Reused merged Arrow docs #1271 for Apache Pinot #20536. Merged docs #1311 for #20537 and linked both upstream. Checkpoint `2026-12-23T04:32:19Z`. Slack: delivered.

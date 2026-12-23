@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "description": "Durable state for the pinot-docs automation (routine rt_r0leJefO3D). Contains NO secrets (no tokens, no webhook). Checkpoint + processed-PR ledger only.",
-  "last_processed_merged_at": "2026-12-22T13:08:20Z",
-  "last_successful_run": "2026-12-23T03:46:18Z",
+  "last_processed_merged_at": "2026-12-23T04:32:19Z",
+  "last_successful_run": "2026-12-23T04:53:32Z",
   "bootstrapped_from_migrated_checkpoint": true,
   "bootstrap_run_utc": "2026-10-27T00:20:00Z",
   "most_recent_completed_pair": {
-    "upstream_pr": 20526,
-    "upstream_url": "https://github.com/apache/pinot/pull/20526",
-    "docs_pr": 1310,
-    "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1310",
+    "upstream_pr": 20537,
+    "upstream_url": "https://github.com/apache/pinot/pull/20537",
+    "docs_pr": 1311,
+    "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1311",
     "decision": "docs_created",
-    "note": "Explain single-stage column alias resolution, result names, and query paths that still reject alias modes."
+    "note": "Document the numDocs reader contract, custom filter migration, and TEXT_MATCH behavior for not-yet-searchable rows."
   },
   "processed_prs": {
     "20588": {
@@ -4283,7 +4283,7 @@
       "upstream_comment": "https://github.com/apache/pinot/pull/20536#issuecomment-7979911789"
     },
     "20537": {
-      "decision": "pending_docs_checks",
+      "decision": "docs_created",
       "merged_at": "2026-12-23T04:32:19Z",
       "upstream_merge_sha": "84c2f08bc407f9e61e0fae62e9252c50374c1d4e",
       "upstream_url": "https://github.com/apache/pinot/pull/20537",
@@ -4292,29 +4292,32 @@
       "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1311",
       "docs_head_sha": "92b852381627dadfa6d9b1abda565bfa9c1ec395",
       "creation_run_id": "codex-hourly-20261223T045022Z",
-      "creation_slack_status": "pending"
+      "creation_slack_status": "delivered",
+      "docs_merged_at": "2026-12-23T04:52:47Z",
+      "docs_merge_sha": "ccb1f896525b7a8e7a4ec842f71bc2c764217b46",
+      "upstream_comment": "https://github.com/apache/pinot/pull/20537#issuecomment-7979921349"
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
   "last_run_result": "complete",
-  "last_run_id": "codex-hourly-20261223T034551Z",
+  "last_run_id": "codex-hourly-20261223T045022Z",
   "lock": {
-    "holder": "codex-hourly-20261223T045022Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-23T04:50:43Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-23T05:10:43Z",
-    "prev_holder": "codex-hourly-20261223T034551Z"
+    "released_at": "2026-12-23T04:53:32Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261223T045022Z"
   },
-  "last_run_summary": "No new upstream merges and no pending docs PRs.",
+  "last_run_summary": "Reused merged Arrow docs #1271 for Apache Pinot #20536. Merged docs #1311 for #20537 and linked both upstream.",
   "run_history_note": "",
   "lease": {
-    "holder": "codex-hourly-20261223T045022Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-23T04:50:43Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-23T05:10:43Z",
-    "prev_holder": "codex-hourly-20261223T034551Z"
+    "released_at": "2026-12-23T04:53:32Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-hourly-20261223T045022Z"
   },
   "recent_runs": [
     {
@@ -12998,9 +13001,28 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-22T13:08:20Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261223T045022Z",
+      "started_utc": "2026-12-23T04:50:22.731Z",
+      "finished_utc": "2026-12-23T04:53:32Z",
+      "result": "complete",
+      "new_prs": [
+        20536,
+        20537
+      ],
+      "docs_prs_created": [
+        1311
+      ],
+      "docs_prs_merged": [
+        1311
+      ],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-23T04:32:19Z",
+      "slack_status": "delivered"
     }
   ],
-  "last_run_note": "No upstream merges after checkpoint 2026-12-22T13:08:20Z. No docs PRs pending. Slack: not sent.",
+  "last_run_note": "Reused merged Arrow docs #1271 for Apache Pinot #20536. Merged docs #1311 for #20537 and linked both upstream.",
   "run_log": [
     {
       "run_id": "run-20261107T100112Z-opus48-875",
@@ -21877,6 +21899,25 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-22T13:08:20Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261223T045022Z",
+      "started_utc": "2026-12-23T04:50:22.731Z",
+      "finished_utc": "2026-12-23T04:53:32Z",
+      "result": "complete",
+      "new_prs": [
+        20536,
+        20537
+      ],
+      "docs_prs_created": [
+        1311
+      ],
+      "docs_prs_merged": [
+        1311
+      ],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-23T04:32:19Z",
+      "slack_status": "delivered"
     }
   ],
   "run_history": [
@@ -30790,18 +30831,44 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-22T13:08:20Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-hourly-20261223T045022Z",
+      "started_utc": "2026-12-23T04:50:22.731Z",
+      "finished_utc": "2026-12-23T04:53:32Z",
+      "result": "complete",
+      "new_prs": [
+        20536,
+        20537
+      ],
+      "docs_prs_created": [
+        1311
+      ],
+      "docs_prs_merged": [
+        1311
+      ],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-23T04:32:19Z",
+      "slack_status": "delivered"
     }
   ],
   "last_run": {
-    "run_id": "codex-hourly-20261223T034551Z",
-    "started_utc": "2026-12-23T03:45:51.782Z",
-    "finished_utc": "2026-12-23T03:46:18Z",
+    "run_id": "codex-hourly-20261223T045022Z",
+    "started_utc": "2026-12-23T04:50:22.731Z",
+    "finished_utc": "2026-12-23T04:53:32Z",
     "result": "complete",
-    "new_prs": [],
-    "docs_prs_created": [],
-    "docs_prs_merged": [],
+    "new_prs": [
+      20536,
+      20537
+    ],
+    "docs_prs_created": [
+      1311
+    ],
+    "docs_prs_merged": [
+      1311
+    ],
     "pending_docs_prs": [],
-    "checkpoint": "2026-12-22T13:08:20Z",
-    "slack_status": "not_sent_no_new_docs_prs"
+    "checkpoint": "2026-12-23T04:32:19Z",
+    "slack_status": "delivered"
   }
 }

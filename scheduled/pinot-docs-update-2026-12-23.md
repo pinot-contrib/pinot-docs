@@ -23,3 +23,10 @@ Shared checkpoint: `2026-12-22T13:08:20Z`. Slack: not sent; no new docs PRs.
 The paginated GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-22T13:08:20Z`. No docs follow-ups are pending.
 
 Shared checkpoint: `2026-12-22T13:08:20Z`. Slack: not sent; no new docs PRs.
+
+## 04:50 UTC — hourly check
+
+- [Apache Pinot #20536](https://github.com/apache/pinot/pull/20536) → [existing docs #1271](https://github.com/pinot-contrib/pinot-docs/pull/1271), already merged. Verified coverage of the Arrow factory change and posted the [upstream link](https://github.com/apache/pinot/pull/20536#issuecomment-7979911789). No duplicate PR.
+- [Apache Pinot #20537](https://github.com/apache/pinot/pull/20537) → [docs #1311](https://github.com/pinot-contrib/pinot-docs/pull/1311), squash-merged after docs validation and both GitBook checks passed on the exact PR head. [Upstream comment](https://github.com/apache/pinot/pull/20537#issuecomment-7979921349). The docs explain index reader bounds, custom-filter migration, and text matching before index refresh.
+
+Shared checkpoint advanced from `2026-12-22T13:08:20Z` to `2026-12-23T04:32:19Z`. Slack summary: delivered.
