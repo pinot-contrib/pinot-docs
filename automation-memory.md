@@ -993,3 +993,4 @@
 - 2026-12-23T11:47:40.309Z — Reviewed #20668; the controller UI dependency bump does not need a docs follow-up. Checkpoint `2026-12-23T11:37:47Z`. Slack: not sent.
 - 2026-12-23T12:46:41.411Z — No new upstream merges and no pending docs PRs. Checkpoint `2026-12-23T11:37:47Z`. Slack: not sent.
 - 2026-12-23T13:49:12.017Z — No new upstream merges and no pending docs PRs. Checkpoint `2026-12-23T11:37:47Z`. Slack: not sent.
+- 2026-12-23T14:53:42.767Z — Reviewed #20672 and #20673; both were dependency-only merges and did not need docs follow-ups. Checkpoint `2026-12-23T14:37:44Z`. Slack: not sent.

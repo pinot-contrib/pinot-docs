@@ -86,3 +86,12 @@ Shared checkpoint: `2026-12-23T11:37:47Z`. Slack: not sent; no new docs PRs.
 The paginated GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-23T11:37:47Z`. No docs follow-ups are pending.
 
 Shared checkpoint: `2026-12-23T11:37:47Z`. Slack: not sent; no new docs PRs.
+
+## 14:53 UTC — hourly check
+
+The GitHub inventory matched first-parent history.
+
+- [Apache Pinot #20672](https://github.com/apache/pinot/pull/20672): Pulsar BOM patch bump only; the Pinot 1.6.1 release note describes that historical release and is unchanged.
+- [Apache Pinot #20673](https://github.com/apache/pinot/pull/20673): Tyrus client patch bump only; no documented Pinot setting or operator workflow changed.
+
+Shared checkpoint advanced from `2026-12-23T11:37:47Z` to `2026-12-23T14:37:44Z`. No pending docs follow-ups. Slack: not sent; no new docs PRs.
