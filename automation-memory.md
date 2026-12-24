@@ -1011,3 +1011,4 @@
 - 2026-12-24T06:13:57.958Z — No new upstream merges and no pending docs PRs. Checkpoint `2026-12-23T21:33:45Z`. Slack: not sent.
 - 2026-12-24T07:13:58.273Z — No new upstream merges and no pending docs PRs. Checkpoint `2026-12-23T21:33:45Z`. Slack: not sent.
 - 2026-12-24T08:16:58.766Z — No new upstream merges and no pending docs PRs. Checkpoint `2026-12-23T21:33:45Z`. Slack: not sent.
+- 2026-12-24T09:16:29.432Z — Reviewed #20669; the counting hook does not change built-in query stats or require a docs follow-up. Checkpoint `2026-12-24T08:29:35Z`. Slack: not sent.
