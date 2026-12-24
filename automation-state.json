@@ -4408,7 +4408,7 @@
       "note": "No built-in segment data manager overrides the new reporting method, so current tables still report the same `numSegmentsQueried`. The existing query-response reference already describes it as a segment count."
     },
     "20212": {
-      "decision": "pending_docs_checks",
+      "decision": "docs_created",
       "merged_at": "2026-12-24T12:33:51Z",
       "upstream_merge_sha": "acf559596bcd101028ce458db118706158638597",
       "upstream_url": "https://github.com/apache/pinot/pull/20212",
@@ -4418,11 +4418,12 @@
       "docs_head_sha": "825e2ad51614ca268d37a4667919f21f767a7e6c",
       "creation_run_id": "codex-2026-12-24T13:08:32.392Z",
       "creation_slack_status": "pending",
-      "docs_merged_at": null,
-      "upstream_comment": null
+      "docs_merged_at": "2026-12-24T13:10:59Z",
+      "upstream_comment": "https://github.com/apache/pinot/pull/20212#issuecomment-8034016901",
+      "docs_merge_sha": "747f4669bb816d3a5386574230192cf2ef960790"
     },
     "20652": {
-      "decision": "pending_docs_checks",
+      "decision": "docs_created",
       "merged_at": "2026-12-24T12:27:44Z",
       "upstream_merge_sha": "3b6637384d3d7b12ba2ac5138448f9ba4f507715",
       "upstream_url": "https://github.com/apache/pinot/pull/20652",
@@ -4432,8 +4433,9 @@
       "docs_head_sha": "29f9e4f0dc265b21467f8a1209c7d5e273ca32cd",
       "creation_run_id": "codex-2026-12-24T13:08:32.392Z",
       "creation_slack_status": "pending",
-      "docs_merged_at": null,
-      "upstream_comment": null
+      "docs_merged_at": "2026-12-24T13:10:51Z",
+      "upstream_comment": "https://github.com/apache/pinot/pull/20652#issuecomment-8034015852",
+      "docs_merge_sha": "c860f110e19f010dfc582b88d116c20b395d1ccd"
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
