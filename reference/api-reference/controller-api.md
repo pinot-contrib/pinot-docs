@@ -1670,6 +1670,21 @@ curl -X GET "http://localhost:9000/tables/myTable/pauseStatus" -H "accept: appli
 }
 ```
 
+### Pause or resume individual topics
+
+Use `POST /tables/{tableName}/pauseTopicConsumption` or `POST /tables/{tableName}/resumeTopicConsumption` with the required `topicIndices` query parameter, a comma-separated list of zero-based indexes in `streamConfigMaps`.
+
+- **Single-topic tables:** Pausing topic `0` sets a table-wide administrative pause. The segment validation job honors it, and `pauseStatus` reports `pauseFlag: true` without listing topic `0` in `indexOfInactiveTopics`. Resuming topic `0` clears the table-wide pause, including one set by `pauseConsumption` or by an automatic quota or resource pause. Normal quota and resource checks still apply.
+- **Multi-topic tables:** Table and topic pauses are independent. A topic consumes only when neither pause applies. Pinot excludes intentionally paused topic partitions from missing-consuming-segment counts.
+
+For example, to pause topic `0`:
+
+```bash
+curl -X POST "http://localhost:9000/tables/myTable/pauseTopicConsumption?topicIndices=0"
+```
+
+If you add another topic while a single-topic table is paused, use `resumeConsumption` to clear the table pause. Use that endpoint during a rolling controller upgrade as well: an older controller cannot clear the new table pause through `resumeTopicConsumption`. If a single-topic pause was set before upgrading, reissue it after upgrading if ingestion needs to stay paused.
+
 ### POST /tables/\<tableName>/forceCommit
 
 Force the current **CONSUMING** segments of a realtime table to commit immediately and start new consuming segments. Use this after compatible schema or table-config changes so the next consuming segments pick up the new settings, or before a rebalance when you want consuming segments sealed first.
