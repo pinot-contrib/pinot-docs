@@ -1018,3 +1018,4 @@
 - 2026-12-24T13:08:32.392Z — Merged docs #1317 and #1318, linked both upstream, and recorded the H2 dependency-only skip for #20685. Checkpoint `2026-12-24T13:08:16Z`. Slack: delivered.
 - 2026-12-24T14:05:03.272Z — Reviewed #20686; no docs follow-ups needed. Checkpoint `2026-12-24T13:38:16Z`. Slack: not sent.
 - 2026-12-24T15:03:34.014Z — Reviewed #20687; no docs follow-ups needed. Checkpoint `2026-12-24T14:38:15Z`. Slack: not sent.
+- 2026-12-24T15:59:34.512Z — Merged docs #1319 and linked it upstream. Checkpoint `2026-12-24T15:22:12Z`. Slack: delivered.

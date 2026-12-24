@@ -103,3 +103,11 @@ The GitHub inventory matched first-parent history.
 - [Apache Pinot #20687](https://github.com/apache/pinot/pull/20687): Controller UI Axios dependency bump only; the merged diff updates package metadata and the lockfile without changing a documented Pinot interface or workflow.
 
 Shared checkpoint advanced to `2026-12-24T14:38:15Z`. No docs follow-ups are pending. Slack: not sent; no new docs PRs.
+
+## 15:59 UTC — hourly check
+
+The GitHub inventory matched first-parent history.
+
+- [Apache Pinot #20657](https://github.com/apache/pinot/pull/20657) → [docs #1319](https://github.com/pinot-contrib/pinot-docs/pull/1319), squash-merged after exact-head docs and GitBook checks passed. [Upstream comment](https://github.com/apache/pinot/pull/20657#issuecomment-8038781326). Explain corrected segment time metadata and how to rebuild affected existing segments.
+
+Shared checkpoint advanced to `2026-12-24T15:22:12Z`. Slack summary: delivered.
