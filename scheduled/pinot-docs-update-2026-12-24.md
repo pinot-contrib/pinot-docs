@@ -111,3 +111,9 @@ The GitHub inventory matched first-parent history.
 - [Apache Pinot #20657](https://github.com/apache/pinot/pull/20657) → [docs #1319](https://github.com/pinot-contrib/pinot-docs/pull/1319), squash-merged after exact-head docs and GitBook checks passed. [Upstream comment](https://github.com/apache/pinot/pull/20657#issuecomment-8038781326). Explain corrected segment time metadata and how to rebuild affected existing segments.
 
 Shared checkpoint advanced to `2026-12-24T15:22:12Z`. Slack summary: delivered.
+
+## 17:03 UTC — hourly check
+
+The GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-24T15:22:12Z`. No docs follow-ups are pending.
+
+Shared checkpoint: `2026-12-24T15:22:12Z`. Slack: not sent; no new docs PRs.
