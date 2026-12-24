@@ -17,6 +17,14 @@ recommended component upgrade order, see
 
 ## Upcoming Release
 
+### Segment time ranges honor the epoch format size
+
+When Pinot derives a segment's start and end times from its primary time column, it now applies the size in the column's [epoch format](../reference/configuration-reference/schema.md#old-date-time-formats). For example, with `5:MINUTES:EPOCH`, a stored value of `4,996,308` represents `24,981,540` minutes since the epoch. The segment metadata uses minutes in both cases, but older segment builders wrote the unscaled value. Incorrect intervals can cause time filters to skip matching segments, retention to delete segments too early, or hybrid tables to use the wrong time boundary. Epoch formats with a size of `1` are unaffected.
+
+Before rebuilding, verify that the schema matches the source values: use `1:MINUTES:EPOCH` for values already expressed in whole minutes. Upgrading does not repair existing segments. Regenerate affected segments from source data with the updated segment builder and replace the old segments using your ingestion workflow. A reload or a task that copies the original segment interval does not recalculate it.
+
+*Source: [PR #20657](https://github.com/apache/pinot/pull/20657)*
+
 ### Broker errors for queries subject to row-level security
 
 When row-level security applies, the broker can replace detailed query error messages with a generic message that includes a request ID. Query error responses keep their error codes. Use the error code for client-side handling instead of matching the message text. For troubleshooting, give the request ID to an operator with access to the broker logs.
