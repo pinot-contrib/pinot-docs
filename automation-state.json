@@ -4406,6 +4406,34 @@
       "upstream_merge_sha": "fbbf1132d1cedb8b83c0dfa192debd5c6639284d",
       "upstream_url": "https://github.com/apache/pinot/pull/20669",
       "note": "No built-in segment data manager overrides the new reporting method, so current tables still report the same `numSegmentsQueried`. The existing query-response reference already describes it as a segment count."
+    },
+    "20212": {
+      "decision": "pending_docs_checks",
+      "merged_at": "2026-12-24T12:33:51Z",
+      "upstream_merge_sha": "acf559596bcd101028ce458db118706158638597",
+      "upstream_url": "https://github.com/apache/pinot/pull/20212",
+      "note": "Document omitted task-type keys, successful no-work responses, and error fields.",
+      "docs_pr": 1318,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1318",
+      "docs_head_sha": "825e2ad51614ca268d37a4667919f21f767a7e6c",
+      "creation_run_id": "codex-2026-12-24T13:08:32.392Z",
+      "creation_slack_status": "pending",
+      "docs_merged_at": null,
+      "upstream_comment": null
+    },
+    "20652": {
+      "decision": "pending_docs_checks",
+      "merged_at": "2026-12-24T12:27:44Z",
+      "upstream_merge_sha": "3b6637384d3d7b12ba2ac5138448f9ba4f507715",
+      "upstream_url": "https://github.com/apache/pinot/pull/20652",
+      "note": "Document topic pause and resume behavior, pause status, and rolling-controller upgrade guidance.",
+      "docs_pr": 1317,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1317",
+      "docs_head_sha": "29f9e4f0dc265b21467f8a1209c7d5e273ca32cd",
+      "creation_run_id": "codex-2026-12-24T13:08:32.392Z",
+      "creation_slack_status": "pending",
+      "docs_merged_at": null,
+      "upstream_comment": null
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
