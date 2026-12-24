@@ -391,6 +391,19 @@ Tasks can be manually scheduled using the following controller rest APIs:
 | **POST /tasks/schedule?tableName=myTable\_OFFLINE**                  | Schedule tasks for all task types on the given table         |
 | **POST /tasks/schedule?taskType=myTask\&tableName=myTable\_OFFLINE** | Schedule tasks for the given task type on the given table    |
 
+The JSON response contains one key per task type that scheduled work. Its value is a comma-separated string of task names. If a task type creates no task, Pinot omits its key instead of returning an empty task name.
+
+The response still includes `generationErrors` and `schedulingErrors`. If the requested task type is absent and both error strings are empty, the request succeeded (HTTP 200) but there was no work to schedule:
+
+```json
+{
+  "generationErrors": "",
+  "schedulingErrors": ""
+}
+```
+
+Clients that previously checked for an empty task name should also handle an absent key. Poll only nonempty names returned by the endpoint.
+
 ### Schedule task on specific instances
 
 Tasks can be scheduled on specific instances using the following config at task level:
