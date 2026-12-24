@@ -77,3 +77,13 @@ Shared checkpoint: `2026-12-24T08:29:35Z`. Slack: not sent; no new docs PRs.
 The GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-24T08:29:35Z`. No docs follow-ups are pending.
 
 Shared checkpoint: `2026-12-24T08:29:35Z`. Slack: not sent; no new docs PRs.
+
+## 13:08 UTC — hourly check
+
+The GitHub inventory matched first-parent history.
+
+- [Apache Pinot #20652](https://github.com/apache/pinot/pull/20652) → [docs #1317](https://github.com/pinot-contrib/pinot-docs/pull/1317), squash-merged after exact-head docs and GitBook checks passed. [Upstream comment](https://github.com/apache/pinot/pull/20652#issuecomment-8034015852). Document topic pause and resume behavior, pause status, and rolling-controller upgrade guidance.
+- [Apache Pinot #20212](https://github.com/apache/pinot/pull/20212) → [docs #1318](https://github.com/pinot-contrib/pinot-docs/pull/1318), squash-merged after exact-head docs and GitBook checks passed. [Upstream comment](https://github.com/apache/pinot/pull/20212#issuecomment-8034016901). Document omitted task-type keys, successful no-work responses, and error fields.
+- [Apache Pinot #20685](https://github.com/apache/pinot/pull/20685): The H2 version bump changes only the dependency version in the POM; no Pinot API, setting, or operator workflow changed.
+
+Shared checkpoint advanced to `2026-12-24T13:08:16Z`. Slack summary: delivered.
