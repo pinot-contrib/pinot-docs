@@ -4457,6 +4457,20 @@
       "upstream_merge_sha": "6c0c8bb4a6df3a0cef5c9f63df452146fddf3df5",
       "upstream_url": "https://github.com/apache/pinot/pull/20687",
       "note": "Controller UI Axios dependency bump only; the merged diff updates package metadata and the lockfile without changing a documented Pinot interface or workflow."
+    },
+    "20657": {
+      "decision": "pending_docs_checks",
+      "merged_at": "2026-12-24T15:22:12Z",
+      "upstream_merge_sha": "959ad281c05a05c678b0774a81ac85d772ff62b4",
+      "upstream_url": "https://github.com/apache/pinot/pull/20657",
+      "note": "Explain corrected segment time metadata and how to rebuild affected existing segments.",
+      "docs_pr": 1319,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1319",
+      "docs_head_sha": "8c56824e5e05bfeafacd840720c23ed4855d6fb4",
+      "creation_run_id": "codex-2026-12-24T15:59:34.512Z",
+      "creation_slack_status": "pending",
+      "docs_merged_at": null,
+      "upstream_comment": null
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
