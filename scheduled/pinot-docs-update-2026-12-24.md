@@ -87,3 +87,11 @@ The GitHub inventory matched first-parent history.
 - [Apache Pinot #20685](https://github.com/apache/pinot/pull/20685): The H2 version bump changes only the dependency version in the POM; no Pinot API, setting, or operator workflow changed.
 
 Shared checkpoint advanced to `2026-12-24T13:08:16Z`. Slack summary: delivered.
+
+## 14:05 UTC — hourly check
+
+The GitHub inventory matched first-parent history.
+
+- [Apache Pinot #20686](https://github.com/apache/pinot/pull/20686): RoaringBitmap patch bump only; the merged diff changes the POM version without modifying any Pinot configuration, API, or operator workflow.
+
+Shared checkpoint advanced to `2026-12-24T13:38:16Z`. No docs follow-ups are pending. Slack: not sent; no new docs PRs.

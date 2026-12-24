@@ -1016,3 +1016,4 @@
 - 2026-12-24T11:17:30.996Z — No new upstream merges and no pending docs PRs. Checkpoint `2026-12-24T08:29:35Z`. Slack: not sent.
 - 2026-12-24T12:13:01.642Z — No new upstream merges and no pending docs PRs. Checkpoint `2026-12-24T08:29:35Z`. Slack: not sent.
 - 2026-12-24T13:08:32.392Z — Merged docs #1317 and #1318, linked both upstream, and recorded the H2 dependency-only skip for #20685. Checkpoint `2026-12-24T13:08:16Z`. Slack: delivered.
+- 2026-12-24T14:05:03.272Z — Reviewed #20686; no docs follow-ups needed. Checkpoint `2026-12-24T13:38:16Z`. Slack: not sent.
