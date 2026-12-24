@@ -4449,21 +4449,21 @@
   "last_run_result": "complete",
   "last_run_id": "codex-2026-12-24T13:08:32.392Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-24T13:08:41Z",
-    "released_at": "2026-12-24T13:11:52Z",
-    "lease_expires_at": null,
+    "holder": "codex-2026-12-24T14:05:03.272Z",
+    "status": "held",
+    "acquired_at": "2026-12-24T14:05:11Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-24T14:25:11Z",
     "prev_holder": "codex-2026-12-24T13:08:32.392Z"
   },
   "last_run_summary": "Merged docs #1317 and #1318, linked both upstream, and recorded the H2 dependency-only skip for #20685.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-24T13:08:41Z",
-    "released_at": "2026-12-24T13:11:52Z",
-    "lease_expires_at": null,
+    "holder": "codex-2026-12-24T14:05:03.272Z",
+    "status": "held",
+    "acquired_at": "2026-12-24T14:05:11Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-24T14:25:11Z",
     "prev_holder": "codex-2026-12-24T13:08:32.392Z"
   },
   "recent_runs": [
