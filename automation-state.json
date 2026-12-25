@@ -4487,6 +4487,20 @@
       "docs_merged_at": "2026-12-25T03:19:23Z",
       "upstream_comment": "https://github.com/apache/pinot/pull/20640#issuecomment-8054495249",
       "docs_merge_sha": "cc366f5304b3f8df4f0f3c645e2c1d205eb12cac"
+    },
+    "20610": {
+      "decision": "pending_docs_checks",
+      "merged_at": "2026-12-25T04:15:51Z",
+      "upstream_merge_sha": "0de7859323a0fb72c38930b049bb1a0d13e6214a",
+      "upstream_url": "https://github.com/apache/pinot/pull/20610",
+      "note": "Document that the enclosing query's Groovy policy also applies to nested expressions in the single-stage engine.",
+      "docs_pr": 1321,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1321",
+      "docs_head_sha": "1d33c47648177c3c091f8d7b2ed9b1341240010b",
+      "creation_run_id": "codex-2026-12-25T04:16:14.081Z",
+      "creation_slack_status": "pending",
+      "docs_merged_at": null,
+      "upstream_comment": null
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
