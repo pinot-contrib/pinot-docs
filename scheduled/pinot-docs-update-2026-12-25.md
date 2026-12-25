@@ -38,3 +38,12 @@ The GitHub inventory matched first-parent history.
 - [Apache Pinot #20608](https://github.com/apache/pinot/pull/20608) → [docs #1323](https://github.com/pinot-contrib/pinot-docs/pull/1323), squash-merged after exact-head docs and GitBook checks passed. [Upstream comment](https://github.com/apache/pinot/pull/20608#issuecomment-8057023730). Explain cursor authorization, row-filter limitations and response-store upgrade requirements.
 
 Shared checkpoint advanced to `2026-12-25T04:59:32Z`. Slack summary: delivered.
+
+## 06:22 UTC — hourly check
+
+The GitHub inventory matched first-parent history.
+
+- [Apache Pinot #19236](https://github.com/apache/pinot/pull/19236) → [docs #1324](https://github.com/pinot-contrib/pinot-docs/pull/1324), squash-merged after exact-head docs and GitBook checks passed. [Upstream comment](https://github.com/apache/pinot/pull/19236#issuecomment-8058360741). Explain content negotiation, masked credential preservation, and stale version handling.
+- [Apache Pinot #20609](https://github.com/apache/pinot/pull/20609) → [docs #1325](https://github.com/pinot-contrib/pinot-docs/pull/1325), squash-merged after exact-head docs and GitBook checks passed. [Upstream comment](https://github.com/apache/pinot/pull/20609#issuecomment-8058351426). Explain password-free read responses, role-only updates, and rolling-upgrade behavior.
+
+Shared checkpoint advanced to `2026-12-25T05:39:05Z`. Slack summary: delivered.
