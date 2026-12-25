@@ -4548,7 +4548,7 @@
       "upstream_comment": null
     },
     "20609": {
-      "decision": "pending_upstream_comment",
+      "decision": "docs_created",
       "merged_at": "2026-12-25T05:39:05Z",
       "upstream_merge_sha": "bbd3d7fc125f45818efc4710a2ec83f44602922b",
       "upstream_url": "https://github.com/apache/pinot/pull/20609",
@@ -4559,7 +4559,7 @@
       "creation_run_id": "codex-2026-12-25T06:22:46.145Z",
       "creation_slack_status": "pending",
       "docs_merged_at": "2026-12-25T06:25:06Z",
-      "upstream_comment": null,
+      "upstream_comment": "https://github.com/apache/pinot/pull/20609#issuecomment-8058351426",
       "docs_merge_sha": "335b41da4e83de35d79d506999c870293497df0a"
     }
   },
