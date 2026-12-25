@@ -65,9 +65,15 @@ Congratulations! You've successfully enabled authentication on Apache Pinot. Rea
 
 ### Authentication with Web UI and API
 
-Creating, updating, or deleting ZooKeeper-backed Basic Auth users requires the controller administrator role. An administrator role scoped only to the broker or server does not grant user-management access.
+Listing, reading, creating, updating, or deleting ZooKeeper-backed Basic Auth users requires controller administrator access. An administrator role scoped only to the broker or server does not grant user-management access.
 
 On builds that include [Apache Pinot #20630](https://github.com/apache/pinot/pull/20630), saving a user in the controller UI preserves their existing table exclusions (`excludeTables`) and action grants (`fineGrainedPermissions`) when you change an unrelated field, such as the password. If accounts were edited on older builds, verify their stored exclusions and grants against your intended access policy after upgrading.
+
+On builds that include [Apache Pinot #20609](https://github.com/apache/pinot/pull/20609), `GET /users` and `GET /users/{username}?component=BROKER` omit `password`. Clients should use a separate read model instead of deserializing the response into `UserConfig`, which requires a password.
+
+For a role-only update, take the complete inner object keyed by `username_COMPONENT` from the detail response or from the list response's `users` map. Change only `role` and submit that object as JSON to `PUT /users/{username}?component=BROKER&passwordChanged=false`, using the account's actual component. The controller keeps the stored password. Supply a password on creation or when setting `passwordChanged=true`. An update returns `404 Not Found` if the user no longer exists, `409 Conflict` if it changes during the write, or `500 Internal Server Error` for other write failures. On a conflict, read the user again before retrying.
+
+During a rolling upgrade, load the new console from an upgraded controller and route both user reads and saves to that controller. Older controllers require a password even for role-only edits. If you cannot upgrade the console and API together, defer user edits until the rollout finishes, then reload the console.
 
 See [Authentication with Web UI and API](basic-auth-access-control.md#authentication-with-web-ui-and-api).
 
