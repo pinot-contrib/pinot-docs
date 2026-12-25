@@ -94,3 +94,9 @@ The GitHub inventory matched first-parent history.
 - [Apache Pinot #20697](https://github.com/apache/pinot/pull/20697): AWS SDK BOM dependency bump only; the merged diff changes one POM property, with no Pinot connector configuration or operator workflow change.
 
 Shared checkpoint advanced to `2026-12-25T12:39:26Z`. No docs follow-ups are pending. Slack: not sent; no new docs PRs.
+
+## 14:27 UTC — hourly check
+
+The GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-25T12:39:26Z`. No docs follow-ups are pending.
+
+Shared checkpoint: `2026-12-25T12:39:26Z`. Slack: not sent; no new docs PRs.
