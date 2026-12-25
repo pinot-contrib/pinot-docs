@@ -4532,6 +4532,20 @@
       "docs_merged_at": "2026-12-25T05:22:16Z",
       "upstream_comment": "https://github.com/apache/pinot/pull/20608#issuecomment-8057023730",
       "docs_merge_sha": "5c3c994ac24409d2480ecc19d18b2af10934c96b"
+    },
+    "19236": {
+      "decision": "pending_docs_checks",
+      "merged_at": "2026-12-25T05:38:36Z",
+      "upstream_merge_sha": "2ae059b0f02202f1d1532ee8d573ae37570e892d",
+      "upstream_url": "https://github.com/apache/pinot/pull/19236",
+      "note": "Explain content negotiation, masked credential preservation, and stale version handling.",
+      "docs_pr": 1324,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1324",
+      "docs_head_sha": "18f90500ad6e290dbdd49ded08e102fd444aa653",
+      "creation_run_id": "codex-2026-12-25T06:22:46.145Z",
+      "creation_slack_status": "pending",
+      "docs_merged_at": null,
+      "upstream_comment": null
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
