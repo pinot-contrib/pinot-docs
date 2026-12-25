@@ -67,7 +67,7 @@ Execute one controller-managed SQL DDL statement for table metadata:
 - `SHOW TABLES`
 - `SHOW CREATE TABLE`
 
-Use this endpoint when you want a SQL alternative to the JSON `/schemas` and `/tables` APIs. The controller compiles DDL into the same stored `Schema` and `TableConfig` model, so `SHOW CREATE TABLE` reflects the metadata Pinot persists. Send the DDL in a JSON request body:
+Use this endpoint when you want a SQL alternative to the JSON `/schemas` and `/tables` APIs. The controller compiles DDL into the same stored `Schema` and `TableConfig` model. `SHOW CREATE TABLE` reflects the stored metadata with [credentials masked](#read-table-configuration). Send the DDL in a JSON request body:
 
 ```json
 {
@@ -668,6 +668,12 @@ curl -X GET "http://localhost:9000/leader/tables/baseballStats" -H "accept: appl
 ```
 
 ## Table
+
+### Read table configuration
+
+`GET /tables/{tableName}` returns configurations keyed by table type; `GET /tableConfigs/{tableName}` returns the schema and configurations for the raw table name. These responses preserve their JSON shape but mask sensitive values in the unresolved configuration. The controller also masks credentials in `SHOW CREATE TABLE` and in materialized-view and task metadata responses that include configuration. The stored configuration is not changed.
+
+If a table config read would return an expression containing a redacted credential, either GET endpoint can return `409 Conflict`. Treat redacted output as read-only: the controller rejects redaction markers in authored create, update, and copy requests. For automation that submits complete configurations, use your original configuration and authorized secret source instead of submitting a controller read response back as-is.
 
 ### GET /debug/tables/\<tableName>
 
