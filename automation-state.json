@@ -4516,6 +4516,20 @@
       "creation_slack_status": "pending",
       "docs_merged_at": null,
       "upstream_comment": null
+    },
+    "20608": {
+      "decision": "pending_docs_checks",
+      "merged_at": "2026-12-25T04:59:32Z",
+      "upstream_merge_sha": "9650a0fefdc80ad3c36b113e6c2df82b6f9f61a7",
+      "upstream_url": "https://github.com/apache/pinot/pull/20608",
+      "note": "Explain cursor authorization, row-filter limitations and response-store upgrade requirements.",
+      "docs_pr": 1323,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1323",
+      "docs_head_sha": "a7d7f8c177165366de7dc37af042352a17b90b5d",
+      "creation_run_id": "codex-2026-12-25T05:19:15.259Z",
+      "creation_slack_status": "pending",
+      "docs_merged_at": null,
+      "upstream_comment": null
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
