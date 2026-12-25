@@ -4502,6 +4502,20 @@
       "docs_merged_at": "2026-12-25T04:18:14Z",
       "upstream_comment": "https://github.com/apache/pinot/pull/20610#issuecomment-8055702003",
       "docs_merge_sha": "acabf5f6f26959c6fa9870b1cc5d0e0d0ac7b172"
+    },
+    "20488": {
+      "decision": "pending_docs_checks",
+      "merged_at": "2026-12-25T04:25:23Z",
+      "upstream_merge_sha": "9030a66d6310d933067104d4a4b0df2c4d65f7e6",
+      "upstream_url": "https://github.com/apache/pinot/pull/20488",
+      "note": "Explain redacted controller reads, their compatibility impact and how clients should handle authored configuration.",
+      "docs_pr": 1322,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1322",
+      "docs_head_sha": "e74161d2e110652f93321ae2d3ec8d2f5b383930",
+      "creation_run_id": "codex-2026-12-25T05:19:15.259Z",
+      "creation_slack_status": "pending",
+      "docs_merged_at": null,
+      "upstream_comment": null
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
