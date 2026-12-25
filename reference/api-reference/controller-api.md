@@ -673,7 +673,22 @@ curl -X GET "http://localhost:9000/leader/tables/baseballStats" -H "accept: appl
 
 `GET /tables/{tableName}` returns configurations keyed by table type; `GET /tableConfigs/{tableName}` returns the schema and configurations for the raw table name. These responses preserve their JSON shape but mask sensitive values in the unresolved configuration. The controller also masks credentials in `SHOW CREATE TABLE` and in materialized-view and task metadata responses that include configuration. The stored configuration is not changed.
 
-If a table config read would return an expression containing a redacted credential, either GET endpoint can return `409 Conflict`. Treat redacted output as read-only: the controller rejects redaction markers in authored create, update, and copy requests. For automation that submits complete configurations, use your original configuration and authorized secret source instead of submitting a controller read response back as-is.
+The default JSON reads can return `409 Conflict` if an expression contains a redacted credential. Do not submit a default read response containing redaction markers as an authored config. Use the versioned format below to retain masked values, or use your original configuration and authorized secret source to submit an authored config.
+
+### Edit a redacted table configuration
+
+To keep existing credentials masked during an edit, request the versioned representation with the `Accept` header:
+
+| GET and PUT endpoint | GET `Accept` value |
+| --- | --- |
+| `/tables/{tableName}` | `application/vnd.apache.pinot.redacted-table-config-v1+json` |
+| `/tableConfigs/{tableName}` | `application/vnd.apache.pinot.redacted-table-configs-v1+json` |
+
+Edit the `configs` in the response and send the complete envelope back in the corresponding PUT request with `Content-Type: application/json`. Keep the original `baseVersions` and leave any credentials you want to retain in their original locations. Pinot restores a masked value only if it still refers to the same stored credential. If the schema or a table config changed after the read, Pinot returns `409 Conflict`; fetch a fresh envelope and reapply the intended edits.
+
+The combined versioned edit applies schema and existing table-config changes together. It cannot add a missing table type; create that table type first and fetch a fresh envelope. Legacy PUT still accepts authored configs with literal credentials or unresolved references, but not redaction markers.
+
+Grant table configuration update permission only to editors trusted with the table's ingestion credentials, including credentials supplied through external providers.
 
 ### GET /debug/tables/\<tableName>
 
