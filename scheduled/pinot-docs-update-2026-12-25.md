@@ -47,3 +47,9 @@ The GitHub inventory matched first-parent history.
 - [Apache Pinot #20609](https://github.com/apache/pinot/pull/20609) → [docs #1325](https://github.com/pinot-contrib/pinot-docs/pull/1325), squash-merged after exact-head docs and GitBook checks passed. [Upstream comment](https://github.com/apache/pinot/pull/20609#issuecomment-8058351426). Explain password-free read responses, role-only updates, and rolling-upgrade behavior.
 
 Shared checkpoint advanced to `2026-12-25T05:39:05Z`. Slack summary: delivered.
+
+## 07:20 UTC — hourly check
+
+The GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-25T05:39:05Z`. No docs follow-ups are pending.
+
+Shared checkpoint: `2026-12-25T05:39:05Z`. Slack: not sent; no new docs PRs.
