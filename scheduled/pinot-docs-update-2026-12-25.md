@@ -83,3 +83,14 @@ Shared checkpoint: `2026-12-25T05:39:05Z`. Slack: not sent; no new docs PRs.
 The GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-25T05:39:05Z`. No docs follow-ups are pending.
 
 Shared checkpoint: `2026-12-25T05:39:05Z`. Slack: not sent; no new docs PRs.
+
+## 13:30 UTC — hourly check
+
+The GitHub inventory matched first-parent history.
+
+- [Apache Pinot #20692](https://github.com/apache/pinot/pull/20692): H3 dependency bump only; the merged diff changes one POM property, with no Pinot spatial API or configuration change.
+- [Apache Pinot #20693](https://github.com/apache/pinot/pull/20693): zstd-jni dependency bump only; the merged diff changes one POM property, with no Pinot compression setting or operator workflow change.
+- [Apache Pinot #20696](https://github.com/apache/pinot/pull/20696): RoaringBitmap dependency bump only; the merged diff changes one POM property, with no Pinot interface or settings change.
+- [Apache Pinot #20697](https://github.com/apache/pinot/pull/20697): AWS SDK BOM dependency bump only; the merged diff changes one POM property, with no Pinot connector configuration or operator workflow change.
+
+Shared checkpoint advanced to `2026-12-25T12:39:26Z`. No docs follow-ups are pending. Slack: not sent; no new docs PRs.
