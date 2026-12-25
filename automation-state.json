@@ -4519,7 +4519,7 @@
       "docs_merge_sha": "dc812efbe9e5cc012a004f60e03df424c430b9cd"
     },
     "20608": {
-      "decision": "pending_docs_checks",
+      "decision": "pending_upstream_comment",
       "merged_at": "2026-12-25T04:59:32Z",
       "upstream_merge_sha": "9650a0fefdc80ad3c36b113e6c2df82b6f9f61a7",
       "upstream_url": "https://github.com/apache/pinot/pull/20608",
@@ -4529,8 +4529,9 @@
       "docs_head_sha": "a7d7f8c177165366de7dc37af042352a17b90b5d",
       "creation_run_id": "codex-2026-12-25T05:19:15.259Z",
       "creation_slack_status": "pending",
-      "docs_merged_at": null,
-      "upstream_comment": null
+      "docs_merged_at": "2026-12-25T05:22:16Z",
+      "upstream_comment": null,
+      "docs_merge_sha": "5c3c994ac24409d2480ecc19d18b2af10934c96b"
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
