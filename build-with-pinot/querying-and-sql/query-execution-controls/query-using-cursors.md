@@ -28,6 +28,8 @@ curl --request POST 'http://localhost:8099/query/sql?getCursor=true&numRows=1000
 
 Cursors support only DQL (`SELECT`) statements. The `GET` query endpoints do not support cursors. If the query fails, Pinot returns the normal error response and does not store a result.
 
+If row-level filters apply to the query or any nested subquery, Pinot rejects the cursor request with a query validation error before storing the result or returning a first page. Run the query without `getCursor=true` in that case.
+
 The first response contains the first page in `resultTable`, together with cursor metadata:
 
 | Field | Meaning |
@@ -49,6 +51,8 @@ curl -X GET 'http://localhost:8099/responseStore/236490978000000006/results?offs
 - `offset` is required and zero-based. It must be less than `numRowsResultSet`.
 - `numRows` is optional. If you omit it, Pinot uses `pinot.broker.cursor.fetch.rows`.
 - Send each fetch to the broker that created the cursor (`brokerHost` and `brokerPort`).
+
+Pinot checks the reader's current table permissions and row policies before returning a page or cursor metadata. The checks cover nested queries, logical tables and their physical sources, and lookup tables. If access is denied or a current policy requires row filtering, Pinot returns `403 Forbidden` rather than filtering the stored result.
 
 ### Example: read all pages
 
@@ -109,6 +113,12 @@ The response is plain text:
 ```
 Deleted 42 expired response(s).
 ```
+
+## Upgrade brokers and custom response stores
+
+Upgrade all brokers that serve cursors. An upgraded broker returns `403 Forbidden` for cursors saved without the required authorization metadata. Rerun the original query on an upgraded broker to create a new cursor, provided current policies allow it.
+
+Custom response stores must persist and restore the internal sets `authorizedQueryTables`, `authorizedLogicalTables`, and `authorizedPhysicalTables` alongside `authorizedLookupTables`, including sets that are empty. The client response shape is unchanged.
 
 ## Broker cursor cleanup configuration
 
