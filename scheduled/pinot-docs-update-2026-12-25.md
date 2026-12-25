@@ -29,3 +29,12 @@ Shared checkpoint advanced to `2026-12-25T03:15:05Z`. Slack summary: delivered.
 [Apache Pinot #20610](https://github.com/apache/pinot/pull/20610) → [docs #1321](https://github.com/pinot-contrib/pinot-docs/pull/1321), squash-merged after exact-head docs and GitBook checks passed. [Upstream comment](https://github.com/apache/pinot/pull/20610#issuecomment-8055702003). Document that the enclosing query's Groovy policy also applies to nested expressions in the single-stage engine.
 
 Shared checkpoint advanced to `2026-12-25T04:15:51Z`. Slack summary: delivered.
+
+## 05:19 UTC — hourly check
+
+The GitHub inventory matched first-parent history.
+
+- [Apache Pinot #20488](https://github.com/apache/pinot/pull/20488) → [docs #1322](https://github.com/pinot-contrib/pinot-docs/pull/1322), squash-merged after exact-head docs and GitBook checks passed. [Upstream comment](https://github.com/apache/pinot/pull/20488#issuecomment-8057007652). Explain redacted controller reads, their compatibility impact and how clients should handle authored configuration.
+- [Apache Pinot #20608](https://github.com/apache/pinot/pull/20608) → [docs #1323](https://github.com/pinot-contrib/pinot-docs/pull/1323), squash-merged after exact-head docs and GitBook checks passed. [Upstream comment](https://github.com/apache/pinot/pull/20608#issuecomment-8057023730). Explain cursor authorization, row-filter limitations and response-store upgrade requirements.
+
+Shared checkpoint advanced to `2026-12-25T04:59:32Z`. Slack summary: delivered.
