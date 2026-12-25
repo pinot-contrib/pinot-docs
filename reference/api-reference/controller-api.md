@@ -902,6 +902,7 @@ Use the optional query parameters to scope the request:
 | --- | --- | --- |
 | `type` | string | Optional table type filter when the path uses a raw table name. Supported values are `OFFLINE` and `REALTIME`. |
 | `forceDownload` | boolean | Re-download immutable segments from deep store before reloading. Defaults to `false`. |
+| `repair` | boolean | Rebuild upsert metadata for selected segments; overrides `onlyIfNeeded`. Defaults to `false`. See [Repair upsert metadata](../../operate-pinot/segment-reload.md#repair-upsert-metadata). |
 | `targetInstance` | string | Send reload messages only to a specific server instance. |
 | `instanceToSegmentsMap` | string | JSON map of server instance to segment list. When present, this overrides `targetInstance` and reloads only the listed segments on the listed servers. |
 
@@ -935,6 +936,7 @@ Submit an asynchronous reload job for a single segment. If the table path omits 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | `forceDownload` | boolean | Re-download the segment from deep store before reloading. Defaults to `false`. |
+| `repair` | boolean | Rebuild this segment's upsert metadata; overrides `onlyIfNeeded`. Defaults to `false`. See [Repair upsert metadata](../../operate-pinot/segment-reload.md#repair-upsert-metadata). |
 | `targetInstance` | string | Reload the segment only on a specific server instance. |
 
 **Request**

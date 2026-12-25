@@ -39,7 +39,8 @@ Supported query parameters:
 | --- | --- |
 | `type` | Optional table type filter when the path uses a raw table name. Supported values are `OFFLINE` and `REALTIME`. |
 | `forceDownload` | Re-download immutable segments from deep store before reloading. Defaults to `false`. |
-| `onlyIfNeeded` | Skip segments whose loaded copy does not need reload. Defaults to `false`; ignored when `forceDownload=true`. See below. |
+| `onlyIfNeeded` | Skip segments whose loaded copy does not need reload. Defaults to `false`; ignored when `forceDownload=true` or `repair=true`. |
+| `repair` | Rebuild upsert metadata for the selected segments. Defaults to `false`. See [Repair upsert metadata](#repair-upsert-metadata). |
 | `targetInstance` | Send reload messages only to the specified server instance. |
 | `instanceToSegmentsMap` | JSON map of server instance to segment list. When present, Pinot reloads only the listed segments on the listed servers. |
 
@@ -80,9 +81,22 @@ curl -X POST "http://localhost:9000/segments/baseballStats_OFFLINE/reload?onlyIf
 
 The check considers a changed segment CRC, tier migration, and required index/schema preprocessing. Up-to-date segments are skipped and counted as successful in reload job status; success does not imply every segment was physically reloaded. Consuming segments are considered not to need reload and are skipped, so this option does not request their force commit.
 
-If the check fails, Pinot attempts the normal reload instead of silently skipping the segment. The check depends on the segment implementation's reload detection: leave `onlyIfNeeded=false` (the default) when you need an unconditional reload. `forceDownload=true` overrides this optimization.
+If the check fails, Pinot attempts the normal reload instead of silently skipping the segment. The check depends on the segment implementation's reload detection: leave `onlyIfNeeded=false` (the default) when you need an unconditional reload. `forceDownload=true` and `repair=true` override this optimization.
 
 *Source: [PR #19861](https://github.com/apache/pinot/pull/19861)*
+
+### Repair upsert metadata
+
+Use `repair=true` on either reload endpoint when you need to rebuild a completed segment's upsert metadata. Pinot reloads the selected segments even if their loaded copies are up to date. It uses the local segment copies when available and current; setting `repair=true` does not itself force a download. On a table without upsert, the operation is a regular reload.
+
+```bash
+curl -X POST "http://localhost:9000/segments/myTable_REALTIME/reload?repair=true" \
+  -H "accept: application/json"
+```
+
+Poll the returned job ID using [Check reload job status](#check-reload-job-status), then rerun the affected query. Repair does not restore rows absent from the segment. When `metadataTTL` or `deletedKeysTTL` is set and a valid-document snapshot is available, Pinot uses the snapshot to select which rows to replay. Some missing rows may not return, and some expired or deleted rows may become visible again.
+
+During a rolling upgrade, older controllers do not forward `repair` and older servers treat it as a regular reload. Upgrade the controllers and target servers before relying on explicit repair behavior.
 
 ### Reload segments in a time range
 
@@ -147,7 +161,8 @@ Supported query parameters:
 | Parameter | Description |
 | --- | --- |
 | `forceDownload` | Re-download the segment from deep store before reloading. Defaults to `false`. |
-| `onlyIfNeeded` | Skip the segment if its loaded copy does not need reload. Defaults to `false`; ignored when `forceDownload=true`. |
+| `onlyIfNeeded` | Skip the segment if its loaded copy does not need reload. Defaults to `false`; ignored when `forceDownload=true` or `repair=true`. |
+| `repair` | Rebuild the segment's upsert metadata. Defaults to `false`. See [Repair upsert metadata](#repair-upsert-metadata). |
 | `targetInstance` | Reload the segment only on the specified server instance. |
 
 Example:
