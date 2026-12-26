@@ -37,3 +37,16 @@ Shared checkpoint: `2026-12-26T02:40:09Z`. Slack: not sent; no new docs PRs.
 The GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-26T02:40:09Z`. No docs follow-ups are pending.
 
 Shared checkpoint: `2026-12-26T02:40:09Z`. Slack: not sent; no new docs PRs.
+
+## 06:21 UTC — hourly check
+
+The GitHub inventory matched first-parent history.
+
+- [Apache Pinot #20664](https://github.com/apache/pinot/pull/20664) → [docs #1326](https://github.com/pinot-contrib/pinot-docs/pull/1326), squash-merged after exact-head docs and GitBook checks passed. [Upstream comment](https://github.com/apache/pinot/pull/20664#issuecomment-8086506457). Explain duplicate requested columns and batch and streaming error handling.
+- [Apache Pinot #20615](https://github.com/apache/pinot/pull/20615) → [docs #1327](https://github.com/pinot-contrib/pinot-docs/pull/1327), squash-merged after exact-head docs and GitBook checks passed. [Upstream comment](https://github.com/apache/pinot/pull/20615#issuecomment-8086514078). Explain when broker pruning retains partition groups or falls back to shuffling.
+- [Apache Pinot #20616](https://github.com/apache/pinot/pull/20616): Changes only worker placement for an extension override; the default worker-placement hook returns the same instances and the built-in workflow is unchanged.
+- [Apache Pinot #20665](https://github.com/apache/pinot/pull/20665): Adds validation to a schema-aware column-major conversion hook with no production caller in Apache Pinot. The documented canonical UUID rule and supported ingestion paths are unchanged.
+- [Apache Pinot #20521](https://github.com/apache/pinot/pull/20521) → [docs #1328](https://github.com/pinot-contrib/pinot-docs/pull/1328), squash-merged after exact-head docs and GitBook checks passed. [Upstream comment](https://github.com/apache/pinot/pull/20521#issuecomment-8086518608). Explain explicit right-distribution hints and their precedence.
+- [Apache Pinot #20618](https://github.com/apache/pinot/pull/20618) → [docs #1329](https://github.com/pinot-contrib/pinot-docs/pull/1329), squash-merged after exact-head docs and GitBook checks passed. [Upstream comment](https://github.com/apache/pinot/pull/20618#issuecomment-8086522893). Describe supported uses of replicated scans and how to fix rejected plans.
+
+Shared checkpoint advanced to `2026-12-26T05:53:20Z`. Slack summary: delivered.

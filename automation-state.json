@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "description": "Durable state for the pinot-docs automation (routine rt_r0leJefO3D). Contains NO secrets (no tokens, no webhook). Checkpoint + processed-PR ledger only.",
-  "last_processed_merged_at": "2026-12-26T02:40:09Z",
-  "last_successful_run": "2026-12-26T05:21:18Z",
+  "last_processed_merged_at": "2026-12-26T05:53:20Z",
+  "last_successful_run": "2026-12-26T06:25:11Z",
   "bootstrapped_from_migrated_checkpoint": true,
   "bootstrap_run_utc": "2026-10-27T00:20:00Z",
   "most_recent_completed_pair": {
-    "upstream_pr": 20609,
-    "upstream_url": "https://github.com/apache/pinot/pull/20609",
-    "docs_pr": 1325,
-    "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1325",
+    "upstream_pr": 20618,
+    "upstream_url": "https://github.com/apache/pinot/pull/20618",
+    "docs_pr": 1329,
+    "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1329",
     "decision": "docs_created",
-    "note": "Explain password-free read responses, role-only updates, and rolling-upgrade behavior."
+    "note": "Describe supported uses of replicated scans and how to fix rejected plans."
   },
   "processed_prs": {
     "20588": {
@@ -4608,7 +4608,7 @@
       "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1326",
       "docs_head_sha": "acf12fd02ba46a397ffe64fe5421bebc0e1359db",
       "creation_run_id": "codex-2026-12-26T06:21:34.303Z",
-      "creation_slack_status": "pending",
+      "creation_slack_status": "delivered",
       "docs_merged_at": "2026-12-26T06:24:02Z",
       "upstream_comment": "https://github.com/apache/pinot/pull/20664#issuecomment-8086506457",
       "docs_merge_sha": "7426018fa01f035707944c6a9bb5ed879541000d"
@@ -4623,7 +4623,7 @@
       "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1327",
       "docs_head_sha": "93ed82f6cca32e6d2a5cc54696bb9faafa846f90",
       "creation_run_id": "codex-2026-12-26T06:21:34.303Z",
-      "creation_slack_status": "pending",
+      "creation_slack_status": "delivered",
       "docs_merged_at": "2026-12-26T06:24:28Z",
       "upstream_comment": "https://github.com/apache/pinot/pull/20615#issuecomment-8086514078",
       "docs_merge_sha": "f469f4dc3119356f5dbb1432605daf23f2893840"
@@ -4638,7 +4638,7 @@
       "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1328",
       "docs_head_sha": "63dd945e6ec07fecba0f725f4e6d30f3b7528562",
       "creation_run_id": "codex-2026-12-26T06:21:34.303Z",
-      "creation_slack_status": "pending",
+      "creation_slack_status": "delivered",
       "docs_merged_at": "2026-12-26T06:24:44Z",
       "upstream_comment": "https://github.com/apache/pinot/pull/20521#issuecomment-8086518608",
       "docs_merge_sha": "6b529beecec36b15c06c5b279161585e298168e4"
@@ -4653,32 +4653,46 @@
       "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1329",
       "docs_head_sha": "3a912082640ea095a490d421ad15a40878f8024f",
       "creation_run_id": "codex-2026-12-26T06:21:34.303Z",
-      "creation_slack_status": "pending",
+      "creation_slack_status": "delivered",
       "docs_merged_at": "2026-12-26T06:24:59Z",
       "upstream_comment": "https://github.com/apache/pinot/pull/20618#issuecomment-8086522893",
       "docs_merge_sha": "6eff4d21ef3c22174066cc066adb2616edbb2e42"
+    },
+    "20616": {
+      "decision": "skipped",
+      "merged_at": "2026-12-26T05:45:37Z",
+      "upstream_merge_sha": "6a203b43e57a5a73cc3f04b315bfc369a307d6a5",
+      "upstream_url": "https://github.com/apache/pinot/pull/20616",
+      "note": "Changes only worker placement for an extension override; the default worker-placement hook returns the same instances and the built-in workflow is unchanged."
+    },
+    "20665": {
+      "decision": "skipped",
+      "merged_at": "2026-12-26T05:48:49Z",
+      "upstream_merge_sha": "1b702c1607ca8326244a09cdf2991d81773cadff",
+      "upstream_url": "https://github.com/apache/pinot/pull/20665",
+      "note": "Adds validation to a schema-aware column-major conversion hook with no production caller in Apache Pinot. The documented canonical UUID rule and supported ingestion paths are unchanged."
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
   "last_run_result": "complete",
-  "last_run_id": "codex-2026-12-26T05:21:03.861Z",
+  "last_run_id": "codex-2026-12-26T06:21:34.303Z",
   "lock": {
-    "holder": "codex-2026-12-26T06:21:34.303Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-26T06:21:46Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-26T06:41:46Z",
-    "prev_holder": "codex-2026-12-26T05:21:03.861Z"
+    "released_at": "2026-12-26T06:25:11Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-2026-12-26T06:21:34.303Z"
   },
-  "last_run_summary": "No new upstream merges and no pending docs follow-ups.",
+  "last_run_summary": "Merged docs #1326 and docs #1327 and docs #1328 and docs #1329 and linked the updates upstream.",
   "run_history_note": "",
   "lease": {
-    "holder": "codex-2026-12-26T06:21:34.303Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-26T06:21:46Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-26T06:41:46Z",
-    "prev_holder": "codex-2026-12-26T05:21:03.861Z"
+    "released_at": "2026-12-26T06:25:11Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-2026-12-26T06:21:34.303Z"
   },
   "recent_runs": [
     {
@@ -14337,9 +14351,38 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-26T02:40:09Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-2026-12-26T06:21:34.303Z",
+      "started_utc": "2026-12-26T06:21:34.303Z",
+      "finished_utc": "2026-12-26T06:25:11Z",
+      "result": "complete",
+      "new_prs": [
+        20664,
+        20615,
+        20616,
+        20665,
+        20521,
+        20618
+      ],
+      "docs_prs_created": [
+        1326,
+        1327,
+        1328,
+        1329
+      ],
+      "docs_prs_merged": [
+        1326,
+        1327,
+        1328,
+        1329
+      ],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-26T05:53:20Z",
+      "slack_status": "delivered"
     }
   ],
-  "last_run_note": "No new upstream merges and no pending docs follow-ups.",
+  "last_run_note": "Merged docs #1326 and docs #1327 and docs #1328 and docs #1329 and linked the updates upstream.",
   "run_log": [
     {
       "run_id": "run-20261107T100112Z-opus48-875",
@@ -24191,6 +24234,35 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-26T02:40:09Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-2026-12-26T06:21:34.303Z",
+      "started_utc": "2026-12-26T06:21:34.303Z",
+      "finished_utc": "2026-12-26T06:25:11Z",
+      "result": "complete",
+      "new_prs": [
+        20664,
+        20615,
+        20616,
+        20665,
+        20521,
+        20618
+      ],
+      "docs_prs_created": [
+        1326,
+        1327,
+        1328,
+        1329
+      ],
+      "docs_prs_merged": [
+        1326,
+        1327,
+        1328,
+        1329
+      ],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-26T05:53:20Z",
+      "slack_status": "delivered"
     }
   ],
   "run_history": [
@@ -34079,18 +34151,64 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-26T02:40:09Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-2026-12-26T06:21:34.303Z",
+      "started_utc": "2026-12-26T06:21:34.303Z",
+      "finished_utc": "2026-12-26T06:25:11Z",
+      "result": "complete",
+      "new_prs": [
+        20664,
+        20615,
+        20616,
+        20665,
+        20521,
+        20618
+      ],
+      "docs_prs_created": [
+        1326,
+        1327,
+        1328,
+        1329
+      ],
+      "docs_prs_merged": [
+        1326,
+        1327,
+        1328,
+        1329
+      ],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-26T05:53:20Z",
+      "slack_status": "delivered"
     }
   ],
   "last_run": {
-    "run_id": "codex-2026-12-26T05:21:03.861Z",
-    "started_utc": "2026-12-26T05:21:03.861Z",
-    "finished_utc": "2026-12-26T05:21:18Z",
+    "run_id": "codex-2026-12-26T06:21:34.303Z",
+    "started_utc": "2026-12-26T06:21:34.303Z",
+    "finished_utc": "2026-12-26T06:25:11Z",
     "result": "complete",
-    "new_prs": [],
-    "docs_prs_created": [],
-    "docs_prs_merged": [],
+    "new_prs": [
+      20664,
+      20615,
+      20616,
+      20665,
+      20521,
+      20618
+    ],
+    "docs_prs_created": [
+      1326,
+      1327,
+      1328,
+      1329
+    ],
+    "docs_prs_merged": [
+      1326,
+      1327,
+      1328,
+      1329
+    ],
     "pending_docs_prs": [],
-    "checkpoint": "2026-12-26T02:40:09Z",
-    "slack_status": "not_sent_no_new_docs_prs"
+    "checkpoint": "2026-12-26T05:53:20Z",
+    "slack_status": "delivered"
   }
 }
