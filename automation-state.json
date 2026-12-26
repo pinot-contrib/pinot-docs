@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "description": "Durable state for the pinot-docs automation (routine rt_r0leJefO3D). Contains NO secrets (no tokens, no webhook). Checkpoint + processed-PR ledger only.",
-  "last_processed_merged_at": "2026-12-26T05:53:20Z",
-  "last_successful_run": "2026-12-26T06:25:11Z",
+  "last_processed_merged_at": "2026-12-26T06:50:00Z",
+  "last_successful_run": "2026-12-26T07:26:21Z",
   "bootstrapped_from_migrated_checkpoint": true,
   "bootstrap_run_utc": "2026-10-27T00:20:00Z",
   "most_recent_completed_pair": {
-    "upstream_pr": 20618,
-    "upstream_url": "https://github.com/apache/pinot/pull/20618",
-    "docs_pr": 1329,
-    "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1329",
+    "upstream_pr": 20470,
+    "upstream_url": "https://github.com/apache/pinot/pull/20470",
+    "docs_pr": 1330,
+    "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1330",
     "decision": "docs_created",
-    "note": "Describe supported uses of replicated scans and how to fix rejected plans."
+    "note": "Explain allowed segment sources and the controller-first rollout."
   },
   "processed_prs": {
     "20588": {
@@ -4690,24 +4690,24 @@
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
   "last_run_result": "complete",
-  "last_run_id": "codex-2026-12-26T06:21:34.303Z",
+  "last_run_id": "codex-2026-12-26T07:23:35.487Z",
   "lock": {
-    "holder": "codex-2026-12-26T07:23:35.487Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-26T07:23:45Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-26T07:43:45Z",
-    "prev_holder": "codex-2026-12-26T06:21:34.303Z"
+    "released_at": "2026-12-26T07:26:21Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-2026-12-26T07:23:35.487Z"
   },
-  "last_run_summary": "Merged docs #1326 and docs #1327 and docs #1328 and docs #1329 and linked the updates upstream.",
+  "last_run_summary": "Merged docs #1330 for Apache Pinot #20470 and linked it upstream.",
   "run_history_note": "",
   "lease": {
-    "holder": "codex-2026-12-26T07:23:35.487Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-26T07:23:45Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-26T07:43:45Z",
-    "prev_holder": "codex-2026-12-26T06:21:34.303Z"
+    "released_at": "2026-12-26T07:26:21Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-2026-12-26T07:23:35.487Z"
   },
   "recent_runs": [
     {
@@ -14395,9 +14395,27 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-26T05:53:20Z",
       "slack_status": "delivered"
+    },
+    {
+      "run_id": "codex-2026-12-26T07:23:35.487Z",
+      "started_utc": "2026-12-26T07:23:35.487Z",
+      "finished_utc": "2026-12-26T07:26:21Z",
+      "result": "complete",
+      "new_prs": [
+        20470
+      ],
+      "docs_prs_created": [
+        1330
+      ],
+      "docs_prs_merged": [
+        1330
+      ],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-26T06:50:00Z",
+      "slack_status": "delivered"
     }
   ],
-  "last_run_note": "Merged docs #1326 and docs #1327 and docs #1328 and docs #1329 and linked the updates upstream.",
+  "last_run_note": "Merged docs #1330 for Apache Pinot #20470 and linked it upstream.",
   "run_log": [
     {
       "run_id": "run-20261107T100112Z-opus48-875",
@@ -24277,6 +24295,24 @@
       ],
       "pending_docs_prs": [],
       "checkpoint": "2026-12-26T05:53:20Z",
+      "slack_status": "delivered"
+    },
+    {
+      "run_id": "codex-2026-12-26T07:23:35.487Z",
+      "started_utc": "2026-12-26T07:23:35.487Z",
+      "finished_utc": "2026-12-26T07:26:21Z",
+      "result": "complete",
+      "new_prs": [
+        20470
+      ],
+      "docs_prs_created": [
+        1330
+      ],
+      "docs_prs_merged": [
+        1330
+      ],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-26T06:50:00Z",
       "slack_status": "delivered"
     }
   ],
@@ -34195,35 +34231,42 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-26T05:53:20Z",
       "slack_status": "delivered"
+    },
+    {
+      "run_id": "codex-2026-12-26T07:23:35.487Z",
+      "started_utc": "2026-12-26T07:23:35.487Z",
+      "finished_utc": "2026-12-26T07:26:21Z",
+      "result": "complete",
+      "new_prs": [
+        20470
+      ],
+      "docs_prs_created": [
+        1330
+      ],
+      "docs_prs_merged": [
+        1330
+      ],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-26T06:50:00Z",
+      "slack_status": "delivered"
     }
   ],
   "last_run": {
-    "run_id": "codex-2026-12-26T06:21:34.303Z",
-    "started_utc": "2026-12-26T06:21:34.303Z",
-    "finished_utc": "2026-12-26T06:25:11Z",
+    "run_id": "codex-2026-12-26T07:23:35.487Z",
+    "started_utc": "2026-12-26T07:23:35.487Z",
+    "finished_utc": "2026-12-26T07:26:21Z",
     "result": "complete",
     "new_prs": [
-      20664,
-      20615,
-      20616,
-      20665,
-      20521,
-      20618
+      20470
     ],
     "docs_prs_created": [
-      1326,
-      1327,
-      1328,
-      1329
+      1330
     ],
     "docs_prs_merged": [
-      1326,
-      1327,
-      1328,
-      1329
+      1330
     ],
     "pending_docs_prs": [],
-    "checkpoint": "2026-12-26T05:53:20Z",
+    "checkpoint": "2026-12-26T06:50:00Z",
     "slack_status": "delivered"
   }
 }

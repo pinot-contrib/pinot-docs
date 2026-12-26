@@ -50,3 +50,9 @@ The GitHub inventory matched first-parent history.
 - [Apache Pinot #20618](https://github.com/apache/pinot/pull/20618) → [docs #1329](https://github.com/pinot-contrib/pinot-docs/pull/1329), squash-merged after exact-head docs and GitBook checks passed. [Upstream comment](https://github.com/apache/pinot/pull/20618#issuecomment-8086522893). Describe supported uses of replicated scans and how to fix rejected plans.
 
 Shared checkpoint advanced to `2026-12-26T05:53:20Z`. Slack summary: delivered.
+
+## 07:23 UTC — hourly check
+
+[Apache Pinot #20470](https://github.com/apache/pinot/pull/20470) → [docs #1330](https://github.com/pinot-contrib/pinot-docs/pull/1330), squash-merged after exact-head docs and GitBook checks passed. [Upstream comment](https://github.com/apache/pinot/pull/20470#issuecomment-8087583818). Explain allowed segment sources and the controller-first rollout.
+
+Shared checkpoint advanced to `2026-12-26T06:50:00Z`. Slack summary: delivered.
