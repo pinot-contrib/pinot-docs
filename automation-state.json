@@ -4625,6 +4625,20 @@
       "creation_slack_status": "pending",
       "docs_merged_at": null,
       "upstream_comment": null
+    },
+    "20521": {
+      "decision": "pending_docs_checks",
+      "merged_at": "2026-12-26T05:50:28Z",
+      "upstream_merge_sha": "ca218ea251f96d92dd4ccfd04b808ff0768c6ccb",
+      "upstream_url": "https://github.com/apache/pinot/pull/20521",
+      "note": "Explain explicit right-distribution hints and their precedence.",
+      "docs_pr": 1328,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1328",
+      "docs_head_sha": "63dd945e6ec07fecba0f725f4e6d30f3b7528562",
+      "creation_run_id": "codex-2026-12-26T06:21:34.303Z",
+      "creation_slack_status": "pending",
+      "docs_merged_at": null,
+      "upstream_comment": null
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
