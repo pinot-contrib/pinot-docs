@@ -4673,7 +4673,7 @@
       "note": "Adds validation to a schema-aware column-major conversion hook with no production caller in Apache Pinot. The documented canonical UUID rule and supported ingestion paths are unchanged."
     },
     "20470": {
-      "decision": "pending_upstream_comment",
+      "decision": "docs_created",
       "merged_at": "2026-12-26T06:50:00Z",
       "upstream_merge_sha": "3101a561fb6b7e5c30b259f39dd7c4d99375dc0c",
       "upstream_url": "https://github.com/apache/pinot/pull/20470",
@@ -4684,7 +4684,7 @@
       "creation_run_id": "codex-2026-12-26T07:23:35.487Z",
       "creation_slack_status": "pending",
       "docs_merged_at": "2026-12-26T07:26:07Z",
-      "upstream_comment": null,
+      "upstream_comment": "https://github.com/apache/pinot/pull/20470#issuecomment-8087583818",
       "docs_merge_sha": "850e988d6350eb601c4f05c271b377a203f562fa"
     }
   },
