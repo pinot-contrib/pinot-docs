@@ -4639,6 +4639,20 @@
       "creation_slack_status": "pending",
       "docs_merged_at": null,
       "upstream_comment": null
+    },
+    "20618": {
+      "decision": "pending_docs_checks",
+      "merged_at": "2026-12-26T05:53:20Z",
+      "upstream_merge_sha": "8f540eef5e0fbbc5475a8c504ba86315acafa7d5",
+      "upstream_url": "https://github.com/apache/pinot/pull/20618",
+      "note": "Describe supported uses of replicated scans and how to fix rejected plans.",
+      "docs_pr": 1329,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1329",
+      "docs_head_sha": "3a912082640ea095a490d421ad15a40878f8024f",
+      "creation_run_id": "codex-2026-12-26T06:21:34.303Z",
+      "creation_slack_status": "pending",
+      "docs_merged_at": null,
+      "upstream_comment": null
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
