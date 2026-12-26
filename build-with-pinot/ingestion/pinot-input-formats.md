@@ -273,6 +273,8 @@ protoc --include_imports --descriptor_set_out=/absolute/path/to/output.desc /abs
 
 The Arrow input format plugin supports reading data in [Apache Arrow IPC format](https://arrow.apache.org/docs/format/Columnar.html#ipc-streaming-format). This is useful for ingesting data from systems that produce Arrow-formatted output.
 
+Each requested column name must be unique in the Arrow schema. Both row-major and column-major batch readers reject a file if a requested name appears more than once. Duplicate names that were not requested are allowed. Without a column include list, all named columns are requested. Pinot skips unnamed fields.
+
 {% hint style="success" %}
 The `pinot-arrow` plugin is included in the standard Pinot binary distribution (tarball and Docker image). No additional installation steps are required to use Apache Arrow format for data ingestion.
 {% endhint %}

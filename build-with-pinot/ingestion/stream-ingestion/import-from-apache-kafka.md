@@ -842,6 +842,8 @@ When `stream.kafka.decoder.prop.extractRawTimeValues` is `false` (the default), 
 
 Each Arrow Kafka message can yield zero, one, or many Pinot rows. Empty batches are ignored, single-row batches ingest as one Pinot row, and multi-row batches fan out into multiple Pinot rows.
 
+If the Arrow schema repeats a requested column name, the decoder rejects the entire message, including every row in the batch. By default Pinot drops the message and records a decode failure in `INVALID_REALTIME_ROWS_DROPPED`. Set `stopOnDecodeError=true` in the stream config if consumption should stop on decode errors. See [Apache Arrow input format](../pinot-input-formats.md#apache-arrow) for the column selection rules.
+
 ## Consuming a Subset of Kafka Partitions
 
 By default, a Pinot realtime table consumes all partitions of a Kafka topic. You can restrict ingestion to a specific subset of partitions using the `stream.kafka.partition.ids` property. This is useful when:
