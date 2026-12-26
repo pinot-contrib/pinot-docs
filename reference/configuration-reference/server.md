@@ -20,6 +20,18 @@ ConfigurationException: Duplicate key found in /path/to/server.conf at line 10 a
 ```
 {% endhint %}
 
+## Stored segment download sources
+
+When Pinot servers download or predownload segments from locations stored in segment metadata, they accept managed segment URLs on registered controllers and advertised controller VIPs. For a local segment store configured with `pinot.server.instance.segment.store.uri`, they also accept regular files in the matching table directory. Other object-store fetchers retain their existing behavior.
+
+If your deployment uses a separate trusted download proxy or local staging directory, list those sources in the server's `pinot.server.instance.segment.download.allowedSources` property. The property is unset by default and adds no sources. It accepts a comma-separated list of HTTP(S) origins or URL path prefixes and absolute local directories, optionally written as `file:///` URIs. Use the narrowest prefix or directory needed:
+
+```properties
+pinot.server.instance.segment.download.allowedSources=https://segments.example.com/pinot/archives/,/var/lib/pinot/staging
+```
+
+Use the built-in HTTP(S) fetchers and direct download URLs that do not redirect. If the server reports `Stored segment source is not allowed`, verify the location in segment metadata before adding it to the list. See [Upgrade notes](../../operate-pinot/upgrade-notes.md#servers-restrict-stored-segment-download-sources) for rollout guidance.
+
 ## Off-heap buffer factory
 
 Pinot can use the Java Foreign Function & Memory (FFM) API for off-heap allocations and file mappings. To opt in, use a server distribution that includes `pinot-foreign-buffers`, run it on Java 25 or later, and set this property in `server.conf` before starting the server:
