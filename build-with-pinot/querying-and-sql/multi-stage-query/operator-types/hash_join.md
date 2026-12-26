@@ -117,6 +117,10 @@ These hints override how Pinot distributes each input before the join. Supported
 
 The two hints are typically used together because Pinot plans the join from the pair of distributions.
 
+For a dynamic broadcast `SEMI` join, the left input stays on its scan workers. To override the right exchange, include `join_strategy='dynamic_broadcast'` in the same hint as `right_distribution_type`. Use `broadcast` or `local` and leave the left distribution unset or set it to `local`. A supported explicit right distribution takes precedence over `is_colocated_by_join_keys`. Without an explicit strategy, the rewrite ignores distribution types from an enclosing hint. Use `local` only when matching keys reach the same workers; otherwise use `broadcast`.
+
+The advanced hint `skip_distribution_type_validation='true'` disables the ordinary distribution-pair validation and can allow `hash` or `random` on the right of an explicitly hinted dynamic broadcast join. An incompatible distribution can lose or duplicate rows. Leave validation enabled unless you can verify the partitioning. Replicated-table safeguards still apply.
+
 Example:
 
 ```sql
