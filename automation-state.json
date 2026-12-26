@@ -4597,6 +4597,20 @@
       "upstream_merge_sha": "47654768848db1db378c922e2ff7cb14f036ca78",
       "upstream_url": "https://github.com/apache/pinot/pull/20695",
       "note": "Build tooling only: regenerates the Maven Wrapper launchers for 3.4.0 and leaves the pinned Maven distribution unchanged. No documented Pinot build command or runtime setting needs updating."
+    },
+    "20664": {
+      "decision": "pending_docs_checks",
+      "merged_at": "2026-12-26T05:33:29Z",
+      "upstream_merge_sha": "356af58554dc7c63e046b35909cacafc21d6986c",
+      "upstream_url": "https://github.com/apache/pinot/pull/20664",
+      "note": "Explain duplicate requested columns and batch and streaming error handling.",
+      "docs_pr": 1326,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1326",
+      "docs_head_sha": "acf12fd02ba46a397ffe64fe5421bebc0e1359db",
+      "creation_run_id": "codex-2026-12-26T06:21:34.303Z",
+      "creation_slack_status": "pending",
+      "docs_merged_at": null,
+      "upstream_comment": null
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
