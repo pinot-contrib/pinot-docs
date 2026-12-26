@@ -122,11 +122,13 @@ Note that this can also be used to enable colocated joins on tables that have a 
 
 Even when colocated joins are enabled, Pinot only uses them if it can guarantee that the conditions listed at the beginning of the document are fulfilled. For example, in a join between two tables, Pinot will not apply colocated joins if it cannot guarantee, using the table configuration, that the same keys partition both tables in the same way (number of partitions, etc).
 
-On some complex deployments, Pinot may not be able to guarantee these constraints even when users know that colocation could be used. In these situations, users can add the `/*+ joinOptions(is_colocated_by_join_keys='true') */` hint to force Pinot to use colocated joins blindly.
+On some complex deployments, Pinot may not be able to infer colocation even when the inputs are co-partitioned on the join keys. Use `/*+ joinOptions(is_colocated_by_join_keys='true') */` to state that assumption. The hint does not guarantee a direct exchange: Pinot pairs workers directly only when their assignments align, and can shuffle keyed inputs when they do not.
 
 {% hint style="warning" %}
 Note: `is_colocated_by_join_keys` is only recommended when the tables are to be joined on a non-partition column. When joining on the partition column in colocated fashion, please use either `inferPartitionHint` or `tableOptions` hint as described above.
 {% endhint %}
+
+When broker pruning would remove a partition group from one scan but keep it in another scan that is paired with it, Pinot keeps the worker layout aligned across the group. This can retain partitions at the broker even when a filter excludes them; servers can still prune their segments. Inputs that only feed a `UNION ALL` can prune independently because that operator does not pair rows by worker.
 
 ### **How to guarantee that colocated joins can be used**
 
