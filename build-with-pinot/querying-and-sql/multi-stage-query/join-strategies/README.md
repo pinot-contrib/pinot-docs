@@ -9,12 +9,20 @@ When one side is whole:
 - `INNER` permits either side to be whole.
 - `LEFT`, `ANTI`, `ASOF`, `LEFT_ASOF` and `LEFT_MARK` require the right side to be whole.
 - `RIGHT` requires the left side to be whole.
-- `SEMI` requires the right side to be whole, except that a whole left side with the right side hashed on equi-join keys is also valid.
+- `SEMI` requires the right side to be whole, except that an equi-join with a whole left side also accepts a right side that is hashed on the join keys, or `LOCAL` when you can guarantee all right rows for each key reach one worker.
 - `FULL` with equi-join keys cannot use a whole side; hash both sides on the join keys instead.
 
 When neither side is whole, equi-join keys are required and both distributions must match and must not be `RANDOM`. `LOCAL`/`LOCAL` is accepted on the user's guarantee that the inputs are co-partitioned; the planner cannot verify that guarantee.
 
-A `FULL` join without equi-join keys runs on one worker and requires each side to use `RANDOM` or `BROADCAST`. Other joins without equi-join keys need a whole side, subject to the join-type rules above. Previously accepted unsafe hints can now fail planning; remove or correct the hints instead of relying on their earlier results.
+A `FULL` join without equi-join keys runs on one worker and accepts `RANDOM`, `BROADCAST`, or a replicated `LOCAL` input. Other joins without equi-join keys need a whole side, subject to the join-type rules above. Previously accepted unsafe hints can now fail planning; remove or correct the hints instead of relying on their earlier results.
+
+## Replicated tables
+
+With `tableOptions(is_replicated='true')`, each scan worker reads the whole table. Send those rows through a `LOCAL` exchange into a non-lookup join, or remove the hint. Plans that broadcast, shuffle, or return replicated rows directly are rejected because they can emit the same row on multiple workers. `skip_distribution_type_validation` does not disable these checks.
+
+Deterministic filters, projections, and `UNNEST` can run on the replicated input. `GROUP BY` and `DISTINCT` can also run on each worker for a non-hybrid replicated table, without a separate partitioned-aggregation hint. Sorts, windows, set operations, and aggregates that need an exchange are not supported on the replicated side. Avoid order-dependent or nondeterministic expressions when the workers must produce identical results. With `stageParallelism` greater than 1, a replicated side cannot be paired with a `RANDOM` side.
+
+The physical optimizer ignores `is_replicated`; these rules apply to plans that use the hint.
 
 In order to execute a join, all the rows of the tables to be joined need to be in the same place. In classical databases like Postgres this is not a problem, as there is usually a single server (or all servers have all the data). But in distributed databases like Pinot, where rows of the tables are distributed across servers, data needs to be shuffled between servers (at least in the general case). This data shuffle is expensive and can be a bottleneck for the query performance.
 
