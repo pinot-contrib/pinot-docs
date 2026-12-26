@@ -4611,6 +4611,20 @@
       "creation_slack_status": "pending",
       "docs_merged_at": null,
       "upstream_comment": null
+    },
+    "20615": {
+      "decision": "pending_docs_checks",
+      "merged_at": "2026-12-26T05:42:48Z",
+      "upstream_merge_sha": "1bf59ae47b066cc9563e587afc0148fb0a2e6764",
+      "upstream_url": "https://github.com/apache/pinot/pull/20615",
+      "note": "Explain when broker pruning retains partition groups or falls back to shuffling.",
+      "docs_pr": 1327,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1327",
+      "docs_head_sha": "93ed82f6cca32e6d2a5cc54696bb9faafa846f90",
+      "creation_run_id": "codex-2026-12-26T06:21:34.303Z",
+      "creation_slack_status": "pending",
+      "docs_merged_at": null,
+      "upstream_comment": null
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
