@@ -4692,21 +4692,21 @@
   "last_run_result": "complete",
   "last_run_id": "codex-2026-12-26T07:23:35.487Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-26T07:23:45Z",
-    "released_at": "2026-12-26T07:26:21Z",
-    "lease_expires_at": null,
+    "holder": "codex-2026-12-26T08:26:36.334Z",
+    "status": "held",
+    "acquired_at": "2026-12-26T08:26:50Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-26T08:46:50Z",
     "prev_holder": "codex-2026-12-26T07:23:35.487Z"
   },
   "last_run_summary": "Merged docs #1330 for Apache Pinot #20470 and linked it upstream.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-26T07:23:45Z",
-    "released_at": "2026-12-26T07:26:21Z",
-    "lease_expires_at": null,
+    "holder": "codex-2026-12-26T08:26:36.334Z",
+    "status": "held",
+    "acquired_at": "2026-12-26T08:26:50Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-26T08:46:50Z",
     "prev_holder": "codex-2026-12-26T07:23:35.487Z"
   },
   "recent_runs": [
