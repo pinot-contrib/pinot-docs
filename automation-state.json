@@ -4671,6 +4671,20 @@
       "upstream_merge_sha": "1b702c1607ca8326244a09cdf2991d81773cadff",
       "upstream_url": "https://github.com/apache/pinot/pull/20665",
       "note": "Adds validation to a schema-aware column-major conversion hook with no production caller in Apache Pinot. The documented canonical UUID rule and supported ingestion paths are unchanged."
+    },
+    "20470": {
+      "decision": "pending_docs_checks",
+      "merged_at": "2026-12-26T06:50:00Z",
+      "upstream_merge_sha": "3101a561fb6b7e5c30b259f39dd7c4d99375dc0c",
+      "upstream_url": "https://github.com/apache/pinot/pull/20470",
+      "note": "Explain allowed segment sources and the controller-first rollout.",
+      "docs_pr": 1330,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1330",
+      "docs_head_sha": "b69200c127d4240735a82d1aa7f4dca559eb1f98",
+      "creation_run_id": "codex-2026-12-26T07:23:35.487Z",
+      "creation_slack_status": "pending",
+      "docs_merged_at": null,
+      "upstream_comment": null
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
