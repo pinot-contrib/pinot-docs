@@ -17,6 +17,12 @@ recommended component upgrade order, see
 
 ## Upcoming Release
 
+### Servers restrict stored segment download sources
+
+Upgrade controllers before servers so upgraded servers can discover advertised controller VIPs. Before upgrading servers, review existing segment metadata for download URLs that point to older VIPs, external proxies, or local staging directories outside the configured segment store. If those locations are still trusted and needed, add them to the [server's allowed sources](../reference/configuration-reference/server.md#stored-segment-download-sources). Keep the entries while segment metadata still refers to them.
+
+*Source: [PR #20470](https://github.com/apache/pinot/pull/20470)*
+
 ### Segment time ranges honor the epoch format size
 
 When Pinot derives a segment's start and end times from its primary time column, it now applies the size in the column's [epoch format](../reference/configuration-reference/schema.md#old-date-time-formats). For example, with `5:MINUTES:EPOCH`, a stored value of `4,996,308` represents `24,981,540` minutes since the epoch. The segment metadata uses minutes in both cases, but older segment builders wrote the unscaled value. Incorrect intervals can cause time filters to skip matching segments, retention to delete segments too early, or hybrid tables to use the wrong time boundary. Epoch formats with a size of `1` are unaffected.
