@@ -4599,7 +4599,7 @@
       "note": "Build tooling only: regenerates the Maven Wrapper launchers for 3.4.0 and leaves the pinned Maven distribution unchanged. No documented Pinot build command or runtime setting needs updating."
     },
     "20664": {
-      "decision": "pending_upstream_comment",
+      "decision": "docs_created",
       "merged_at": "2026-12-26T05:33:29Z",
       "upstream_merge_sha": "356af58554dc7c63e046b35909cacafc21d6986c",
       "upstream_url": "https://github.com/apache/pinot/pull/20664",
@@ -4610,7 +4610,7 @@
       "creation_run_id": "codex-2026-12-26T06:21:34.303Z",
       "creation_slack_status": "pending",
       "docs_merged_at": "2026-12-26T06:24:02Z",
-      "upstream_comment": null,
+      "upstream_comment": "https://github.com/apache/pinot/pull/20664#issuecomment-8086506457",
       "docs_merge_sha": "7426018fa01f035707944c6a9bb5ed879541000d"
     },
     "20615": {
