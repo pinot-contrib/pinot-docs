@@ -56,3 +56,9 @@ Shared checkpoint advanced to `2026-12-26T05:53:20Z`. Slack summary: delivered.
 [Apache Pinot #20470](https://github.com/apache/pinot/pull/20470) → [docs #1330](https://github.com/pinot-contrib/pinot-docs/pull/1330), squash-merged after exact-head docs and GitBook checks passed. [Upstream comment](https://github.com/apache/pinot/pull/20470#issuecomment-8087583818). Explain allowed segment sources and the controller-first rollout.
 
 Shared checkpoint advanced to `2026-12-26T06:50:00Z`. Slack summary: delivered.
+
+## 08:26 UTC — hourly check
+
+The GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-26T06:50:00Z`. No docs follow-ups are pending.
+
+Shared checkpoint: `2026-12-26T06:50:00Z`. Slack: not sent; no new docs PRs.
