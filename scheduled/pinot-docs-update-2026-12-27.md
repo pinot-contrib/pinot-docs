@@ -14,3 +14,9 @@ The GitHub inventory matched first-parent history.
 - [Apache Pinot #20662](https://github.com/apache/pinot/pull/20662): Skipped: fixes concurrent dimension-table lookups with preload disabled and defers reader cleanup. No supported configuration, default, or normal lookup contract changes.
 
 Shared checkpoint advanced to `2026-12-27T01:26:08Z`. Slack summary: delivered.
+
+## 02:23 UTC — hourly check
+
+The GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-27T01:26:08Z`. No docs follow-ups are pending.
+
+Shared checkpoint: `2026-12-27T01:26:08Z`. Slack: not sent; no new docs PRs.
