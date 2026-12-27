@@ -4697,7 +4697,7 @@
       "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1331",
       "docs_head_sha": "36b30abf6ab10d63896c3c2b526e83807825a8b3",
       "creation_run_id": "codex-2026-12-27T01:26:19.109Z",
-      "creation_slack_status": "pending",
+      "creation_slack_status": "delivered",
       "docs_merged_at": "2026-12-27T01:28:03Z",
       "upstream_comment": "https://github.com/apache/pinot/pull/20661#issuecomment-8108663870",
       "docs_merge_sha": "caeb6e162b64afb669ebc7268b12ee006342b106"
