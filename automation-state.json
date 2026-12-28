@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "Durable state for the pinot-docs automation (routine rt_r0leJefO3D). Contains NO secrets (no tokens, no webhook). Checkpoint + processed-PR ledger only.",
   "last_processed_merged_at": "2026-12-28T13:12:14Z",
-  "last_successful_run": "2026-12-28T13:31:14Z",
+  "last_successful_run": "2026-12-28T14:30:32Z",
   "bootstrapped_from_migrated_checkpoint": true,
   "bootstrap_run_utc": "2026-10-27T00:20:00Z",
   "most_recent_completed_pair": {
@@ -4747,24 +4747,24 @@
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
   "last_run_result": "complete",
-  "last_run_id": "codex-2026-12-28T13:30:48.090Z",
+  "last_run_id": "codex-2026-12-28T14:30:19.351Z",
   "lock": {
-    "holder": "codex-2026-12-28T14:30:19.351Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-28T14:30:28Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-28T14:50:28Z",
-    "prev_holder": "codex-2026-12-28T13:30:48.090Z"
+    "released_at": "2026-12-28T14:30:32Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-2026-12-28T14:30:19.351Z"
   },
-  "last_run_summary": "Triaged 5 dependency-only merges; none needed docs.",
+  "last_run_summary": "No new upstream merges and no pending docs follow-ups.",
   "run_history_note": "",
   "lease": {
-    "holder": "codex-2026-12-28T14:30:19.351Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-28T14:30:28Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-28T14:50:28Z",
-    "prev_holder": "codex-2026-12-28T13:30:48.090Z"
+    "released_at": "2026-12-28T14:30:32Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-2026-12-28T14:30:19.351Z"
   },
   "recent_runs": [
     {
@@ -15131,9 +15131,21 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-28T13:12:14Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-2026-12-28T14:30:19.351Z",
+      "started_utc": "2026-12-28T14:30:19.351Z",
+      "finished_utc": "2026-12-28T14:30:32Z",
+      "result": "complete",
+      "new_prs": [],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-28T13:12:14Z",
+      "slack_status": "not_sent_no_new_docs_prs"
     }
   ],
-  "last_run_note": "Triaged 5 dependency-only merges; none needed docs.",
+  "last_run_note": "No new upstream merges and no pending docs follow-ups.",
   "run_log": [
     {
       "run_id": "run-20261107T100112Z-opus48-875",
@@ -25688,6 +25700,18 @@
         20717,
         20718
       ],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-28T13:12:14Z",
+      "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-2026-12-28T14:30:19.351Z",
+      "started_utc": "2026-12-28T14:30:19.351Z",
+      "finished_utc": "2026-12-28T14:30:32Z",
+      "result": "complete",
+      "new_prs": [],
       "docs_prs_created": [],
       "docs_prs_merged": [],
       "pending_docs_prs": [],
@@ -36289,20 +36313,26 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-28T13:12:14Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-2026-12-28T14:30:19.351Z",
+      "started_utc": "2026-12-28T14:30:19.351Z",
+      "finished_utc": "2026-12-28T14:30:32Z",
+      "result": "complete",
+      "new_prs": [],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-28T13:12:14Z",
+      "slack_status": "not_sent_no_new_docs_prs"
     }
   ],
   "last_run": {
-    "run_id": "codex-2026-12-28T13:30:48.090Z",
-    "started_utc": "2026-12-28T13:30:48.090Z",
-    "finished_utc": "2026-12-28T13:31:14Z",
+    "run_id": "codex-2026-12-28T14:30:19.351Z",
+    "started_utc": "2026-12-28T14:30:19.351Z",
+    "finished_utc": "2026-12-28T14:30:32Z",
     "result": "complete",
-    "new_prs": [
-      20714,
-      20715,
-      20716,
-      20717,
-      20718
-    ],
+    "new_prs": [],
     "docs_prs_created": [],
     "docs_prs_merged": [],
     "pending_docs_prs": [],

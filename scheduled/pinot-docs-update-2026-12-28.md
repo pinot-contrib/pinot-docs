@@ -89,3 +89,9 @@ The GitHub inventory matched first-parent history.
 - [Apache Pinot #20718](https://github.com/apache/pinot/pull/20718): Skipped: Okio BOM version bump only; no public behavior or configuration change identified.
 
 Shared checkpoint advanced to `2026-12-28T13:12:14Z`. Slack summary: not_sent_no_new_docs_prs.
+
+## 14:30 UTC — hourly check
+
+The GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-28T13:12:14Z`. No docs follow-ups are pending.
+
+Shared checkpoint: `2026-12-28T13:12:14Z`. Slack: not sent; no new docs PRs.
