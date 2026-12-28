@@ -77,3 +77,15 @@ Shared checkpoint: `2026-12-27T01:26:08Z`. Slack: not sent; no new docs PRs.
 The GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-27T01:26:08Z`. No docs follow-ups are pending.
 
 Shared checkpoint: `2026-12-27T01:26:08Z`. Slack: not sent; no new docs PRs.
+
+## 13:30 UTC — hourly check
+
+The GitHub inventory matched first-parent history.
+
+- [Apache Pinot #20714](https://github.com/apache/pinot/pull/20714): Skipped: Snappy patch version bump only; no documented codec or configuration change.
+- [Apache Pinot #20715](https://github.com/apache/pinot/pull/20715): Skipped: Maven Enforcer plugin version bump only; no build instructions or requirements changed.
+- [Apache Pinot #20716](https://github.com/apache/pinot/pull/20716): Skipped: Enforcer API dependency bump for the dependency verifier only; no user-facing change.
+- [Apache Pinot #20717](https://github.com/apache/pinot/pull/20717): Skipped: AWS SDK BOM patch version bump only; no Pinot AWS integration or configuration changes.
+- [Apache Pinot #20718](https://github.com/apache/pinot/pull/20718): Skipped: Okio BOM version bump only; no public behavior or configuration change identified.
+
+Shared checkpoint advanced to `2026-12-28T13:12:14Z`. Slack summary: not_sent_no_new_docs_prs.
