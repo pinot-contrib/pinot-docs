@@ -4768,7 +4768,7 @@
       "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1332",
       "docs_head_sha": "717a3f532cb08497cc46935e09b0b8bc5b756135",
       "creation_run_id": "codex-2026-12-29T22:52:56.726Z",
-      "creation_slack_status": "pending",
+      "creation_slack_status": "delivered",
       "docs_merged_at": "2026-12-29T22:55:32Z",
       "upstream_comment": "https://github.com/apache/pinot/pull/20722#issuecomment-8202593396",
       "docs_merge_sha": "48a880dcbb1c70629d54fbedcf0ed26e8b1b4106"
@@ -4783,7 +4783,7 @@
       "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1333",
       "docs_head_sha": "6941455fee2c82ff4f98e07ae46f8bbc6ebe2ee8",
       "creation_run_id": "codex-2026-12-29T22:52:56.726Z",
-      "creation_slack_status": "pending",
+      "creation_slack_status": "delivered",
       "docs_merged_at": "2026-12-29T22:55:57Z",
       "upstream_comment": "https://github.com/apache/pinot/pull/20724#issuecomment-8202603006",
       "docs_merge_sha": "7bc912693a40b331d09753930f38948d489dfbd6"
