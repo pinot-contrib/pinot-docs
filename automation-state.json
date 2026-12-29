@@ -4757,6 +4757,20 @@
       "upstream_merge_sha": "3344b95d3dc5c5183078cb35d675abd222ff1495",
       "upstream_url": "https://github.com/apache/pinot/pull/20730",
       "note": "Skipped: dependency-only LZ4 Java version update; the release notes identify a bundled native library update, and the Pinot change adds no new codec setting, default, or migration action."
+    },
+    "20722": {
+      "decision": "pending_docs_checks",
+      "merged_at": "2026-12-29T22:22:02Z",
+      "upstream_merge_sha": "1de093515011feb6b9b3059546b0aaf34d029b50",
+      "upstream_url": "https://github.com/apache/pinot/pull/20722",
+      "note": "Clarifies how theta sketch filters honor the Groovy query policy.",
+      "docs_pr": 1332,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1332",
+      "docs_head_sha": "717a3f532cb08497cc46935e09b0b8bc5b756135",
+      "creation_run_id": "codex-2026-12-29T22:52:56.726Z",
+      "creation_slack_status": "pending",
+      "docs_merged_at": null,
+      "upstream_comment": null
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
