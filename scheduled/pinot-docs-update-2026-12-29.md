@@ -87,3 +87,9 @@ The GitHub inventory matched first-parent history.
 - [Apache Pinot #20730](https://github.com/apache/pinot/pull/20730): Skipped: dependency-only LZ4 Java version update; the release notes identify a bundled native library update, and the Pinot change adds no new codec setting, default, or migration action.
 
 Shared checkpoint advanced to `2026-12-29T13:10:10Z`. Slack: not sent; no new docs PRs.
+
+## 14:46 UTC — hourly check
+
+The GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-29T13:10:10Z`. No docs follow-ups are pending.
+
+Shared checkpoint: `2026-12-29T13:10:10Z`. Slack: not sent; no new docs PRs.
