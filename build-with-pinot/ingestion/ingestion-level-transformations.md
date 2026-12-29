@@ -43,6 +43,8 @@ The cluster setting `pinot.groovy.ingestion.disabled` controls controller valida
 
 Controllers honor the legacy cluster key `controller.disable.ingestion.groovy` only when the new key is absent. Servers and minions read only the new key. Review the cluster setting before upgrading a cluster that already uses ingestion Groovy: the legacy key alone does not keep new compilation enabled on upgraded servers and minions.
 
+When ingestion Groovy is disabled, the controller rejects table creates and updates that still contain Groovy ingestion expressions, even when the edit is unrelated to ingestion. Replace the Groovy expressions with built-in transforms or filters before saving the configuration. See [Apache Pinot #20724](https://github.com/apache/pinot/pull/20724).
+
 Disabling ingestion Groovy blocks new compilation; it does not stop already compiled evaluators. Operations that compile an ingestion expression, such as starting a consuming segment, rebuilding a derived column during reload, or running a minion task that uses a Groovy transform, can fail. Query-time Groovy is governed separately by broker query admission and static analysis.
 
 #### Groovy static analysis
