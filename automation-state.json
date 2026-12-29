@@ -4759,7 +4759,7 @@
       "note": "Skipped: dependency-only LZ4 Java version update; the release notes identify a bundled native library update, and the Pinot change adds no new codec setting, default, or migration action."
     },
     "20722": {
-      "decision": "pending_upstream_comment",
+      "decision": "docs_created",
       "merged_at": "2026-12-29T22:22:02Z",
       "upstream_merge_sha": "1de093515011feb6b9b3059546b0aaf34d029b50",
       "upstream_url": "https://github.com/apache/pinot/pull/20722",
@@ -4770,7 +4770,7 @@
       "creation_run_id": "codex-2026-12-29T22:52:56.726Z",
       "creation_slack_status": "pending",
       "docs_merged_at": "2026-12-29T22:55:32Z",
-      "upstream_comment": null,
+      "upstream_comment": "https://github.com/apache/pinot/pull/20722#issuecomment-8202593396",
       "docs_merge_sha": "48a880dcbb1c70629d54fbedcf0ed26e8b1b4106"
     },
     "20724": {
