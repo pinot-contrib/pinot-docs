@@ -21,6 +21,8 @@ The [Theta Sketch](https://datasketches.apache.org/docs/Theta/ThetaSketchFramewo
 * `predicates` (optional)\_: \_ These are individual predicates of form `lhs <op> rhs` which are applied on rows selected by the `where` clause. During intermediate sketch aggregation, sketches from the `thetaSketchColumn` that satisfies these predicates are unionized individually. For example, all filtered rows that match `country=USA` are unionized into a single sketch. Complex predicates that are created by combining (AND/OR) of individual predicates is supported.
 * `postAggregationExpressionToEvaluate` (required)_:_ The set operation to perform on the individual intermediate sketches for each of the predicates. Currently supported operations are `SET_DIFF, SET_UNION, SET_INTERSECT` , where DIFF requires two arguments and the UNION/INTERSECT allow more than two arguments.
 
+Pinot rejects predicates that use Groovy unless the table explicitly allows Groovy in queries. The usual broker checks still apply. Use built-in SQL functions in predicates on tables that do not allow Groovy. See [Groovy query configuration](../udf/README.md) and [Apache Pinot #20722](https://github.com/apache/pinot/pull/20722).
+
 ## Usage Examples
 
 These examples are based on the [Batch Quick Start](../../basics/getting-started/quick-start.md#batch-processing).
