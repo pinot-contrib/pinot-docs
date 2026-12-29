@@ -135,3 +135,12 @@ Shared checkpoint: `2026-12-29T13:10:10Z`. Slack: not sent; no new docs PRs.
 The GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-29T13:10:10Z`. No docs follow-ups are pending.
 
 Shared checkpoint: `2026-12-29T13:10:10Z`. Slack: not sent; no new docs PRs.
+
+## 22:52 UTC — hourly check
+
+The GitHub inventory matched first-parent history.
+
+- [Apache Pinot #20722](https://github.com/apache/pinot/pull/20722) → [docs #1332](https://github.com/pinot-contrib/pinot-docs/pull/1332): squash-merged after hosted docs and GitBook checks passed. [Upstream comment](https://github.com/apache/pinot/pull/20722#issuecomment-8202593396). Clarifies how theta sketch filters honor the Groovy query policy.
+- [Apache Pinot #20724](https://github.com/apache/pinot/pull/20724) → [docs #1333](https://github.com/pinot-contrib/pinot-docs/pull/1333): squash-merged after hosted docs and GitBook checks passed. [Upstream comment](https://github.com/apache/pinot/pull/20724#issuecomment-8202603006). Clarifies validation when saving table configurations with ingestion Groovy disabled.
+
+Shared checkpoint advanced to `2026-12-29T22:22:40Z`. Slack summary: delivered.

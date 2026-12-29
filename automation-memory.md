@@ -1144,3 +1144,4 @@
 - 2026-12-29T19:52:24.886Z — No new upstream merges and no pending docs PRs. Checkpoint `2026-12-29T13:10:10Z`. Slack: not sent.
 - 2026-12-29T20:56:25.275Z — No new upstream merges and no pending docs PRs. Checkpoint `2026-12-29T13:10:10Z`. Slack: not sent.
 - 2026-12-29T21:52:25.830Z — No new upstream merges and no pending docs PRs. Checkpoint `2026-12-29T13:10:10Z`. Slack: not sent.
+- 2026-12-29T22:52:56.726Z — Merged and linked docs #1332 and #1333. Checkpoint `2026-12-29T22:22:40Z`. Slack: delivered.
