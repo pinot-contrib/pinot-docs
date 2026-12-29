@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "Durable state for the pinot-docs automation (routine rt_r0leJefO3D). Contains NO secrets (no tokens, no webhook). Checkpoint + processed-PR ledger only.",
   "last_processed_merged_at": "2026-12-29T13:10:10Z",
-  "last_successful_run": "2026-12-29T18:47:38Z",
+  "last_successful_run": "2026-12-29T19:52:39Z",
   "bootstrapped_from_migrated_checkpoint": true,
   "bootstrap_run_utc": "2026-10-27T00:20:00Z",
   "most_recent_completed_pair": {
@@ -4761,24 +4761,24 @@
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
   "last_run_result": "complete",
-  "last_run_id": "codex-2026-12-29T18:47:23.498Z",
+  "last_run_id": "codex-2026-12-29T19:52:24.886Z",
   "lock": {
-    "holder": "codex-2026-12-29T19:52:24.886Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-29T19:52:35Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-29T20:12:35Z",
-    "prev_holder": "codex-2026-12-29T18:47:23.498Z"
+    "released_at": "2026-12-29T19:52:39Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-2026-12-29T19:52:24.886Z"
   },
   "last_run_summary": "No new upstream merges and no pending docs follow-ups.",
   "run_history_note": "",
   "lease": {
-    "holder": "codex-2026-12-29T19:52:24.886Z",
-    "status": "held",
+    "holder": null,
+    "status": "released",
     "acquired_at": "2026-12-29T19:52:35Z",
-    "released_at": null,
-    "lease_expires_at": "2026-12-29T20:12:35Z",
-    "prev_holder": "codex-2026-12-29T18:47:23.498Z"
+    "released_at": "2026-12-29T19:52:39Z",
+    "lease_expires_at": null,
+    "prev_holder": "codex-2026-12-29T19:52:24.886Z"
   },
   "recent_runs": [
     {
@@ -15490,6 +15490,18 @@
       "run_id": "codex-2026-12-29T18:47:23.498Z",
       "started_utc": "2026-12-29T18:47:23.498Z",
       "finished_utc": "2026-12-29T18:47:38Z",
+      "result": "complete",
+      "new_prs": [],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-29T13:10:10Z",
+      "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-2026-12-29T19:52:24.886Z",
+      "started_utc": "2026-12-29T19:52:24.886Z",
+      "finished_utc": "2026-12-29T19:52:39Z",
       "result": "complete",
       "new_prs": [],
       "docs_prs_created": [],
@@ -26404,6 +26416,18 @@
       "run_id": "codex-2026-12-29T18:47:23.498Z",
       "started_utc": "2026-12-29T18:47:23.498Z",
       "finished_utc": "2026-12-29T18:47:38Z",
+      "result": "complete",
+      "new_prs": [],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-29T13:10:10Z",
+      "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-2026-12-29T19:52:24.886Z",
+      "started_utc": "2026-12-29T19:52:24.886Z",
+      "finished_utc": "2026-12-29T19:52:39Z",
       "result": "complete",
       "new_prs": [],
       "docs_prs_created": [],
@@ -37359,12 +37383,24 @@
       "pending_docs_prs": [],
       "checkpoint": "2026-12-29T13:10:10Z",
       "slack_status": "not_sent_no_new_docs_prs"
+    },
+    {
+      "run_id": "codex-2026-12-29T19:52:24.886Z",
+      "started_utc": "2026-12-29T19:52:24.886Z",
+      "finished_utc": "2026-12-29T19:52:39Z",
+      "result": "complete",
+      "new_prs": [],
+      "docs_prs_created": [],
+      "docs_prs_merged": [],
+      "pending_docs_prs": [],
+      "checkpoint": "2026-12-29T13:10:10Z",
+      "slack_status": "not_sent_no_new_docs_prs"
     }
   ],
   "last_run": {
-    "run_id": "codex-2026-12-29T18:47:23.498Z",
-    "started_utc": "2026-12-29T18:47:23.498Z",
-    "finished_utc": "2026-12-29T18:47:38Z",
+    "run_id": "codex-2026-12-29T19:52:24.886Z",
+    "started_utc": "2026-12-29T19:52:24.886Z",
+    "finished_utc": "2026-12-29T19:52:39Z",
     "result": "complete",
     "new_prs": [],
     "docs_prs_created": [],
