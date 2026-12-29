@@ -144,3 +144,9 @@ The GitHub inventory matched first-parent history.
 - [Apache Pinot #20724](https://github.com/apache/pinot/pull/20724) → [docs #1333](https://github.com/pinot-contrib/pinot-docs/pull/1333): squash-merged after hosted docs and GitBook checks passed. [Upstream comment](https://github.com/apache/pinot/pull/20724#issuecomment-8202603006). Clarifies validation when saving table configurations with ingestion Groovy disabled.
 
 Shared checkpoint advanced to `2026-12-29T22:22:40Z`. Slack summary: delivered.
+
+## 23:51 UTC — hourly check
+
+The GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-29T22:22:40Z`. No docs follow-ups are pending.
+
+Shared checkpoint: `2026-12-29T22:22:40Z`. Slack: not sent; no new docs PRs.
