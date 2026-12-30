@@ -76,3 +76,11 @@ Shared checkpoint: `2026-12-30T09:29:39Z`. Slack: not sent; no new docs PRs.
 The GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-30T09:29:39Z`. No docs follow-ups are pending.
 
 Shared checkpoint: `2026-12-30T09:29:39Z`. Slack: not sent; no new docs PRs.
+
+## 12:55 UTC — hourly check
+
+The GitHub inventory matched first-parent history.
+
+- [Apache Pinot #20738](https://github.com/apache/pinot/pull/20738): Skipped: RoaringBitmap version-only update. The upstream serialization fixes preserve the format for standard containers, and Pinot finalizes its range bitmap appender before clearing it; no Pinot configuration or migration guidance changes.
+
+Shared checkpoint advanced to `2026-12-30T12:40:16Z`. Slack: not sent; no new docs PRs.
