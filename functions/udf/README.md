@@ -67,6 +67,8 @@ The above configuration applies across the entire Pinot cluster. If you want a t
 
 In the single-stage query engine, the broker applies the enclosing query's Groovy policy to nested expressions it validates, including nested data-source queries and `IN_PARTITIONED_SUBQUERY`. If that policy disables Groovy, the broker rejects the query with a query validation error. The existing broker and table settings still apply.
 
+The broker also checks expressions added by a table's `expressionOverrideMap`. With query Groovy disabled, an override that adds Groovy can cause a query validation error, including for `EXPLAIN`. If a query only hits this restriction when split between a base table and a materialized view, Pinot runs it on the base table alone. To keep these queries working without Groovy, use built-in functions or derived columns in the overrides. See [Apache Pinot #20725](https://github.com/apache/pinot/pull/20725).
+
 ### Scalar Functions
 
 Since the 0.5.0 release, Pinot supports custom functions that return a single output for multiple inputs. Examples of scalar functions can be found in [StringFunctions](../transformations.md#core-families) and [DateTimeFunctions](../transformations.md#core-families)
