@@ -4787,6 +4787,20 @@
       "docs_merged_at": "2026-12-29T22:55:57Z",
       "upstream_comment": "https://github.com/apache/pinot/pull/20724#issuecomment-8202603006",
       "docs_merge_sha": "7bc912693a40b331d09753930f38948d489dfbd6"
+    },
+    "20725": {
+      "decision": "pending_docs_checks",
+      "merged_at": "2026-12-30T02:37:14Z",
+      "upstream_merge_sha": "080db6580c600f5b40e19d76fd1b15ecf3b4b61a",
+      "upstream_url": "https://github.com/apache/pinot/pull/20725",
+      "note": "Explains validation of table expression overrides when query Groovy is disabled.",
+      "docs_pr": 1334,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1334",
+      "docs_head_sha": "0f2994ded216851f8ec523cdf4ffc73b2636f8b3",
+      "creation_run_id": "codex-2026-12-30T02:51:30.230Z",
+      "creation_slack_status": "pending",
+      "docs_merged_at": null,
+      "upstream_comment": null
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
