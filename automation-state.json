@@ -4801,6 +4801,20 @@
       "creation_slack_status": "pending",
       "docs_merged_at": null,
       "upstream_comment": null
+    },
+    "20723": {
+      "decision": "pending_docs_checks",
+      "merged_at": "2026-12-30T02:37:21Z",
+      "upstream_merge_sha": "167b8612b13abc55fd8624b611ac7e5ce6fc19ab",
+      "upstream_url": "https://github.com/apache/pinot/pull/20723",
+      "note": "Explains how the ingestion policy applies to controller-run workflows.",
+      "docs_pr": 1335,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1335",
+      "docs_head_sha": "fc84dc605f5801a5a9e3e443b63166328bcc9753",
+      "creation_run_id": "codex-2026-12-30T02:51:30.230Z",
+      "creation_slack_status": "pending",
+      "docs_merged_at": null,
+      "upstream_comment": null
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
