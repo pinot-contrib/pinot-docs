@@ -39,13 +39,15 @@ Any valid Groovy expression can be used.
 
 Ingestion Groovy can execute code in Pinot processes. Leave it disabled unless you trust the people who can define ingestion expressions.
 
-The cluster setting `pinot.groovy.ingestion.disabled` controls controller validation and new ingestion Groovy compilation on servers and minions. Only an explicit value of `false` enables ingestion Groovy; missing, removed, or invalid values disable it. Upgraded processes apply changes to the cluster setting without a restart.
+The cluster setting `pinot.groovy.ingestion.disabled` controls controller validation and new ingestion Groovy compilation on controllers, servers, and minions. Only an explicit value of `false` enables ingestion Groovy; missing, removed, or invalid values disable it unless the controller falls back to the legacy key described below. Upgraded processes apply changes to the cluster setting without a restart.
 
 Controllers honor the legacy cluster key `controller.disable.ingestion.groovy` only when the new key is absent. Servers and minions read only the new key. Review the cluster setting before upgrading a cluster that already uses ingestion Groovy: the legacy key alone does not keep new compilation enabled on upgraded servers and minions.
 
 When ingestion Groovy is disabled, the controller rejects table creates and updates that still contain Groovy ingestion expressions, even when the edit is unrelated to ingestion. Replace the Groovy expressions with built-in transforms or filters before saving the configuration. See [Apache Pinot #20724](https://github.com/apache/pinot/pull/20724).
 
-Disabling ingestion Groovy blocks new compilation; it does not stop already compiled evaluators. Operations that compile an ingestion expression, such as starting a consuming segment, rebuilding a derived column during reload, or running a minion task that uses a Groovy transform, can fail. Query-time Groovy is governed separately by broker query admission and static analysis.
+Disabling ingestion Groovy blocks new compilation; it does not stop already compiled evaluators. Operations that compile an ingestion expression, such as starting a consuming segment, rebuilding a derived column during reload, or running a minion task that uses a Groovy transform, can fail. This also applies when the controller's table recommender evaluates a Groovy transform or when controller-run file or URI ingestion evaluates a Groovy transform or filter. Replace those expressions with built-in functions before retrying. See [Apache Pinot #20723](https://github.com/apache/pinot/pull/20723).
+
+Query-time Groovy is governed separately by broker query admission and static analysis.
 
 #### Groovy static analysis
 
