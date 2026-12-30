@@ -64,3 +64,9 @@ The GitHub inventory matched first-parent history.
 - [Apache Pinot #20728](https://github.com/apache/pinot/pull/20728): Skipped: migrates SQL DDL test assertions to AssertJ; only test files changed, with no change to supported SQL or runtime behavior.
 
 Shared checkpoint advanced to `2026-12-30T09:29:39Z`. Slack: not sent; no new docs PRs.
+
+## 10:53 UTC — hourly check
+
+The GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-30T09:29:39Z`. No docs follow-ups are pending.
+
+Shared checkpoint: `2026-12-30T09:29:39Z`. Slack: not sent; no new docs PRs.
