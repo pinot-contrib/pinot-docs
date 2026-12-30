@@ -11,3 +11,12 @@ Shared checkpoint: `2026-12-29T22:22:40Z`. Slack: not sent; no new docs PRs.
 The GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-29T22:22:40Z`. No docs follow-ups are pending.
 
 Shared checkpoint: `2026-12-29T22:22:40Z`. Slack: not sent; no new docs PRs.
+
+## 02:51 UTC — hourly check
+
+The GitHub inventory matched first-parent history.
+
+- [Apache Pinot #20725](https://github.com/apache/pinot/pull/20725) → [docs #1334](https://github.com/pinot-contrib/pinot-docs/pull/1334): squash-merged after hosted docs and GitBook checks passed. [Upstream comment](https://github.com/apache/pinot/pull/20725#issuecomment-8207912380). Explains validation of table expression overrides when query Groovy is disabled.
+- [Apache Pinot #20723](https://github.com/apache/pinot/pull/20723) → [docs #1335](https://github.com/pinot-contrib/pinot-docs/pull/1335): squash-merged after hosted docs and GitBook checks passed. [Upstream comment](https://github.com/apache/pinot/pull/20723#issuecomment-8207923541). Explains how the ingestion policy applies to controller-run workflows.
+
+Shared checkpoint advanced to `2026-12-30T02:37:21Z`. Slack summary: delivered.
