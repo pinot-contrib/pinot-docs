@@ -4789,7 +4789,7 @@
       "docs_merge_sha": "7bc912693a40b331d09753930f38948d489dfbd6"
     },
     "20725": {
-      "decision": "pending_docs_checks",
+      "decision": "pending_upstream_comment",
       "merged_at": "2026-12-30T02:37:14Z",
       "upstream_merge_sha": "080db6580c600f5b40e19d76fd1b15ecf3b4b61a",
       "upstream_url": "https://github.com/apache/pinot/pull/20725",
@@ -4799,8 +4799,9 @@
       "docs_head_sha": "0f2994ded216851f8ec523cdf4ffc73b2636f8b3",
       "creation_run_id": "codex-2026-12-30T02:51:30.230Z",
       "creation_slack_status": "pending",
-      "docs_merged_at": null,
-      "upstream_comment": null
+      "docs_merged_at": "2026-12-30T02:53:26Z",
+      "upstream_comment": null,
+      "docs_merge_sha": "79c5d1799ddca713afa5b1423501a57d63cd3ede"
     },
     "20723": {
       "decision": "pending_docs_checks",
