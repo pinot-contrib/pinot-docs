@@ -4845,6 +4845,20 @@
       "upstream_merge_sha": "93777b8bdd8c6ee88151d5eac193125481b0ca4a",
       "upstream_url": "https://github.com/apache/pinot/pull/20753",
       "note": "Skipped: lockfile-only controller UI dependency patch. It addresses internal parser robustness without changing documented Pinot controller settings or requiring operator action."
+    },
+    "20663": {
+      "decision": "pending_docs_checks",
+      "merged_at": "2026-12-31T19:41:56Z",
+      "upstream_merge_sha": "d8020f7074c5977e3cfc2095c92482223feae93a",
+      "upstream_url": "https://github.com/apache/pinot/pull/20663",
+      "note": "Explain which rows boolean tests of TEXT_MATCH select in consuming segments and with null handling.",
+      "docs_pr": 1336,
+      "docs_url": "https://github.com/pinot-contrib/pinot-docs/pull/1336",
+      "docs_head_sha": "96fa5f40bdc9b6d8377a5bd2e50cd2ca16b52588",
+      "creation_run_id": "codex-2026-12-31T19:56:32.957Z",
+      "creation_slack_status": "pending",
+      "docs_merged_at": null,
+      "upstream_comment": null
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
