@@ -4847,7 +4847,7 @@
       "note": "Skipped: lockfile-only controller UI dependency patch. It addresses internal parser robustness without changing documented Pinot controller settings or requiring operator action."
     },
     "20663": {
-      "decision": "pending_upstream_comment",
+      "decision": "docs_created",
       "merged_at": "2026-12-31T19:41:56Z",
       "upstream_merge_sha": "d8020f7074c5977e3cfc2095c92482223feae93a",
       "upstream_url": "https://github.com/apache/pinot/pull/20663",
@@ -4858,7 +4858,7 @@
       "creation_run_id": "codex-2026-12-31T19:56:32.957Z",
       "creation_slack_status": "pending",
       "docs_merged_at": "2026-12-31T19:58:11Z",
-      "upstream_comment": null,
+      "upstream_comment": "https://github.com/apache/pinot/pull/20663#issuecomment-8264106814",
       "docs_merge_sha": "a219e2b4751b4ab127fc7d70e0494b7c512f34d3"
     }
   },
