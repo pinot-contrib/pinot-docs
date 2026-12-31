@@ -4866,21 +4866,21 @@
   "last_run_result": "complete",
   "last_run_id": "codex-2026-12-31T19:56:32.957Z",
   "lock": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-31T19:56:42Z",
-    "released_at": "2026-12-31T19:58:37Z",
-    "lease_expires_at": null,
+    "holder": "codex-2026-12-31T20:56:33.577Z",
+    "status": "held",
+    "acquired_at": "2026-12-31T20:56:44Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-31T21:16:44Z",
     "prev_holder": "codex-2026-12-31T19:56:32.957Z"
   },
   "last_run_summary": "Merged and linked 1 Pinot docs follow-ups.",
   "run_history_note": "",
   "lease": {
-    "holder": null,
-    "status": "released",
-    "acquired_at": "2026-12-31T19:56:42Z",
-    "released_at": "2026-12-31T19:58:37Z",
-    "lease_expires_at": null,
+    "holder": "codex-2026-12-31T20:56:33.577Z",
+    "status": "held",
+    "acquired_at": "2026-12-31T20:56:44Z",
+    "released_at": null,
+    "lease_expires_at": "2026-12-31T21:16:44Z",
     "prev_holder": "codex-2026-12-31T19:56:32.957Z"
   },
   "recent_runs": [
