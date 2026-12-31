@@ -97,3 +97,11 @@ Shared checkpoint: `2026-12-31T12:42:51Z`. Slack: not sent; no new docs PRs.
 The GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-31T12:42:51Z`. No docs follow-ups are pending.
 
 Shared checkpoint: `2026-12-31T12:42:51Z`. Slack: not sent; no new docs PRs.
+
+## 15:51 UTC — hourly check
+
+The GitHub inventory matched first-parent history.
+
+- [Apache Pinot #20753](https://github.com/apache/pinot/pull/20753): Skipped: lockfile-only controller UI dependency patch. It addresses internal parser robustness without changing documented Pinot controller settings or requiring operator action.
+
+Shared checkpoint advanced to `2026-12-31T15:10:30Z`. Slack: not sent; no new docs PRs.
