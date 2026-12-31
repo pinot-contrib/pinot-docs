@@ -85,3 +85,9 @@ The GitHub inventory matched first-parent history.
 - [Apache Pinot #20745](https://github.com/apache/pinot/pull/20745): Skipped: updates the Maven Checkstyle dependency only. Pinot retains its Checkstyle configuration, and the contribution guide does not pin the dependency version or need a command change.
 
 Shared checkpoint advanced to `2026-12-31T12:42:51Z`. Slack: not sent; no new docs PRs.
+
+## 13:53 UTC — hourly check
+
+The GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-31T12:42:51Z`. No docs follow-ups are pending.
+
+Shared checkpoint: `2026-12-31T12:42:51Z`. Slack: not sent; no new docs PRs.
