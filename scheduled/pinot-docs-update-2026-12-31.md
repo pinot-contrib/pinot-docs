@@ -131,3 +131,9 @@ The GitHub inventory matched first-parent history.
 - [Apache Pinot #20663](https://github.com/apache/pinot/pull/20663) → [docs #1336](https://github.com/pinot-contrib/pinot-docs/pull/1336): squash-merged after hosted docs and GitBook checks passed. [Upstream comment](https://github.com/apache/pinot/pull/20663#issuecomment-8264106814). Explain which rows boolean tests of TEXT_MATCH select in consuming segments and with null handling.
 
 Shared checkpoint advanced to `2026-12-31T19:41:56Z`. Slack summary: delivered.
+
+## 20:56 UTC — hourly check
+
+The GitHub inventory and first-parent history agree: no upstream PRs merged after `2026-12-31T19:41:56Z`. No docs follow-ups are pending.
+
+Shared checkpoint: `2026-12-31T19:41:56Z`. Slack: not sent; no new docs PRs.
