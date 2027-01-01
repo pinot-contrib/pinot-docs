@@ -38,3 +38,12 @@ Shared checkpoint advanced to `2027-01-01T04:10:02Z`. Slack: not sent; no new do
 The GitHub inventory and first-parent history agree: no upstream PRs merged after `2027-01-01T04:10:02Z`. No docs follow-ups are pending.
 
 Shared checkpoint: `2027-01-01T04:10:02Z`. Slack: not sent; no new docs PRs.
+
+## 07:02 UTC — hourly check
+
+The GitHub inventory matched first-parent history.
+
+- [Apache Pinot #19833](https://github.com/apache/pinot/pull/19833): Skipped: optimizes the multi-stage engine’s internal handoff of grouped rows without changing supported SQL, results, or configuration.
+- [Apache Pinot #20483](https://github.com/apache/pinot/pull/20483) → [docs #1337](https://github.com/pinot-contrib/pinot-docs/pull/1337): squash-merged after hosted docs and GitBook checks passed. [Upstream comment](https://github.com/apache/pinot/pull/20483#issuecomment-8275520492). Clarifies URI encoding for literal percent signs in trusted staging paths.
+
+Shared checkpoint advanced to `2027-01-01T06:55:02Z`. Slack summary: delivered.
