@@ -77,3 +77,11 @@ Shared checkpoint: `2027-01-01T06:55:02Z`. Slack: not sent; no new docs PRs.
 The GitHub inventory and first-parent history agree: no upstream PRs merged after `2027-01-01T06:55:02Z`. No docs follow-ups are pending.
 
 Shared checkpoint: `2027-01-01T06:55:02Z`. Slack: not sent; no new docs PRs.
+
+## 13:06 UTC — hourly check
+
+The GitHub inventory matched first-parent history.
+
+- [Apache Pinot #20757](https://github.com/apache/pinot/pull/20757): Skipped: updates the bundled lz4-java dependency to the 1.17.1 security release. The Pinot change adds no codec setting, change to defaults, or migration instructions; no documentation pins the old version.
+
+Shared checkpoint advanced to `2027-01-01T12:40:45Z`. Slack: not sent; no new docs PRs.
