@@ -32,3 +32,9 @@ The GitHub inventory matched first-parent history.
 - [Apache Pinot #20632](https://github.com/apache/pinot/pull/20632): Skipped: removes unused controller UI modules and private Java helpers; no active UI, public API, or documented workflow changes.
 
 Shared checkpoint advanced to `2027-01-01T04:10:02Z`. Slack: not sent; no new docs PRs.
+
+## 06:03 UTC — hourly check
+
+The GitHub inventory and first-parent history agree: no upstream PRs merged after `2027-01-01T04:10:02Z`. No docs follow-ups are pending.
+
+Shared checkpoint: `2027-01-01T04:10:02Z`. Slack: not sent; no new docs PRs.
