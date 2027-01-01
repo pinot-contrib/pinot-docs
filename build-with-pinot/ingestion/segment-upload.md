@@ -193,6 +193,8 @@ curl -X POST "http://localhost:9000/v2/segments?tableName=myTable&tableType=OFFL
 
 `COPY_SEGMENT_TO_DEEP_STORE` is only useful for metadata push. With upload source validation, the staging URI must use the same storage scheme as Pinot deep store because the copy happens through PinotFS.
 
+On builds that include [Apache Pinot #20483](https://github.com/apache/pinot/pull/20483), a staging directory or file name can contain a literal percent sign. Write it as `%25` in the source URI and in any matching allowlist prefix. For example, use `s3://staging-bucket/segments/myTable/batch-100%25/` for the directory named `batch-100%`. The source must still be trusted for the destination table.
+
 When a refresh replaces a segment in Pinot deep store with one that has a different CRC, the controller removes any metadata sidecar at the destination before copying the replacement. This applies even if the metadata push uses the destination as its source. If the controller cannot remove an existing sidecar, the refresh fails before replacing the segment. Without a sidecar, a later batch ingestion job can still extract metadata from the segment archive, but it first downloads the archive if it is on a remote filesystem.
 
 ### Batch metadata push
