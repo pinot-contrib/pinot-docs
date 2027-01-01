@@ -4876,7 +4876,7 @@
       "note": "Skipped: adds a Java eligibility helper for custom query-planner implementations. Its contract is documented in source; built-in planning, SQL behavior, and operator configuration are unchanged."
     },
     "20483": {
-      "decision": "pending_docs_checks",
+      "decision": "pending_upstream_comment",
       "merged_at": "2027-01-01T06:55:02Z",
       "upstream_merge_sha": "1fdf672a845475b0255b804a2aa58eb069038490",
       "upstream_url": "https://github.com/apache/pinot/pull/20483",
@@ -4886,8 +4886,9 @@
       "docs_head_sha": "9e28b256008249b63e3b56451ec2f19d9e83317c",
       "creation_run_id": "codex-2027-01-01T07:02:11.289Z",
       "creation_slack_status": "pending",
-      "docs_merged_at": null,
-      "upstream_comment": null
+      "docs_merged_at": "2027-01-01T07:04:07Z",
+      "upstream_comment": null,
+      "docs_merge_sha": "f0a7a37329612740e3051076083a26fb87879418"
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
