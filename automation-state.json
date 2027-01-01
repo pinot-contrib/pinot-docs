@@ -4889,6 +4889,13 @@
       "docs_merged_at": "2027-01-01T07:04:07Z",
       "upstream_comment": "https://github.com/apache/pinot/pull/20483#issuecomment-8275520492",
       "docs_merge_sha": "f0a7a37329612740e3051076083a26fb87879418"
+    },
+    "19833": {
+      "decision": "skipped",
+      "merged_at": "2027-01-01T06:33:30Z",
+      "upstream_merge_sha": "762972ad70662ff19f226da0d6a46a5edc950404",
+      "upstream_url": "https://github.com/apache/pinot/pull/19833",
+      "note": "Skipped: optimizes the multi-stage engine’s internal handoff of grouped rows without changing supported SQL, results, or configuration."
     }
   },
   "notes": "Historical ledger prior to the initial checkpoint lives on the source Mac (not available in this runner). Do not backfill before last_processed_merged_at. Never advance the checkpoint past unprocessed/failed work.",
