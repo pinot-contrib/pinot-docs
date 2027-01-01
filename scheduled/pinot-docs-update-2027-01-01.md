@@ -47,3 +47,9 @@ The GitHub inventory matched first-parent history.
 - [Apache Pinot #20483](https://github.com/apache/pinot/pull/20483) → [docs #1337](https://github.com/pinot-contrib/pinot-docs/pull/1337): squash-merged after hosted docs and GitBook checks passed. [Upstream comment](https://github.com/apache/pinot/pull/20483#issuecomment-8275520492). Clarifies URI encoding for literal percent signs in trusted staging paths.
 
 Shared checkpoint advanced to `2027-01-01T06:55:02Z`. Slack summary: delivered.
+
+## 08:05 UTC — hourly check
+
+The GitHub inventory and first-parent history agree: no upstream PRs merged after `2027-01-01T06:55:02Z`. No docs follow-ups are pending.
+
+Shared checkpoint: `2027-01-01T06:55:02Z`. Slack: not sent; no new docs PRs.
