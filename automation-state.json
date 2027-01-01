@@ -4876,7 +4876,7 @@
       "note": "Skipped: adds a Java eligibility helper for custom query-planner implementations. Its contract is documented in source; built-in planning, SQL behavior, and operator configuration are unchanged."
     },
     "20483": {
-      "decision": "pending_upstream_comment",
+      "decision": "docs_created",
       "merged_at": "2027-01-01T06:55:02Z",
       "upstream_merge_sha": "1fdf672a845475b0255b804a2aa58eb069038490",
       "upstream_url": "https://github.com/apache/pinot/pull/20483",
@@ -4887,7 +4887,7 @@
       "creation_run_id": "codex-2027-01-01T07:02:11.289Z",
       "creation_slack_status": "pending",
       "docs_merged_at": "2027-01-01T07:04:07Z",
-      "upstream_comment": null,
+      "upstream_comment": "https://github.com/apache/pinot/pull/20483#issuecomment-8275520492",
       "docs_merge_sha": "f0a7a37329612740e3051076083a26fb87879418"
     }
   },
